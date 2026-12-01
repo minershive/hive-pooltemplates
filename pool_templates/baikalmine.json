@@ -135,10 +135,39 @@
                 "urls": [
                     "pearl-ru2.baikalmine.com:2010"
                 ]
+            },
+            {
+                "geo": "Europe",
+                "urls": [
+                    "pearl-eu.baikalmine.com:2010"
+                ]
             }
         ],
         "miners": {
             "_prototype": "miners_pearlhash"
+        }
+    },
+    {
+        "coin": "LTC",
+        "servers": [
+            {
+                "geo": "RU SOLO",
+                "urls": [
+                    "ltc-solo.baikalmine.com:1515"
+                ]
+            },
+            {
+                "geo": "RU SOLO (NiceHash / MRR)",
+                "urls": [
+                    "ltc-solo.baikalmine.com:1516"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
         }
     }
 ]
