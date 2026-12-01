@@ -613,44 +613,77 @@
     }
   },
   {
-    "coin": "NOID",
-    "servers": [
-    {
-      "geo": "Europe (low difficulty)",
-      "urls": [
-        "noid.suprnova.cc:3337"
-      ]
+        "coin": "NOID",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "noid.suprnova.cc:3337"
+                ],
+                "ssl_urls": [
+                    "noid.suprnova.cc:3341"
+                ]
+            },
+            {
+                "geo": "Europe (high difficulty)",
+                "urls": [
+                    "noid.suprnova.cc:3340"
+                ]
+            },
+            {
+                "geo": "United States",
+                "urls": [
+                    "stratum-us.suprnova.cc:3337"
+                ],
+                "ssl_urls": [
+                    "stratum-us.suprnova.cc:3341"
+                ]
+            },
+            {
+                "geo": "Asia Pacific",
+                "urls": [
+                    "stratum-apac.suprnova.cc:3337"
+                ],
+                "ssl_urls": [
+                    "stratum-apac.suprnova.cc:3341"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "noid.suprnova.cc:3345"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "parano1d",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
     },
-    {
-      "geo": "Europe (high difficulty)",
-      "urls": [
-        "noid.suprnova.cc:3340"
-      ]
-    }
-    ],
-    "miners": {
-      "srbminer": {
-        "url": "%URL%",
-        "algo": "poseidon2b",
-        "pass": "x",
-        "template": "%WAL%.%WORKER_NAME%"
-      },
-      "peakminer": {
-        "url": "%URL%",
-        "algo": "parano1d",
-        "template": "%WAL%",
-        "worker": "%WORKER_NAME%",
-        "pass": "x"
-      },
-      "forgeminer": {
-        "url": "%URL%",
-        "algo": "noid",
-        "template": "%WAL%",
-        "worker": "%WORKER_NAME%",
-        "pass": "x"
-      }
-    }
-  },
   {
     "coin": "QUAN",
     "servers": [
@@ -681,26 +714,31 @@
     }
   },
   {
-    "coin": "KRX",
-    "servers": [
-    {
-      "geo": "Europe (VarDiff)",
-      "urls": [
-        "krx.suprnova.cc:4404"
-      ]
+        "coin": "KRX",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "krx.suprnova.cc:4404"
+                ]
+            },
+            {
+                "geo": "Europe (low difficulty)",
+                "urls": [
+                    "krx.suprnova.cc:4401"
+                ]
+            },
+            {
+                "geo": "United States",
+                "urls": [
+                    "stratum-us.suprnova.cc:4404"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_keryxhash"
+        }
     },
-    {
-      "geo": "Europe (VarDiff low / fixed)",
-      "urls": [
-        "krx.suprnova.cc:4401",
-        "krx.suprnova.cc:4402"
-      ]
-    }
-    ],
-    "miners": {
-      "_prototype": "miners_keryxhash"
-    }
-  },
   {
     "coin": "TSC",
     "servers": [
@@ -728,5 +766,226 @@
         "user_config": "--algo tensorcash --pool %URL% --wallet %WAL% --worker %WORKER_NAME% --password x"
       }
     }
-  }
+  },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "neb.suprnova.cc:7804"
+                ],
+                "ssl_urls": [
+                    "neb.suprnova.cc:7806"
+                ]
+            },
+            {
+                "geo": "United States",
+                "urls": [
+                    "stratum-us.suprnova.cc:7804"
+                ],
+                "ssl_urls": [
+                    "stratum-us.suprnova.cc:7806"
+                ]
+            },
+            {
+                "geo": "Asia Pacific",
+                "urls": [
+                    "stratum-apac.suprnova.cc:7804"
+                ],
+                "ssl_urls": [
+                    "stratum-apac.suprnova.cc:7806"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "neb.suprnova.cc:7805"
+                ],
+                "ssl_urls": [
+                    "neb.suprnova.cc:7807"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
+        }
+    },
+    {
+        "coin": "TAPE",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "tape.suprnova.cc:3351"
+                ],
+                "ssl_urls": [
+                    "tape.suprnova.cc:3357"
+                ]
+            },
+            {
+                "geo": "Europe (high difficulty)",
+                "urls": [
+                    "tape.suprnova.cc:3354"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "tape.suprnova.cc:3358"
+                ],
+                "ssl_urls": [
+                    "tape.suprnova.cc:3359"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "MCA",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "mca.suprnova.cc:8494"
+                ],
+                "ssl_urls": [
+                    "mca.suprnova.cc:8495"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "mca.suprnova.cc:8496"
+                ],
+                "ssl_urls": [
+                    "mca.suprnova.cc:8497"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "mercahash",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "SVY",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "svy.suprnova.cc:8484"
+                ],
+                "ssl_urls": [
+                    "svy.suprnova.cc:8485"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "svy.suprnova.cc:8486"
+                ],
+                "ssl_urls": [
+                    "svy.suprnova.cc:8487"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "solvyren",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "PROX",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "proxi.suprnova.cc:3355"
+                ]
+            },
+            {
+                "geo": "United States",
+                "urls": [
+                    "stratum-us.suprnova.cc:3355"
+                ]
+            },
+            {
+                "geo": "Asia Pacific",
+                "urls": [
+                    "stratum-apac.suprnova.cc:3355"
+                ]
+            }
+        ],
+        "miners": {
+            "custom": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "blake2b-256",
+                "pass": "",
+                "miner": "proxichorizo",
+                "template": "%WAL%",
+                "install_url": "https://github.com/ocminer/ProxiChorizo/releases/download/v2.1.3/proxichorizo-hiveos.tar.gz"
+            }
+        }
+    },
+    {
+        "coin": "VELA",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "vela.suprnova.cc:7601"
+                ]
+            },
+            {
+                "geo": "United States",
+                "urls": [
+                    "stratum-ord.suprnova.cc:7601"
+                ]
+            },
+            {
+                "geo": "Asia",
+                "urls": [
+                    "stratum-hkg.suprnova.cc:7601"
+                ]
+            },
+            {
+                "geo": "Europe SOLO",
+                "urls": [
+                    "vela.suprnova.cc:7602"
+                ]
+            }
+        ],
+        "miners": {
+            "custom": {
+                "url": "%URL%",
+                "algo": "vela",
+                "pass": "x",
+                "miner": "supr-meow-vela",
+                "template": "%WAL%.%WORKER_NAME%",
+                "install_url": "https://github.com/ocminer/supr-meow-vela/releases/download/v0.3.0/supr-meow-vela-0.3.0.tar.gz"
+            }
+        }
+    }
 ]
