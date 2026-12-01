@@ -1634,28 +1634,22 @@
         "geo": "Europe",
         "urls": [
           "hoohash-pepew.eu.mine.zpool.ca:8335"
-        ],
-        "ssl_urls": [
-          "hoohash-pepew.eu.mine.zpool.ca:58335"
         ]
       },
       {
         "geo": "North America",
         "urls": [
           "hoohash-pepew.na.mine.zpool.ca:8335"
-        ],
-        "ssl_urls": [
-          "hoohash-pepew.na.mine.zpool.ca:58335"
         ]
       }
     ],
     "miners": {
       "custom": {
-        "url": "%URL%",
+        "url": "stratum+tcp://%URL%",
         "algo": "hoohashv110",
-        "pass": "%WORKER_NAME%,c=BTC",
+        "pass": "c=BTC",
         "miner": "hoo_xpu",
-        "template": "%WAL%",
+        "template": "%WAL%.%WORKER_NAME%",
         "install_url": "https://htn.foztor.net/hoo_xpu.tar.gz",
         "user_config": "--pepepow"
       }
