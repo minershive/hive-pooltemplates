@@ -1,3 +1,18 @@
+##### 0.6-231@261130 2026-11-30
+*   ForgeMiner v2.1.3 (Improved Pearl mining on RTX 50 at about 6% less power, RTX 40 slightly faster; Improved NEB mining on every architecture: RTX 20 +17%, AMD +18% to +71%; Improved Quantus mining up to +3% on RTX 20 and CMP; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.9.2 (Added since v3.9.1 and improved algorithm `neb` for mining NEB/Neural Engine Byte for NVIDIA GPUS, fee 1.5%; Fixed broken algorithm `randomjuno`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   NekoMiner v0.22.3 (Initial support Pearl (PRL) added with a 0.5% devfee, currently better optimized for NVIDIA Ampere GPUs; NOTES: Please, see full changelog at https://github.com/nr800/nekominer/releases)
+*   PeakMiner v2.22.1 (Improved NEB mining: hashrate and efficiency; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune v2.4.3 (Most effecient miner on Pearl on 80% GPUs for now; Major CMP 50HX hashrate boost; Optimized for RTX 20+ series and professional cards; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   Suprminer v1.9.71 (Add support new coin mining MCA/Mercatura on `mercahash` algorithm; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261129 2026-11-29
+*   OneZeroMiner v1.8.7 (Efficiency improvement on `pearlhash` for 20xx, 30xx, 40xx, and 50xx cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.22.0 (Add support new coin mining `NEB` on `nebhash` algorithm, devfee 2%; Improved ParanO(1)d (NOID) mining on GTX 10, RTX 20, RTX 30, RTX 40 and RTX 50 series; Add new command line option `--exit-on-error` to stop instead of recovering, and let your mining OS restart the rig; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)  
+
+##### 0.6-231@261124 2026-11-24
+*   PeakMiner v2.21.0 (Add new coin for mining `xtmc29` XTM on `cuckaroo 29`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+
 ##### 0.6-231@261123 2026-11-23
 *   ForgeMiner v2.1.2 (Add new coin: NEB; Improved hashrate on PROX/Proxima mining up to +26 % on the RTX 20, 30 and 40 series; Add support PROX/Proxima mining on the AMD RX 400/500 and RX Vega 56/64; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
 *   SRBMiner-Multi v3.9.0 (Improvements on algorithm `quantus` for NVIDIA GPUs; Fine tuned many NVIDIA GPUs on algorithm `pearlhash`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
