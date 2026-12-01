@@ -44,14 +44,7 @@
             }
         ],
         "miners": {
-            "custom": {
-                "url": "%URL%",
-                "algo": "nebhash",
-                "pass": "x",
-                "miner": "ffgn-hive",
-                "template": "%WAL%.%WORKER_NAME%",
-                "install_url": "https://github.com/pepsykolya/FreeForGemNeb/releases/download/v1.0.14/ffgn-hive-1.0.14.tar.gz"
-            }
+            "_prototype": "miners_nebhash"
         }
     },
     {
@@ -89,90 +82,6 @@
             "srbminer": {
                 "url": "%URL%",
                 "algo": "randomepic",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            }
-        }
-    },
-    {
-        "coin": "XNA",
-        "servers": [
-            {
-                "geo": "Europe (Frankfurt)",
-                "urls": [
-                    "xna.koboldpool.com:3670"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_kawpow",
-            "rigel": {
-                "url": "%URL%",
-                "algo": "kawpow",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%",
-                "user_config": "--coin xna"
-            }
-        }
-    },
-    {
-        "coin": "ABEL",
-        "note": "GPU (ABEL-ETHash), needs 8 GB of GPU memory or more",
-        "servers": [
-            {
-                "geo": "Europe (Frankfurt)",
-                "urls": [
-                    "abelgpu.koboldpool.com:3730"
-                ]
-            }
-        ],
-        "miners": {
-            "rigel": {
-                "url": "stratum+tcp://%URL%",
-                "algo": "abelian",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            },
-            "teamredminer": {
-                "url": "stratum+tcp://%URL%",
-                "algo": "abel",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            }
-        }
-    },
-    {
-        "coin": "ZANO",
-        "servers": [
-            {
-                "geo": "Europe (Frankfurt)",
-                "urls": [
-                    "zano.koboldpool.com:3710"
-                ]
-            }
-        ],
-        "miners": {
-            "rigel": {
-                "url": "stratum+tcp://%URL%",
-                "algo": "progpowz",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            },
-            "srbminer": {
-                "url": "%URL%",
-                "algo": "progpow_zano",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            },
-            "t-rex": {
-                "url": "%URL%",
-                "algo": "progpowz",
-                "pass": "x",
-                "template": "%WAL%.%WORKER_NAME%"
-            },
-            "wildrig-multi": {
-                "url": "stratum+tcp://%URL%",
-                "algo": "progpowz",
                 "pass": "x",
                 "template": "%WAL%.%WORKER_NAME%"
             }
