@@ -1628,24 +1628,24 @@
     }
   },
   {
-    "coin": "PEPEW",
+    "coin": "Zpool-hoohash-pepew",
     "servers": [
       {
         "geo": "Europe",
         "urls": [
           "hoohash-pepew.eu.mine.zpool.ca:8335"
+        ],
+        "ssl_urls": [
+          "hoohash-pepew.eu.mine.zpool.ca:58335"
         ]
       },
       {
         "geo": "North America",
         "urls": [
           "hoohash-pepew.na.mine.zpool.ca:8335"
-        ]
-      },
-      {
-        "geo": "South East Asia",
-        "urls": [
-          "hoohash-pepew.sea.mine.zpool.ca:8335"
+        ],
+        "ssl_urls": [
+          "hoohash-pepew.na.mine.zpool.ca:58335"
         ]
       }
     ],
@@ -1653,9 +1653,9 @@
       "custom": {
         "url": "%URL%",
         "algo": "hoohashv110",
-        "pass": "c=PEPEW,zap=PEPEW",
+        "pass": "%WORKER_NAME%,c=BTC",
         "miner": "hoo_xpu",
-        "template": "%WAL%.%WORKER_NAME%",
+        "template": "%WAL%",
         "install_url": "https://htn.foztor.net/hoo_xpu.tar.gz",
         "user_config": "--pepepow"
       }
