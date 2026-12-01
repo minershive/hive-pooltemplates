@@ -99,5 +99,29 @@
         "miners": {
             "_prototype": "miners_pearlhash"
         }
+    },
+    {
+        "coin": "BTC1",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "btc1.rabidmining.com:6533"
+                ]
+            },
+            {
+                "geo": "Germany (rented hashrate)",
+                "urls": [
+                    "btc1.rabidmining.com:6543"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
     }
 ]
