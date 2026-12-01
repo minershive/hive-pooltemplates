@@ -1,27 +1,213 @@
 [
-    {
-        "pool": {
-            "name": "RustyKaspa",
-            "url": "https://rustykaspa.org",
-            "fee": 0,
-            "type": "SOLO"
-        }
-    },
-    {
-        "coin": "KAS",
-        "servers": [
-            {
-                "geo": "Global",
-                "urls": [
-                    "rkstratum.rustykaspa.org:5555"
-                ]
-            }
-        ],
-        "miners": {
-            "asicminer": {
-                "url": "stratum+tcp://%URL%",
-                "template": "%WAL%.%WORKER_NAME%"
-            }
-        }
+  {
+    "pool": {
+      "name": "RustyKaspa",
+      "url": "https://rustykaspa.org",
+      "fee": 1,
+      "type": "SOLO, PPLNS"
     }
+  },
+  {
+    "coin": "KAS",
+    "servers": [
+      {
+        "geo": "Multicoin Solo (6666)",
+        "urls": [
+          "stratum.rustykaspa.org:6666",
+          "mining.dablacksplash.online:6666"
+        ]
+      },
+      {
+        "geo": "Multicoin Solo (5555)",
+        "urls": [
+          "stratum.rustykaspa.org:5555",
+          "mining.dablacksplash.online:5555"
+        ]
+      },
+      {
+        "geo": "Solo direct (7666)",
+        "urls": ["mining.dablacksplash.online:7666"]
+      }
+    ],
+    "miners": {
+      "_prototype": "miners_kaspa",
+      "asicminer": {
+        "url": "stratum+tcp://%URL%",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
+  },
+  {
+    "coin": "ZKAS",
+    "servers": [
+      {
+        "geo": "KAS+ZKAS merge (6666) — wallet=KAS addr, password=full zkas:… addr",
+        "urls": [
+          "stratum.rustykaspa.org:6666",
+          "mining.dablacksplash.online:6666"
+        ]
+      },
+      {
+        "geo": "KAS+ZKAS merge (5555) — wallet=KAS addr, password=full zkas:… addr",
+        "urls": [
+          "stratum.rustykaspa.org:5555",
+          "mining.dablacksplash.online:5555"
+        ]
+      },
+      {
+        "geo": "KAS+ZKAS merge (7666) — wallet=KAS addr, password=full zkas:… addr",
+        "urls": ["mining.dablacksplash.online:7666"]
+      }
+    ],
+    "miners": {
+      "_prototype": "miners_kaspa",
+      "asicminer": {
+        "url": "stratum+tcp://%URL%",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "srbminer": {
+        "url": "%URL%",
+        "algo": "kaspa",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "lolminer": {
+        "algo": "KASPA",
+        "dalgo": "KASPADUAL",
+        "pass": "x",
+        "port": "%URL_PORT%",
+        "server": "%URL_HOST%",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "teamredminer": {
+        "url": "%URL%",
+        "algo": "kas",
+        "dalgo": "kas",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "gminer": {
+        "algo": "kheavyhash",
+        "pass": "x",
+        "port": "%URL_PORT%",
+        "server": "%URL_HOST%",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "rigel": {
+        "url": "%URL%",
+        "algo": "kheavyhash",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "nanominer": {
+        "url": "%URL%",
+        "algo": "heavyhash",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
+  },
+  {
+    "coin": "BTC",
+    "servers": [
+      {
+        "geo": "Solo",
+        "urls": ["mining.dablacksplash.online:3333"]
+      },
+      {
+        "geo": "PPLNS",
+        "urls": [
+          "btc.stratum.rustykaspa.org:3334",
+          "mining.dablacksplash.online:3334"
+        ]
+      }
+    ],
+    "miners": {
+      "asicminer": {
+        "url": "stratum+tcp://%URL%",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
+  },
+  {
+    "coin": "XBT",
+    "servers": [
+      {
+        "geo": "Solo Blake2b",
+        "urls": ["mining.dablacksplash.online:23334"]
+      }
+    ],
+    "miners": {
+      "asicminer": {
+        "url": "stratum+tcp://%URL%",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
+  },
+  {
+    "coin": "BCH",
+    "servers": [
+      {
+        "geo": "Solo",
+        "urls": ["mining.dablacksplash.online:8669"]
+      }
+    ],
+    "miners": {
+      "asicminer": {
+        "url": "stratum+tcp://%URL%",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
+  },
+  {
+    "coin": "XMR",
+    "servers": [
+      {
+        "geo": "Solo",
+        "urls": ["mining.dablacksplash.online:3335"]
+      },
+      {
+        "geo": "PPLNS",
+        "urls": [
+          "xmr.stratum.rustykaspa.org:3336",
+          "mining.dablacksplash.online:3336"
+        ]
+      }
+    ],
+    "miners": {
+      "_prototype": "miners_randomx"
+    }
+  },
+  {
+    "coin": "QUAN",
+    "servers": [
+      {
+        "geo": "Solo SRBMiner TCP",
+        "urls": ["mining.dablacksplash.online:9846"]
+      }
+    ],
+    "miners": {
+      "_prototype": "miners_quantus"
+    }
+  },
+  {
+    "coin": "PRL",
+    "servers": [
+      {
+        "geo": "Solo",
+        "urls": [
+          "pearl.stratum.rustykaspa.org:3337",
+          "mining.dablacksplash.online:3337"
+        ]
+      }
+    ],
+    "miners": {
+      "_prototype": "miners_pearlhash"
+    }
+  }
 ]
