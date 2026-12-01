@@ -1317,5 +1317,51 @@
     "miners": {
       "_prototype": "miners_cryptix"
     }
+  },
+  {
+    "coin": "TAPE",
+    "servers": [
+      {
+        "geo": "Europe",
+        "urls": [
+          "stratum-eu.rplant.xyz:7066"
+        ],
+        "ssl_urls": [
+          "stratum-eu.rplant.xyz:17066"
+        ]
+      },
+      {
+        "geo": "Asia",
+        "urls": [
+          "stratum-asia.rplant.xyz:7066"
+        ],
+        "ssl_urls": [
+          "stratum-asia.rplant.xyz:17066"
+        ]
+      },
+      {
+        "geo": "North America",
+        "urls": [
+          "stratum-na.rplant.xyz:7066"
+        ],
+        "ssl_urls": [
+          "stratum-na.rplant.xyz:17066"
+        ]
+      }
+    ],
+    "miners": {
+      "suprminer": {
+        "url": "%URL%",
+        "algo": "noid",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      },
+      "srbminer": {
+        "url": "%URL%",
+        "algo": "noid",
+        "pass": "x",
+        "template": "%WAL%.%WORKER_NAME%"
+      }
+    }
   }
 ]
