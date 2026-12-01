@@ -1651,5 +1651,51 @@
     "miners": {
       "_prototype": "miners_nebhash"
     }
+  },
+  {
+    "coin": "PROX",
+    "servers": [
+      {
+        "geo": "Europe",
+        "urls": [
+          "eu.prox.k1pool.com:9701"
+        ],
+        "ssl_urls": [
+          "eu.prox.k1pool.com:9701"
+        ]
+      },
+      {
+        "geo": "USA",
+        "urls": [
+          "us.prox.k1pool.com:9701"
+        ]
+      },
+      {
+        "geo": "Asia",
+        "urls": [
+          "cn.prox.k1pool.com:9701"
+        ],
+        "ssl_urls": [
+          "cn.prox.k1pool.com:9701"
+        ]
+      }
+    ],
+    "miners": {
+      "rgminer": {
+        "url": "%URL%",
+        "algo": "proxima",
+        "proto": "k1pool",
+        "worker": "%WORKER_NAME%",
+        "template": "%WAL%",
+        "pass": "x"
+      },
+      "forgeminer": {
+        "url": "%URL%",
+        "algo": "prox",
+        "template": "%WAL%",
+        "worker": "%WORKER_NAME%",
+        "pass": "x"
+      }
+    }
   }
 ]
