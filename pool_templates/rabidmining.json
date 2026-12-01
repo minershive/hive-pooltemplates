@@ -20,5 +20,56 @@
         "miners": {
             "_prototype": "miners_nebhash"
         }
+    },
+    {
+        "coin": "NOID",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "noid.rabidmining.com:9833"
+                ]
+            },
+            {
+                "geo": "Singapore",
+                "urls": [
+                    "asia-noid.rabidmining.com:9833"
+                ]
+            },
+            {
+                "geo": "USA West",
+                "urls": [
+                    "na-west-noid.rabidmining.com:9833"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "parano1d",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
     }
 ]
