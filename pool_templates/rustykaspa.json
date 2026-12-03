@@ -45,6 +45,7 @@
             {
                 "geo": "Solo",
                 "urls": [
+                    "btc.stratum.rustykaspa.org:3333",
                     "mining.dablacksplash.online:3333"
                 ]
             },
@@ -70,7 +71,27 @@
             {
                 "geo": "Solo",
                 "urls": [
+                    "blake2b.stratum.rustykaspa.org:23334",
                     "mining.dablacksplash.online:23334"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "BCH",
+        "servers": [
+            {
+                "geo": "Solo",
+                "urls": [
+                    "bch.stratum.rustykaspa.org:8669",
+                    "mining.dablacksplash.online:8669"
                 ]
             }
         ],
@@ -88,6 +109,7 @@
             {
                 "geo": "Solo",
                 "urls": [
+                    "xmr.stratum.rustykaspa.org:3335",
                     "mining.dablacksplash.online:3335"
                 ]
             },
@@ -104,6 +126,25 @@
         }
     },
     {
+        "coin": "LTC",
+        "servers": [
+            {
+                "geo": "Solo",
+                "urls": [
+                    "ltc.stratum.rustykaspa.org:3338",
+                    "mining.dablacksplash.online:3338"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
         "coin": "QUAN",
         "servers": [
             {
@@ -115,6 +156,36 @@
         ],
         "miners": {
             "_prototype": "miners_quantus"
+        }
+    },
+    {
+        "coin": "PRL",
+        "servers": [
+            {
+                "geo": "Solo",
+                "urls": [
+                    "pearl.stratum.rustykaspa.org:3337",
+                    "mining.dablacksplash.online:3337"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_pearlhash"
+        }
+    },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Solo",
+                "urls": [
+                    "neb.stratum.rustykaspa.org:3339",
+                    "mining.dablacksplash.online:3339"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
         }
     }
 ]
