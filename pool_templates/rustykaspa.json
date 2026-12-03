@@ -40,11 +40,44 @@
         }
     },
     {
+        "coin": "ZKAS",
+        "servers": [
+            {
+                "geo": "Solo (6666)",
+                "urls": [
+                    "stratum.rustykaspa.org:6666",
+                    "mining.dablacksplash.online:6666"
+                ]
+            },
+            {
+                "geo": "Solo (5555)",
+                "urls": [
+                    "stratum.rustykaspa.org:5555",
+                    "mining.dablacksplash.online:5555"
+                ]
+            },
+            {
+                "geo": "Solo direct (7666)",
+                "urls": [
+                    "mining.dablacksplash.online:7666"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
         "coin": "BTC",
         "servers": [
             {
                 "geo": "Solo",
                 "urls": [
+                    "btc.stratum.rustykaspa.org:3333",
                     "mining.dablacksplash.online:3333"
                 ]
             },
@@ -70,6 +103,7 @@
             {
                 "geo": "Solo",
                 "urls": [
+                    "blake2b.stratum.rustykaspa.org:23334",
                     "mining.dablacksplash.online:23334"
                 ]
             }
@@ -88,6 +122,7 @@
             {
                 "geo": "Solo",
                 "urls": [
+                    "xmr.stratum.rustykaspa.org:3335",
                     "mining.dablacksplash.online:3335"
                 ]
             },
