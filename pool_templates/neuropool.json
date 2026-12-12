@@ -67,8 +67,20 @@
                 ]
             }
         ],
-        "description": "This pool is intended to be used with the official PhiHash miner (phihashminer) as a custom miner in HiveOS.\n\nDownload URL:\nhttps://github.com/PhicoinProject/phihashminer_v2/releases/latest/download/phihashminer.tar.gz\n\nExample configuration (Custom miner):\nURL: stratum+tcp://eu.neuropool.net:10100\nWALLET: <your PHI address>\nWORKER: <rig name>\nPASSWORD: x\nExtra args: -G"
-      
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "phihash",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "wildrig-multi": {
+                "url": "%URL%",
+                "algo": "phihash",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
     },{
         "coin": "RIN",
         "servers": [
@@ -92,7 +104,7 @@
             }
         ],
         "miners": {
-            "srbminer-multi": {
+            "srbminer": {
                 "algo": "rinhash",
                 "url": "%URL%",
                 "template": "%WAL%.%WORKER_NAME%"

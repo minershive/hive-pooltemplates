@@ -30,37 +30,36 @@
 		}
 	},
 	{
-		"coin": "XMR",
+		"coin": "QUAN",
 		"servers": [
 			{
-				"geo": "France-P2P",
+				"geo": "Global",
 				"urls": [
-					"p2pxmrski.jetskipool.ai:5555"
+					"quantus.jetskipool.ai:7070"
 				]
 			}
 		],
 		"miners": {
-			"_prototype": "miners_randomx"
+			"custom": {
+				"url": "%URL%",
+				"miner": "quantuski",
+				"template": "%WAL%.%WORKER_NAME%",
+				"install_url": "https://dl2.jetskipool.ai/quantuski-latest.tar.gz"
+			}
 		}
 	},
-	{
-		"coin": "XEL",
-		"servers": [
-			{
-				"geo": "France",
-				"urls": [
-					"fr.xelskipool.xyz:9191"
-				]
-			},
-			{
-				"geo": "Canada",
-				"urls": [
-					"na.xelskipool.xyz:9191"
-				]
-			}
-		],
-		"miners": {
-			"_prototype": "miners_xelishashv3"
-		}
-	}
+ {
+  "coin": "PRL",
+  "servers": [
+  {
+   "geo": "Global",
+   "urls": [
+    "pearlski.jetskipool.ai:6970"
+   ]
+  }
+  ],
+  "miners": {
+   "_prototype": "miners_pearlhash"
+  }
+ }
 ]

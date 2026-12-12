@@ -1,3 +1,300 @@
+##### 0.6-231@261130 2026-11-30
+*   ForgeMiner v2.1.3 (Improved Pearl mining on RTX 50 at about 6% less power, RTX 40 slightly faster; Improved NEB mining on every architecture: RTX 20 +17%, AMD +18% to +71%; Improved Quantus mining up to +3% on RTX 20 and CMP; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.9.2 (Added since v3.9.1 and improved algorithm `neb` for mining NEB/Neural Engine Byte for NVIDIA GPUS, fee 1.5%; Fixed broken algorithm `randomjuno`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   NekoMiner v0.22.3 (Initial support Pearl (PRL) added with a 0.5% devfee, currently better optimized for NVIDIA Ampere GPUs; NOTES: Please, see full changelog at https://github.com/nr800/nekominer/releases)
+*   PeakMiner v2.22.1 (Improved NEB mining: hashrate and efficiency; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune v2.4.3 (Most effecient miner on Pearl on 80% GPUs for now; Major CMP 50HX hashrate boost; Optimized for RTX 20+ series and professional cards; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   Suprminer v1.9.71 (Add support new coin mining MCA/Mercatura on `mercahash` algorithm; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261129 2026-11-29
+*   OneZeroMiner v1.8.7 (Efficiency improvement on `pearlhash` for 20xx, 30xx, 40xx, and 50xx cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.22.0 (Add support new coin mining `NEB` on `nebhash` algorithm, devfee 2%; Improved ParanO(1)d (NOID) mining on GTX 10, RTX 20, RTX 30, RTX 40 and RTX 50 series; Add new command line option `--exit-on-error` to stop instead of recovering, and let your mining OS restart the rig; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)  
+
+##### 0.6-231@261124 2026-11-24
+*   PeakMiner v2.21.0 (Add new coin for mining `xtmc29` XTM on `cuckaroo 29`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+
+##### 0.6-231@261123 2026-11-23
+*   ForgeMiner v2.1.2 (Add new coin: NEB; Improved hashrate on PROX/Proxima mining up to +26 % on the RTX 20, 30 and 40 series; Add support PROX/Proxima mining on the AMD RX 400/500 and RX Vega 56/64; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.9.0 (Improvements on algorithm `quantus` for NVIDIA GPUs; Fine tuned many NVIDIA GPUs on algorithm `pearlhash`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   Suprminer v1.9.57 (Prepares for Pearl's FP8 upgrade; Faster NEB mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   PeakMiner v2.21.0rc2 (Add new coin for mining `xtmc29` XTM on `cuckaroo 29`; NOTES: Need manual version selection on miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   Fixed NekoMiner v0.21.0 package
+*   Fixed OneZeroMiner stats
+   
+##### 0.6-231@261121 2026-11-21
+*   ForgeMiner v2.1.1 (Changes vs v1.9.2: Add new coins: PROX/Proxima, Zano, CSD/Compute Substrate; Improved mining performance on most algorithm; Improved Nvidia OC options; Add support Qubitcoin and Conflux on AMD GPUs; Lowered devfee on Pearl, Quantus and NOID to 1%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.8.9 (Changes vs v3.8.6: Efficiency improvements on algorithm `pearlhash` for NVIDIA 3000..5000 series GPUs; Improved fine-tuner feature; Lowered to 0% devfee for algorithm `fishhash`; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.6 (Efficiency `pearlhash` improvement for 30xx, 40xx, and 50xx series; Performance `pearlhash` improvement for 20xx and CMP 40/50HX; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.20.9 (Hashrate efficiency on `pearlhash` improved on RTX 20/30/40/50 series cards; Higher Quantus hashrate on the whole RTX line; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   RGMiner v1.1.7 (Added support mining PROX/Proxima coin; Improved mining efficiency across most of supported alrorithms; Improved miner telemetry and overclocking; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)  
+*   WildRig-Multi v0.52.3 (Improved `pearlhash` power efficiency up to 4% for NVIDIA RTX 20/30/40/50 series GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.21.0 (Changes vs v0.19.3: Added NVIDIA overclock controls; Added `blake2b_prox` for PROX/Proxima with 1% devfee in v0.20.3; Reduced devfee for mining RigorChain to 2% since v0.19.6; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune v2.4.1 (Better efficiency on the 30/40/50 series: more hashrate at the same power, or less power at the same hashrate; Add support setting for 405/810 MHz memory clock for NVIDIA RTX 20 / 30 / 40 and professional cards; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.82 (Improved `pearlhash` hashrate for AMD 7000/9000 series and Nvidia 20/30/40/50 series GPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   Suprminer v1.9.52 (Adds NEB/Neural Engine Byte proof-of-training mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261109 2026-11-09
+*   WildRig-Multi v0.52.1 (Improved `pearlhash` power efficiency up to 8% for NVIDIA GPUs; Iimproved pearlhash for AMD gpu's; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   PearlFortune v2.3.9 (Performance optimization for the 30/40/50 / Pro series; Supports multiple servers and SOCKS5 proxies; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+ 
+##### 0.6-231@261108 2026-11-08
+*   ForgeMiner v1.9.2 (Improved Quantus on the NVIDIA RTX 30/40/50 series; Fixed support AMD RX 7000 series cards; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v3.8.6 (Improved efficiency on algorithm `pearlhash` for NVIDIA 3000, 4000 and 5000 GPUs; Improvements on algorithm `quantus` for NVIDIA 2000 and 5000 series GPUs; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.5 (Added experimental support for locking memory clock of CMP 30/40/50/70/90 HX at 5000, 810, and 405 MHz which brings 20..50% more efficiency to cmp cards on all core algos; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.20.7 (Improved Pearl and Quantus hashrate and better hashrate per watt on GTX 16, RTX 20, RTX 30 and RTX 40 series cards when the memory clock is locked at 405 or 810 MHz with `--gpu-lmem 405` or `--gpu-lmem 810`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   WildRig-Multi v0.51.9 (Improved network backend for `pearlhash`, less stales now; Improved `pearlhash` efficiency for NVIDIA RTX 2000, 3000, 4000 and 5000 series GPUs; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   PearlFortune v2.3.8 (Performance ~2–3% optimization for the 20 series; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.70 (Improved pearl hashrate/efficiency on Nvidia Ampere, Ada, Blackwell and AMD RDNA4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   cpuMiner-opt-Rplant v6.0.26 (Add `rx/opca` algo for mining OPCA/Opacra; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   Suprminer v1.9.35 (Various NOID/TAPE improvements & fixes; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   TeamBlackMiner v2.45 (Added NVIDIA and AMD support for `pearlhash`; Added NVIDIA and AMD support for `autolykos2`; Fixed GPU stats for older AMD cards; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.27)
+
+##### 0.6-231@261029 2026-10-29
+*   SRBMiner v3.8.2 (Improvements to efficiency fine-tuner feature; Minor improvements on algorithm `pearlhash` for NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PearlFortune Miner v2.3.6 (Improved mining performance across all supported GPU series; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@261028 2026-10-28
+*   ForgeMiner v1.9.0 (Add support `ironfish` for Nvidia and AMD GPUs; Improved efficiency on `pearhash` for RTX 30/40 series, less power draw ~7%; Fixed `pearlhash` on GTX 16 series; Many other improvemnets and bug fixes; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.8.1 (New feature: efficiency fine-tuner for your existing OC; Improvements on algorithm `quantus` for NVIDIA GPUs; Improvements on algorithm `noid` for AMD GPUs; Improvements on algorithm `pearlhash` for NVIDIA A100/CMP170HX; Minor improvements on algorithm `pearlhash` for NVIDIA 20xx and newer GPUs; Added parameters `--gpu-power-tuner` and `--gpu-power-tuner-loss`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.20.3 (Fixed a crash on RTX 20xx while Pearl and had to be restarted; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+
+##### 0.6-231@261026 2026-10-26
+*   PeakMiner v2.20.2 (Higher hashrate on Pearl mining on RTX 20xx and newer Nvidia GPUs; Higher hashrate on Quantus mining on RTX 20xx Nvidia GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   OneZeroMiner v1.8.4 (Efficiency `pearlhash` improvement for 30xx, 40xx, and 50xx series by 2%; Minor performance `pearlhash` improvement of both kernel 1 and kernel 2 for Turing - 20xx series and CMP 50HX; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig v0.51.8 (Minor `pearlhash` improvements to NVIDIA RTX 3000, 4000 and 5000 series GPUs; Improved `pearlhash` for NVIDIA A100/CMP 170HX and AMD RDNA2/RDNA3; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.19.3 (Improved `poscan` hashrate; vs 0.18.0: Added `sha3_256` algorithm for mining RigorChain; Improved `quantus` hashrate on Nvidia Turing and newer; Improved `btxv4` hashrate on Nvidia Ada and Blackwell; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune Miner v2.3.5 (Improved stability; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.52 (Fixed `pearl` hashrate for Nvidia Blackwell; Optimized `quantus` on Nvidia Blackwell; Optimized `pearl` + `c29` for AMD RDNA 1-4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   DankMiner v1.5.5a (Improved Quantus mining on Nvidia Ada; NOTES: Please, see full changelog at https://github.com/DankMiner/DankMiner/releases)
+
+##### 0.6-231@261023 2026-10-23
+*   ForgeMiner v1.8.9 (Add support for AMD Radeon 5000+ series and newer for every coin supported by miner; Improved Quantus and NOID on NVIDIA; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.20.0 (Higher `pearlhash` hashrate on RTX 50xx; Bug fixes for `pearlhash` on RTX 30xx and RTX 40xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.8.0 (Improvements on algorithm `pearlhash` for NVIDIA 30xx/40xx series GPUs; Minor improvements on algorithm `pearlhash` for NVIDIA 50xx series GPUs; Minor improvements on algorithm `quantus` for AMD RX4xx/RX5xx GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.3 (Improved `pearlhash` for 20xx series and newer Nvidia GPUs with locked mem at 810 MHz; Quantus performance improvement from 2% to 4% and ~10% for A100/H100; Parano1d performance improvement; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   RGMiner v1.1.4 (Improved Pearl mining efficiency on RTX 20/30/40/50 series and CMP 40HX/50HX/70HX/90HX; Improved Quantus mining efficiency on RTX 20 and newer, depending on GPU family; Improved Nockchain mining efficiency by dropping power draw, depending on GPU family; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   WildRig v0.51.7 (Improved `pearlhash` power efficiency up to 4% for NVIDIA 3000, 4000 and 5000 series GPUs; Improved `pearlhash` for AMD 9070/9060 XT, NVIDIA Tesla V100; Decreased amount of stale shares for `pearlhash`; Improved `qhash` for NVIDIA and AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.18.0 (Add support `equihash 144/5`; Add initial support for `quantus`; Improved `vela`; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   BzMiner v100.50 (Improved `pearlhash` on Nvidia 30 and newer GPUs; Improved `quantus` Nvidia 30 and newer GPUs;  Improvements on c29 cpu usage; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   PearlFortune Miner v2.3.4 (Significantly optimized system RAM and VRAM usage; Significantly improved mining performance for RTX 20 Series and CMP 40HX / 50HX GPUs; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   CPUminer-Opt-Rplant v6.0.24a (Add algo `verushash` support: VerusHash v2.2; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261017 2026-10-17
+*   WildRig v0.51.5 (Improved `pearlhash` up to 5% for NVIDIA 3000 and 4000 series GPUs by locking memory clocks at 810Mhz for maximum performance; Slightly better `--pearlhash-kernel 2` for NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   OneZeroMiner v1.8.2 (Added support `poseidon2b` for NOID mining on all Nvidia GPUs, dev fee 1%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   NekoMiner v0.16.3 (Added `vela` algorithm, the model ~1.2 GB is downloaded on first start; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   Suprminer v1.9.32 (Improves `noid` mining performance across supported NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261015 2026-10-15
+*   PeakMiner v2.19.1 (Fixed hashrate drop on Quantus; Fixed hashrate drop and stability improvements on Pearl; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   NekoMiner v0.15.0 (Added `cmfd` algorithm, the model ~6.4G is downloaded on first start; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   CPUminer-Opt-Rplant v6.0.23 (Add `randomgnr` algo for mining GNR/Genoryn; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261014 2026-10-14
+*   ForgeMiner v1.8.8 (Improved Pearl mining efficiency with new kernels for RTX 30/40/50 and the CMP 70HX/90HX; Improved Quantus mining efficiency for the RTX 30/40; Improved NOID mining efficiency for the RTX 30/40/50; Reduced memory usage on Pearl mining; Bug fixes; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.19.0 (Higher hashrate and better efficiency for Compute Substrate/CSD,  Midstate/MDS and ParanO(1)d/NOID; Reduced power usage on Pearl mining by locking the memory clock at 810 MHz is now supported on RTX 30xx/40xx/50xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.7.6 (Improvements on algorithm `pearlhash` for NVIDIA 3000, 4000 series GPUs; Improvements on algorithm `quantus` for NVIDIA and AMD GPUs; Minor improvements on algorithm `noid` for NVIDIA 3000,4000,5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v100.46 (Slight improvements on Pearl for Nvidia; Slight improvements on Quantus for Nvidia; Improved c29 on AMD RDNA 1-4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@261011 2026-10-11
+*   RGMiner v1.1.3b (Improved `Pearl` mining efficiency on RTX 30/40/50 series and CMP 70HX/90HX; Improved `Quantus` mining efficiency on Turing and newer, depending on GPU family; Improved `Nockchain` mining efficiency on Turing and newer GPUs, depending on GPU family; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   OneZeroMiner v1.8.1 (`Quantus` performance improvement ~3%; Bug fixes; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   Suprminer v1.9.31 (Adds `xnt` algorithm for GPU mining XNT / Neptune Privacy; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261010 2026-10-10
+*   ForgeMiner v1.8.6 (Improvements `quantus` by using new kernels on every generation: about +11% on the RTX 20-series, +7% on the RTX 30-series, +8% on the RTX 40-series and +14% on the RTX 50-series, with hashrate per watt up by about the same; Improveemnts `pearlhash` for GTX 10-series about +55% hashrate and +34% hashrate per watt on a GTX 1080 Ti; CMP 40HX/50HX now mine the same tuned kernel as the RTX 20-series; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.7.5 (Improvements on algorithm `noid` for NVIDIA and AMD GPUs; Improvements on algorithm `quantus` for NVIDIA GPUs and some some AMD GPUs; Improvements on algorithm `pearlhash` for NVIDIA 2000 and 5000 series GPUs; Added support for NVIDIA SM80 (A100, CMP170HX) on algorithm `noid`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.18.3 (Higher `quantus` hashrate, and a smaller gap between the hashrate the miner reports and pool hashrate; Higher `quantus` hashrate on NVIDIA Pascal, Volta, Turing families and A100/CMP170HX v2.18.2; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   OneZeroMiner v1.8.0 (Improved `pearlhash` by adding a new compact kernel `--kernel 2` for locked 810 memory clock for Ampere, Ada, and Blackwell cards, also performance improvement of the primary kernel mem 5001/7001/unlocked for all supported cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig v0.51.4 (Implemented power efficient kernel for `pearlhash` via parameter `--pearlhash-kernel 2`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.14.60 (Equihash 192/7: minor hashrate improvement on Pascal and Turing; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   Suprminer v1.9.30 (NOID is faster on RTX 50-, 40- and 30-series GPUs. Every other algorithm and GPU is unchanged; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)   
+
+##### 0.6-231@261008 2026-10-08
+*   SRBMiner v3.7.3 (New experimental NVIDIA `pearlhash` kernels are now the DEFAULT for Ampere, Ada and Blackwell - kernels are significantly more efficient and need new OC settings, e.g., memory clock can now be locked at 810MHz; Improvements on algorithm `pearlhash` for AMD GPUs; Improvements on algorithm `quantus` for NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.18.1 (Fixed Quantus for AMD Polaris RX 470/RX 480/RX 570/RX 580 on older amdgpu-pro 20.x runtime AMD OpenCL drivers; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.9 (Optimized memory usage; Improved mining performance for RTX 30 Series GPUs; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   Suprminer v1.9.28 (Add new algorithm `npt` for the Neptune Cash HardforkDelta PoW, requieres Nvidia Ampere and newer GPUs, removed old pre-fork 'neptune' and 'xnt' code; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261006 2026-10-06
+*   RGMiner v1.1.2 (Improved `pearlhash` performance depending on GPUs, e.g.: CMP 170HX hashrate by 0.7%, CMP 70HX/90HX hashrate by 1.3%, RTX 40 series energy efficiency improved by 7% and RTX 50 series energy efficiency by 8.5%; Improved `quantus` hashrate depending on GPUs, e.g. RTX 20 series by 1.1%, RTX 30 series by 0.9%, RTX 40 series by 0.7%, RTX 50 series by 0.3%; Reduced rejected shares by 10% on `quantus`; Reduced binary size, RAM usage, and system load average across all algorithms; Fixed GPU mapping with nonstandard PCIe device ordering; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   SRBMiner v3.7.2 (Added new experimental code for `pearlhash` for Nvidia 30/40/50 series; Improvements on algorithm `quantus` for NVIDIA and AMD GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.7.9 (Performance improvement on `quantus` for Turing, Ampere, Ada, and Blackwell cards, by 5..10% depending on GPUs arch; Significant performance improvement on `quantus` for Pascal GPUs: ~80% for P100 and ~20% for the consumer GPUs; Added `--cpu-check` flag, default is false, but if set true then miner will verify shares found on cpu before sending them to the pool; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.18.0 (Bug fixes and a steadier mining loop on `quantus`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.21 (Add `yespowerksh` algo for mining KSH / Korsh; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261005 2026-10-05
+*   PeakMiner v2.17.7 (Improved `quantus` on AMD Polaris by +3.2%, on the RX 470/RX 570/RX 580 GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.5 (Huge `pearlhash` improvements on Nvidia Turing 20-series GPUs: about +43% hashrate on an RTX 2080 Ti, and about +30% more hashrate per watt; Improved `pearlhash` on Nvidia Ampere 30 series GPUs: about +4% hashrate and +3% hashrate per watt; Reduced stale shares rate on `pearlhash`; Improved `quantus`: about +4% on the RTX 30-series, +2% on the RTX 40-series and +2.5% on the RTX 20-series; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+
+##### 0.6-231@261004 2026-10-04
+*   PeakMiner v2.17.6 (Improved `quantus` hashrate on Tesla P100 by +21.3%; Improved `pearlhash` efficiency on CMP 90HX gains hashrate +2.6% and drops about 19W power consumption; Improved `pearlhash` hashrate on RTX 50xx and RTX PRO cards, from +0.5% to +1.5%; Fixed GPU utilization dropping on the H100, H200, B200 and B300; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.8 (Significantly improved mining performance across all supported GPU series; Drops support Kryptex Pool, only PearlFortune Pool supported; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   DankMiner v1.5.5 (Add support Quantus mining; Warthog OpenCL backend and startup repair; Corrected Xelis GPU selection; NOTES: Please, see full changelog at https://github.com/DankMiner/DankMiner/releases)
+  
+##### 0.6-231@261003 2026-10-03
+*   OneZeroMiner v1.7.8 (Added support for `quantus` algorithm on Nvidia GPUs Pascal and newer, dev fee ~2%; Minor `pearlhash` performance improvement for A100/CMP 170HX, dev fee ~2%; Added option `--intensity` for Quantus: comma separated list of values between 6 and 12, default is 8; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.17.6rc2 (Fixed GPU utilization dropping on the H100, H200, B200 and B300; NOTES: This version need manual selection v2.17.6 in miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.45 (Improvements on Pearl for Nvidia by ~2%; Improvements on Quantus on both AMD and Nvidia 30 and 50 series; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   Suprminer v1.9.27 (Improved Quantus performance; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   FiroMiner v1.5.3 (ethminer fork; CUDA 12.9 & OpenCL build; NOTES: Please, see full changelog at https://github.com/firoorg/firominer/releases)
+
+##### 0.6-231@261002 2026-10-02
+*   OneZeroMiner v1.7.7 (Added support `pearlhash` for Blackwell and Hopper: 50xx series, H100/H200/H800, B200; Significant performance improvement for the previously supported generations; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.17.6rc1 (Improved `pearlhash` on Nvidia CMP 90HX which gains +2.6% hashrate and drops about power consumption by 19W, also improved across the RTX 50xx and RTX PRO cards, from +0.5% to +1.5%; Improved Quantus mining on NVIDIA Tesla P100 which gains +21.3%; NOTES: This version need manual selection v2.17.6 in miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.19 (Add `rx/2b` algo RandomX v2 over the bitcoin header: CONN/ConnectCoin; Add `rx/arq` algo: PDC/Privacy Data Coin; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   RGminer: Improved integration
+
+##### 0.6-231@261001 2026-10-01
+*   RGMiner v1.1.1 (Improved Quantus mining: hashrate increased by 41% on Pascal, 4.4% on Turing, 1.7% on Ampere, 2.3% on Ada, and 0.7% on Blackwell, also fixed autotune on Ampere; Improved Nockchain mining: faster proof generation on all GPUs reduces the risk of orphaned blocks; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.5 (Improved Quantus mining on Pascal and Volta GPUs: GTX 1080 +3.8%, GTX 1070 +3.2%, GTX 1060 +2.7%, Tesla V100-SXM2 gains +10.3%; Bug fixes, and a steadier mining loop; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.41 (Improved mining `pearlhash`, `quantus`, `c29`, `cn` on Nvidia GTX 1660 series cards; Improved mining Pearl to 20 series Nvidia; Improved `quantus` on AMD GPUs; Minor `pearlhash` improvements to all AMD GPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   NekoMiner v0.14.59 (Equihash 192/7: small speedups on Ampere, Ada and Blackwell; NOTES: Please, see full changelog at https://github.com/nr800/nekominer/releases)
+*   Suprminer v1.9.26 (Faster Quantus on NVIDIA RTX 40-series "Ada" GPUs; Faster Quantus OpenCL arithmetic in the AMD / GTX 10-series; Improved Pearl mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@260930 2026-09-30
+*   ForgeMiner v1.8.4 (Reduced CPU load on Quantus mining; Quantus hashrate is slightly higher on almost every GPU; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   RGMiner v1.1.0 (Improved `pearlhash` on Blackwell by 1.4%; Added an SM60 backend for CMP 100-100 and Tesla P100 on Quantus mining; Fixed a pool connection error on PearlFortune on Pearl mining; Added `Nock-ZK` algorithm with dev-fee 2%, supported RabbitMiner pool; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   FiroMiner v1.5.2 (ethminer fork; CUDA 12.9 & OpenCL build; NOTES: Please, see full changelog at https://github.com/firoorg/firominer/releases)
+
+##### 0.6-231@260929 2026-09-29
+*   PeakMiner v2.17.4 (Improved `quantus` on Nvidia GTX 10xx series, Titan Xp and the Quadro P cards gain +18.7% to +22.4% hashrate, and +18.5% to +25.3% efficiency; Improved `quantus` on Nvidia Tesla V100 and Titan V gain +3.0% to +4.0% hashrate and up to +4.5% efficiency; Add support Nvidia Tesla P100 on `quantus`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.7.1 (Improvements on algorithm `quantus` for AMD and INTEL GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUminer-Opt-Rplant v6.0.17 (Add `towerwalk` algo — JTM/Jetsam; Add `rx/zecnero` algo — ZMR/Zecnero; Faster `yespower` and `power2b` on AMD EPYC; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   ForgeMiner: Improved integration
+
+##### 0.6-231@260928 2026-09-28
+*   PeakMiner v2.17.3 (Add support Quantus mining on AMD cards RX 400/500 "Polaris" and RX 5x00 Navi10 GPUs; Higher hashrate on Quantus mining and better efficiency on the GTX 10xx series, on the Tesla V100, and across the RTX 40xx and RTX Ada cards; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.3 (Faster Quantus and more efficient on every supported GPU: up to about +3% more hashrate, and more hashrate-per-watt too; Fixed startup for 6 GB cards; Improved hashrate for Turing and Blackwell about +2%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.7.0 (Minor improvements on `pearlhash` for NVIDIA GPUs; Improved algorithm `quantus` on AMD GPUs and on NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   NekoMiner v0.14.57 (Equihash 192/7: Pascal and Turing fixes; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune Miner v2.2.7 (Significantly improved B200 / H100 / H800 mining performance; Optimized mining performance for RTX 5090 / 5090D; Optimized memory usage for better compatibility with devices equipped with 4 GB of system RAM; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@260927 2026-09-27
+*   PeakMiner v2.17.2 (Higher hashrate and efficiency on RTX 30xx on Quantus mining; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.2 (Pearl mining draws less power on every supported GPU  — the same hashrate at lower wattage, up to 8% depending on GPU; Improved hashrate for Turing and Blackwell about +2%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   BzMiner v100.40 (Big Nvidia & AMD Pearl optimizations; Further `randomx` optimizations; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260925-2 2026-09-25
+*   WildRig v0.51.3 (Improved `pearlhash` power efficiency up to 10% across NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260925 2026-09-25
+*   RGMiner v1.0.9b (Hashrate increased on `Quantus` mining by 5% on Turing, 3% on Ampere, 1.3% on Ada and 1.8% on Blackwell; Add Unlocker v3 for CMP 170HX : four more SM blocks are unlocked; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.1 (Add option `--cmp-unlock` to unlock compute performance on CMP HX GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   Suprminer v1.9.25 (Adds PRL + NOCK merged mining on compatible pools; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer)
+  
+##### 0.6-231@260924 2026-09-24
+*   RGMiner v1.0.8 (Improved `pearlhash` performance for all supported GPUs, with updated power and efficiency figures; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.0rc2 (Improved `pearlhash` hashrate and efficiency: RTX 20xx, 30xx, 40xx, 50xx, CMP 40HX, 50HX, 90HX, 170HX, T4, A100, H100, H200, B200, B300; NOTES: Version for manual selection as v2.17.0; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.6 (Optimized low-power mining performance for RTX 4070 / 4070 SUPER / 4070 Ti SUPER / 5090; Improved A100 / A800 / CMP 170HX mining performance by an average of 20%; Improved RTX 4090 full-power mining: market-leading performance; Fixed all known reported issues; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@260923 2026-09-23
+*   PeakMiner v2.17.0rc1 (Improved `pearlhash` hashrate and efficiency: RTX 20xx, 30xx, 40xx, 50xx, CMP 40HX, 50HX, 90HX, 170HX, T4, A100, H100, H200, B200, B300; NOTES: Version for manual selection as v2.17.0; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.36 (Big `pearlhash` improvement on AMD RDNA4 and other AMD too; Improved `c29`, `randomx`; Some other changes & improvements; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260922 2026-09-22
+*   PeakMiner v2.16.5 (Improved `quantus` on RTX 20xx/16xx, A100, CMP, RTX 50xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.16 (Add `poscan` algo for mining NUMN/Numen; Add `isochron` algo for mining PLNE/Plaine; NOTES: https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260921 2026-09-21
+*   SRBMiner v3.6.9 (Huge efficiency improvements on algorithm `pearlhash` for NVIDIA GPUs; Improved algorithm `quantus` on AMD GPUs and on NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   ForgeMiner v1.8.1 (Quantus is faster on every supported architecture: Turing up to +29%, Ampere up to +9%, Ada up to +5%, Blackwell up to +30%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.16.5rc1 (Improved `quantus` on RTX 20xx/16xx, A100, CMP, RTX 50xx; NOTES: Version for manual selection as v2.16.5; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   🆕 PearlFortune Miner v2.2.4 (Initial Hive OS integration: 0% dev-fee mining on PearlFortune, mining on Kryptex will incur a 1.5%–2% dev-fee; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner)
+*   RGMiner: improved Hive OS integration
+
+##### 0.6-231@260920 2026-09-20
+*   SRBMiner v3.6.8 (Hashrate improvement on `pearlhash` for NVIDIA GPUs; Added support `quantus` for AMD RX400/RX500 series GPUs; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v100.31 (Improved `pearlhash` hashrate on AMD and NVIDIA; Add AMD Vega 56/64 GPU support for `warthog`; Add AMD RX400/500 series support for `quantus`; Improved `randomx` performance on Intel and AMD Zen CPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   RGMiner v1.0.7 (Minor improvement of Pearl mining performance; v1.0.6: added support for mining Quantus, dev fee 2%; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   🆕 PeakMiner v2.16.4 (Initial Hive OS integration: Algorithms: `pearlhash`, `btx-matmul`, `sha256_csd`, `blake3_seq`, `blake3_an`, `poseidon2b` for NOID and `poseidon2` for Quantus; v2.16.4: Faster and more efficient `pearlhash` on datacentre cards - H100, H200, B200 and B300; Faster and more efficient on `quantus`; Improved `pearlhash` by 1-2% higher hashrate and efficiency on RTX 20xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer)
+*   🆕 ForgeMiner v1.8.0 (Initial Hive OS integration: Algorithms: `pearlhash`, `qhash`, `quantus`, `btx`, `noid`, `octopus`, `kawpow`, `xelis`; v1.8.0: Added algorithm `quantus` on Kryptex and LuckyPool, RTX 20-series (Turing) and newer, CMP 50HX and 90HX included; Hashrate now refreshes twice a second on every algorithm, and the smoothed figure is what the Hive OS stats, the API and the luck estimate report; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner)
+*   🆕 NekoMiner v0.14.44 (Initial Hive OS integration: Algorithms: `poscan`, `btx`, `equihash 192/7` and some other; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   🆕 Suprminer v1.9.24 (Initial Hive OS integration: Algorithms: `pearl`, `sha3t`, `xelis`, `qhash`, `gap`, `nock`, `quantus` and some other; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer)
+
+##### 0.6-231@260916 2026-09-16
+*   BzMiner v100.23 (Miner completely rewritten; New algos: `pearlhash`, `quantus`, `cuckaroo29`; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260915 2026-09-15
+*   SRBMiner v3.6.7 (Improved algorithm `noid` for mining Parano1d on NVIDIA 3000 and newer GPUs; Improved algorithm `quantus` for mining Quantus on NVIDIA 2000 and newer GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.51.2 (Some stability fixes; Improved `pearlhash` for AMD 6000, 7000 and 9000 series; Fixed `pearlhash` support for AMD; Slightly better eff for NVIDIA RTX 5000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   RGMiner v1.0.5 (Improved GPU `pearlhash` performance and efficiency, up to 0.61-0.91% hashrate gain on RTX 3000 series; Reduced video memory usage during mining and preparation; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+*   OneZeroMiner v1.7.6 (Added support for `pearlhash` algorithm on Nvidia GPUs 20xx and newer; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.7.6)
+*   Clore Rentals v012
+  
+##### 0.6-231@260907 2026-09-07
+*   SRBMiner v3.6.3 (Added algorithm `noid` for mining NOID/Parano1d for NVIDIA 3000, 4000, 5000 + H100, B200, B300 GPUs and AMD RDNA 2/3/4, fee 3%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260906 2026-09-06
+*   WildRig v0.51.1 (Improved `pearlhash` up to 5% for NVIDIA H20/H100/H200/H800; Improved `pearlhash` for NVIDIA RTX 2000, 3000 and 4000 series including CMP 40HX/50HX; Minor `pearlhash` improvements for NVIDIA CMP 70HX/90HX; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner v3.6.2 (Improved algorithm `pearlhash` for NVIDIA H100, H200, B200; Improved algorithm `pearlhash` for 4000 series GPUs; Minor improvements on `pearlhash` for CMP 70HX, CMP 90HX, CMP 170HX, A100; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   RGMiner v1.04b (Improved energy efficiency of CMP 170HX and Volta GPUs by up to 17%; Improved Turing hashrate by up to 18%, depending on the GPU, with energy efficiency gains of up to 8%; Slightly improved hashrate for all other supported GPUs; Other improvements & fixes; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+*   CPUminer-Opt-Rplant v6.0.14 (Add `homescrypt` algo for mining LMT/Lumenite; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260831 2026-08-31
+*   WildRig v0.50.9.1 (Slightly improved `pearlhash` for NVIDIA H20/H100/H200/H800; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   CPUminer-Opt-Rplant v6.0.11 (Add `randompbc` algo for mining PBC/Privacy Bank Chain; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260830 2026-08-30
+*   WildRig v0.50.8 (Improved `pearlhash` speed and efficiency up to 10% for NVIDIA RTX 2000 series including CMP 40HX/CMP 50HX; Minor speed bump of `pearlhash` for NVIDIA RTX 4000 series; Fixed extra memory allocation for non-Blackwell GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner v3.6.1 (Added support for NVIDIA B300 on algorithm `pearlhash`; Improved algorithm `pearlhash` for NVIDIA B200, unlocked CMP 70HX; Added AMD RDNA GPUs support for algorithm `pearlhash`; Improved algorithm `pearlhash` for 2000 series GPUs, also for unlocked CMP 40HX/CMP 50HX; Added optional `pearlhash` kernel for 2080 Ti / CMP 50HX, use `--pearl-k2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260826 2026-08-26
+*   WildRig v0.50.6 (Implemented `pearlhash` support for NVIDIA B200; Improved `pearlhash` for NVIDIA Hopper family; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   🆕 RGMiner v1.0.3 (Initial Hive OS integration: CUDA miner for `pearlhash`, `exfer-argon2id`, `memhash`; Unlock Nvidia CMP 40HX / 50HX / 70HX / 90HX / 170HX, performed by the miner at startup - it's requires special NVIDIA on the rig, installing the driver is not part of this integration; Use `--no-cmp-unlock` or `--unlock-level-map` in the flight sheet "Extra config arguments" field to control the unlock path; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+
+##### 0.6-231@260823 2026-08-23
+*   SRBMiner v3.5.9 (Improved algorithm `pearlhash` for unlocked CMP 90HX; Improved algorithm `pearlhash` for 2000 series GPUs for efficiency and hashrate; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.50.4 (Improved `pearlhash` up to 130% for NVIDIA Tesla V100; Improved `pearlhash` up to 10% for NVIDIA A100/CMP 170HX; Improved `pearlhash` up to 8% for NVIDIA RTX 2000 series; Improved `pearlhash` up to 20% for unlocked NVIDIA CMP 90HX; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260820 2026-08-20
+*   SRBMiner v3.5.8 (Added algorithm `sha256d_csd`  for mining CSD/Compute Substrate on AMD[RDNA]/NVIDIA/INTEL GPUs, fee 1%; Improved algorithms `xelishashv3`, `verushash` on CPUs; Removed algorithms 'progpow_sero', 'progpow_telestai', 'walahash', 'karlsenhashv2' and related dual implementations; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260819 2026-08-19
+*   SRBMiner v3.5.7 (Added algorithm `randomdrgx` for CPU mining DRGX/DragonX, fee 0.85%; Added algorithm `blake3_an` for mining ALP/Alphanumeric on AMD[RDNA]/NVIDIA/INTEL GPUs, fee 2%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260817 2026-08-17
+*   SRBMiner v3.5.6 (Added algorithm `randompcn` for CPU mining PCN/Pcoin, fee 0.85%; Added algorithm `randomzqvx` for CPU mining ZQV/Zerqavon, fee 0.85%; Improved algorithm `pearlhash` for NVIDIA 2000 series GPUs, aprox. ~3.5%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260816 2026-08-16
+*   SRBMiner v3.5.5 (Added algorithm `sha3t` for mining BC3/BitcoinIII on AMD/NVIDIA/INTEL GPUs, fee 1.0%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.10 (Add `randomzqvx` algo for mining ZQV/Zerqavon; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260813 2026-08-13
+*   SRBMiner v3.5.4 (Improved algorithm `pearlhash` for NVIDIA 4000 series GPUs, mostly efficiency; Improved algorithm `pearlhash` for NVIDIA H100 GPUs, for efficiency mode use `--gpu-cclock 900`; Minor efficiency improvements for some 2000 and 3000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.8 (Add `rx/hobc` algo for HOBC/HobbyHash coin; Add `civiclight` algo for CIVC/CivicNet coin; Misc improvements & fixes; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260811 2026-08-11
+*   SRBMiner v3.5.3 (MANDATORY UPDATE: Emergency hardfork for Pearl coin, algorithm `pearlhash`; Added optional `pearlhash` kernel for 3070, 3070ti which can be used with higher core clocks, use `--pearl-k2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.50.1 (Implemented support hardfork for Pearl on pearlhash.xyz pool; Tuned `pearlhash` kernels for NVIDIA RTX 3000/4000 to be efficient instead of max hashrate; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+   
+##### 0.6-231@260809 2026-08-09
+*   SRBMiner v3.5.1 (Improved algorithm `pearlhash` for all NVIDIA GPUs, except Turing architecture; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.9 (Slight power efficiency bump for `pearlhash` on NVIDIA RTX 3000, 4000 and 5000 series; Fixed `pearlhash` support for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260806 2026-08-06
+*   SRBMiner v3.5.0 (MANDATORY UPDATE: for upcoming `rank-128` softfork of `pearlhash` algorithm; Fixes for algorithm `pearlhash` on 3000 series NVIDIA GPUs; Removed AMD RDNA2 support for algorithm 'pearlhash'; Removed algorithms 'btx' and 'sha256mem'; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.8 (MANDATORY UPDATE: for upcoming `rank-128` softfork of `pearlhash` algorithm; Improved `pearlhash` for NVIDIA RTX 5000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260802 2026-08-02
+*   SRBMiner v3.4.8 (Improved algorithm `pearlhash` for NVIDIA 3000 series, A100 and CMP 170HX GPUs; Other improvements & bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260801 2026-08-01
+*   Improved `nvidia-driver-update` (New `--legacy` and `--open` options force the proprietary (Maxwell/Pascal/Volta) or open (Turing and newer) kernel modules; without an option, the tool picks the module type automatically based on the GPUs in the rig)
+*   Improved `hive-replace` (Safer OS reinstall on rigs with low free RAM (installer now checks available memory upfront, enables ZRAM if that makes the data fit, or aborts early with a clear message instead of failing mid-process)
+*   Stopped showing a bogus memory temperature on NVIDIA Blackwell GPUs until a proper fix is ready
+*   Fixed DNSCrypt not working on the new Ubuntu 24.04-based Image which needs to proper DNS over HTTPS (DoH)
+*   Fixed Linux kernel install/switch on the Ubuntu 24.04-based Image sometimes downgrading the running kernel
+*   Fixed an issue where a false error message caused the installation of CUDA 13 drivers to fail with the error "library does not exist"
+*   Other improvements and fixes
+
+##### 0.6-230@260728 2026-07-28
+*   SRBMiner v3.4.7 (Improved algorithm `pearlhash` for NVIDIA 2000, 3000, 4000 and 5000 series GPUs; Added optimised code for unlocked CMP 170HX on algorithm `pearlhash`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.7 (Miner completely rewritten and now has 0% devfee; Add `randomkadikama` algo for mining KAD/Kadikama coin; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-230@260720 2026-07-20
+*   WildRig v0.49.6 (Improved `pearlhash` for NVIDIA RTX 3000, 4000 series and unlocked CMP170HX; Improved `pearlhash` up to 10% for AMD 9000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+  
 ##### 0.6-230@260712 2026-07-12
 *   SRBMiner v3.4.6 (Improved algorithm `btx` for Turing and Ampere based NVIDIA CMP GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   WildRig v0.49.3 (Fixed high RAM usage for algorithm `pearlhash`; Fixed broken `qhash` algorithm for NVIDIA RTX 4000 series GPUs; Fixed `pearlhash` for AMD 6000 series GPUs; Fixed broken AMD support for all algorithms except `pearlhash`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)

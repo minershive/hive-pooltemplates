@@ -1,0 +1,132 @@
+[
+    {
+        "pool": {
+            "name": "Kobold Pool SOLO",
+            "url": "https://koboldpool.com",
+            "fee": 0,
+            "type": "SOLO"
+        }
+    },
+    {
+        "coin": "QUAN",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "quan.koboldpool.com:3650"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_quantus",
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "quantus",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "quantus",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "neb.koboldpool.com:3470"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
+        }
+    },
+    {
+        "coin": "EPIC-progpow",
+        "note": "Wallet: your epicbox address (es...). If your wallet uses another epicbox server, add it: es...@epicbox.stackwallet.com",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "epic.koboldpool.com:3570"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "progpow_epic",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "EPIC-randomx",
+        "note": "Wallet: your epicbox address (es...). If your wallet uses another epicbox server, add it: es...@epicbox.stackwallet.com",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "epic.koboldpool.com:3570"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "randomepic",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "BEAM",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "beam.koboldpool.com:3690"
+                ]
+            }
+        ],
+        "miners": {
+            "lolminer": {
+                "algo": "BEAM-III",
+                "server": "%URL_HOST%",
+                "port": "%URL_PORT%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%",
+                "user_config": "--tls off"
+            }
+        }
+    },
+    {
+        "coin": "MCA",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "mca.koboldpool.com:3870"
+                ]
+            }
+        ],
+        "miners": {
+            "custom": {
+                "url": "%URL%",
+                "algo": "mercahash",
+                "pass": "x",
+                "miner": "koboldpool-miner",
+                "template": "%WAL%.%WORKER_NAME%",
+                "install_url": "https://github.com/koboldpool/koboldpool-miner/releases/download/v0.3.3/koboldpool-miner-0.3.3.tar.gz"
+            }
+        }
+    }
+]

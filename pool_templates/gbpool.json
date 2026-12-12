@@ -1,0 +1,115 @@
+[
+    {
+        "pool": {
+            "name": "GB Pool",
+            "url": "https://neb.pool.army",
+            "fee": 1,
+            "type": "PPLNS"
+        }
+    },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "stratum.neb.pool.army:3333"
+                ],
+                "ssl_urls": [
+                    "stratum.neb.pool.army:3334"
+                ]
+            },
+            {
+                "geo": "Europe (high difficulty)",
+                "urls": [
+                    "stratum.neb.pool.army:3335"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
+        }
+    },
+    {
+        "coin": "TAPE",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "stratum.tape.pool.army:3333"
+                ],
+                "ssl_urls": [
+                    "stratum.tape.pool.army:3334"
+                ]
+            },
+            {
+                "geo": "Europe (high difficulty)",
+                "urls": [
+                    "stratum.tape.pool.army:3335"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "NOID",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "stratum.noid.pool.army:3333"
+                ],
+                "ssl_urls": [
+                    "stratum.noid.pool.army:3334"
+                ]
+            },
+            {
+                "geo": "Europe (high difficulty)",
+                "urls": [
+                    "stratum.noid.pool.army:3335"
+                ]
+            }
+        ],
+        "miners": {
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "parano1d",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    }
+]

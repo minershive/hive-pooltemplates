@@ -142,7 +142,7 @@
         }
     },
     {
-        "coin": "DGB",
+        "coin": "DGB-sha256",
         "servers": [
             {
                 "geo": "EU Low Diff",
@@ -345,7 +345,14 @@
             }
         ],
         "miners": {
-            "_prototype": "miners_kawpow"
+            "_prototype": "miners_kawpow",
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "kawpow",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
         }
     }
 ]
