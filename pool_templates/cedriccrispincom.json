@@ -384,26 +384,6 @@
 		}
 	},
 	{
-		"coin": "XMR",
-		"servers": [
-			{
-				"geo": "Asia (Thailand) - CPU",
-				"urls": [
-					"monero.cedric-crispin.com:3344"
-				],
-				"ssl_urls": [
-					"monero.cedric-crispin.com:3345"
-				]
-			}
-		],
-		"miners": {
-			"_prototype": "miners_randomx",
-			"srbminer": {
-				"user_config": "--disable-gpu\n--disable-huge-pages\n\"keepalive\": true\n\"retry-time\": 30"
-			}
-		}
-	},
-	{
 		"coin": "PLSR",
 		"servers": [
 			{
@@ -420,6 +400,35 @@
 			"_prototype": "miners_minotaurx",
 			"srbminer": {
 				"user_config": "--disable-gpu\n\"retry-time\": 30"
+			}
+		}
+	},
+	{
+		"coin": "PRL",
+		"servers": [
+			{
+				"geo": "Asia (Thailand) - GPU",
+				"urls": [
+					"pearl.cedric-crispin.com:4594"
+				],
+				"ssl_urls": [
+					"pearl.cedric-crispin.com:4595"
+				]
+			}
+		],
+		"miners": {
+			"srbminer": {
+				"url": "%URL%",
+				"algo": "pearlhash",
+				"pass": "x",
+				"template": "%WAL%.%WORKER_NAME%",
+				"user_config": "--disable-cpu\n\"send-stales\": false\n\"retry-time\": 30"
+			},
+			"bzminer": {
+				"url": "%URL%",
+				"algo": "pearl",
+				"pass": "x",
+				"template": "%WAL%.%WORKER_NAME%"
 			}
 		}
 	},
@@ -561,7 +570,10 @@
 		"miners": {
 			"_prototype": "miners_warthog",
 			"bzminer": {
-				"user_config": "\"nc\": 1\n\"allow_stales\": false"
+				"url": "%URL%",
+				"algo": "warthog",
+				"pass": "x",
+				"template": "%WAL%.%WORKER_NAME%"
 			}
 		}
 	},
@@ -582,6 +594,26 @@
 			"_prototype": "miners_xelishashv3",
 			"srbminer": {
 				"user_config": "--disable-gpu\n\"retry-time\": 30"
+			}
+		}
+	},
+	{
+		"coin": "XMR",
+		"servers": [
+			{
+				"geo": "Asia (Thailand) - CPU",
+				"urls": [
+					"monero.cedric-crispin.com:3344"
+				],
+				"ssl_urls": [
+					"monero.cedric-crispin.com:3345"
+				]
+			}
+		],
+		"miners": {
+			"_prototype": "miners_randomx",
+			"srbminer": {
+				"user_config": "--disable-gpu\n--disable-huge-pages\n\"keepalive\": true\n\"retry-time\": 30"
 			}
 		}
 	},
