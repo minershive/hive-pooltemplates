@@ -38,5 +38,49 @@
         "miners": {
             "_prototype": "miners_nebhash"
         }
+    },
+    {
+        "coin": "ZMR",
+        "note": "Use your Zecnero unified address (nu1...) in the Wallet field. Payouts are Orchard only.",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "zmr.ariabrain.com:3394"
+                ]
+            },
+            {
+                "geo": "Hong Kong",
+                "urls": [
+                    "hk.zmr.ariabrain.com:3394"
+                ]
+            },
+            {
+                "geo": "Singapore",
+                "urls": [
+                    "sg.zmr.ariabrain.com:3394"
+                ]
+            },
+            {
+                "geo": "USA (East)",
+                "urls": [
+                    "us.zmr.ariabrain.com:3394"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "randomzecnero",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "cpuminer-opt-supr": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "rxzmr",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
     }
 ]
