@@ -20,6 +20,12 @@
         ]
       },
       {
+        "geo": "Europe HiDiff",
+        "urls": [
+          "eu.ethash.k1pool.com:5001"
+        ]
+      },
+      {
         "geo": "USA",
         "urls": [
           "us.ethash.k1pool.com:5000"
@@ -41,6 +47,12 @@
         ],
         "ssl_urls": [
           "cn.ethash.k1pool.com:5010"
+        ]
+      },
+      {
+        "geo": "China HiDiff",
+        "urls": [
+          "cn.ethash.k1pool.com:5001"
         ]
       }
     ],
@@ -432,14 +444,7 @@
       }
     ],
     "miners": {
-      "_prototype": "miners_kawpow",
-      "forgeminer": {
-        "url": "%URL%",
-        "algo": "kawpow",
-        "template": "%WAL%",
-        "worker": "%WORKER_NAME%",
-        "pass": "x"
-      }
+      "_prototype": "miners_kawpow"
     }
   },
   {
@@ -534,15 +539,7 @@
       }
     ],
     "miners": {
-      "_prototype": "miners_kawpow",
-      "forgeminer": {
-        "url": "%URL%",
-        "algo": "kawpow",
-        "template": "%WAL%",
-        "worker": "%WORKER_NAME%",
-        "pass": "x",
-        "user_config": "--coin quai"
-      }
+      "_prototype": "miners_kawpow"
     }
   },
   {
@@ -735,66 +732,72 @@
         "geo": "Europe",
         "urls": [
           "eu.erg.k1pool.com:3746"
+        ],
+        "ssl_urls": [
+          "eu.erg.k1pool.com:3746"
+        ]
+      },
+      {
+        "geo": "Russia",
+        "urls": [
+          "ru.erg.k1pool.org:3746"
+        ],
+        "ssl_urls": [
+          "ru.erg.k1pool.org:3746"
         ]
       },
       {
         "geo": "USA",
         "urls": [
           "us.erg.k1pool.com:3746"
-        ]
-      },
-      {
-        "geo": "USA HiDiff",
-        "urls": [
-          "us.erg.k1pool.com:3747"
+        ],
+        "ssl_urls": [
+          "us.erg.k1pool.com:3746"
         ]
       },
       {
         "geo": "China",
         "urls": [
           "cn.erg.k1pool.com:3746"
-        ]
-      },
-      {
-        "geo": "China HiDiff",
-        "urls": [
-          "cn.erg.k1pool.com:3747"
+        ],
+        "ssl_urls": [
+          "cn.erg.k1pool.com:3746"
         ]
       },
       {
         "geo": "Europe SOLO",
         "urls": [
           "eu.ergsolo.k1pool.com:3748"
+        ],
+        "ssl_urls": [
+          "eu.ergsolo.k1pool.com:3748"
         ]
       },
       {
-        "geo": "Europe SOLO HiDiff",
+        "geo": "Russia SOLO",
         "urls": [
-          "eu.ergsolo.k1pool.com:3749"
+          "ru.ergsolo.k1pool.org:3748"
+        ],
+        "ssl_urls": [
+          "ru.ergsolo.k1pool.org:3748"
         ]
       },
       {
         "geo": "USA SOLO",
         "urls": [
           "us.ergsolo.k1pool.com:3748"
-        ]
-      },
-      {
-        "geo": "USA SOLO HiDiff",
-        "urls": [
-          "us.ergsolo.k1pool.com:3749"
+        ],
+        "ssl_urls": [
+          "us.ergsolo.k1pool.com:3748"
         ]
       },
       {
         "geo": "China SOLO",
         "urls": [
           "cn.ergsolo.k1pool.com:3748"
-        ]
-      },
-      {
-        "geo": "China SOLO HiDiff",
-        "urls": [
-          "cn.ergsolo.k1pool.com:3749"
+        ],
+        "ssl_urls": [
+          "cn.ergsolo.k1pool.com:3748"
         ]
       }
     ],
@@ -811,12 +814,6 @@
   {
     "coin": "KAS",
     "servers": [
-      {
-        "geo": "Europe GPU/FPGA",
-        "urls": [
-          "eu.kaspa.k1pool.com:3112"
-        ]
-      },
       {
         "geo": "Europe ASIC (KS0, KS0 Pro)",
         "urls": [
@@ -908,15 +905,6 @@
         ]
       },
       {
-        "geo": "China GPU/FPGA",
-        "urls": [
-          "cn.kaspa.k1pool.com:3112"
-        ],
-        "ssl_urls": [
-          "cn.kaspa.k1pool.com:3112"
-        ]
-      },
-      {
         "geo": "China ASIC (KS0, KS0 Pro)",
         "urls": [
           "cn.kaspa.k1pool.com:23102"
@@ -959,15 +947,6 @@
         ],
         "ssl_urls": [
           "cn.kaspa.k1pool.com:23422"
-        ]
-      },
-      {
-        "geo": "Europe Switcher GPU/FPGA",
-        "urls": [
-          "eu.kheavyhash.k1pool.com:5510"
-        ],
-        "ssl_urls": [
-          "eu.kheavyhash.k1pool.com:5510"
         ]
       },
       {
@@ -1061,15 +1040,6 @@
         ]
       },
       {
-        "geo": "China Switcher GPU/FPGA",
-        "urls": [
-          "cn.kheavyhash.k1pool.com:5510"
-        ],
-        "ssl_urls": [
-          "cn.kheavyhash.k1pool.com:5510"
-        ]
-      },
-      {
         "geo": "China Switcher ASIC (KS0, KS0 Pro)",
         "urls": [
           "cn.kheavyhash.k1pool.com:5500"
@@ -1116,10 +1086,7 @@
       }
     ],
     "miners": {
-        "asicminer": {
-            "url": "stratum+tcp://%URL%",
-            "template": "%WAL%.%WORKER_NAME%"
-        }
+      "_prototype": "miners_kaspa"
     }
   },
   {
@@ -1325,13 +1292,7 @@
       }
     ],
     "miners": {
-      "_prototype": "miners_pearlhash",
-      "srbminer": {
-        "url": "%URL%",
-        "algo": "pearlhash",
-        "pass": "x",
-        "template": "%WAL%.%WORKER_NAME%"
-      }
+      "_prototype": "miners_pearlhash"
     }
   },
   {
@@ -1350,18 +1311,27 @@
         "geo": "Russia",
         "urls": [
           "ru.qtc.k1pool.com:8610"
+        ],
+        "ssl_urls": [
+          "ru.qtc.k1pool.com:8615"
         ]
       },
       {
         "geo": "USA",
         "urls": [
           "us.qtc.k1pool.com:8610"
+        ],
+        "ssl_urls": [
+          "us.qtc.k1pool.com:8615"
         ]
       },
       {
         "geo": "Asia",
         "urls": [
           "cn.qtc.k1pool.com:8610"
+        ],
+        "ssl_urls": [
+          "cn.qtc.k1pool.com:8615"
         ]
       }
     ],
@@ -1370,251 +1340,97 @@
     }
   },
   {
-    "coin": "RXD",
+    "coin": "QUAN",
     "servers": [
       {
         "geo": "Europe",
         "urls": [
-          "eu.rxd.k1pool.com:3122"
-        ]
-      },
-      {
-        "geo": "Europe HiDiff",
-        "urls": [
-          "eu.rxd.k1pool.com:3123"
+          "eu.quantus.k1pool.com:5660"
+        ],
+        "ssl_urls": [
+          "eu.quantus.k1pool.com:5660"
         ]
       },
       {
         "geo": "Russia",
         "urls": [
-          "ru.rxd.k1pool.org:3122"
-        ]
-      },
-      {
-        "geo": "Russia HiDiff",
-        "urls": [
-          "ru.rxd.k1pool.org:3123"
+          "ru.quantus.k1pool.com:5660"
+        ],
+        "ssl_urls": [
+          "ru.quantus.k1pool.com:5660"
         ]
       },
       {
         "geo": "USA",
         "urls": [
-          "us.rxd.k1pool.com:3122"
-        ]
-      },
-      {
-        "geo": "USA HiDiff",
-        "urls": [
-          "us.rxd.k1pool.com:3123"
+          "us.quantus.k1pool.com:5660"
+        ],
+        "ssl_urls": [
+          "us.quantus.k1pool.com:5660"
         ]
       },
       {
         "geo": "Asia",
         "urls": [
-          "cn.rxd.k1pool.com:3122"
-        ]
-      },
-      {
-        "geo": "Asia HiDiff",
-        "urls": [
-          "cn.rxd.k1pool.com:3123"
-        ]
-      },
-      {
-        "geo": "Europe SOLO",
-        "urls": [
-          "eu.rxd.k1pool.com:3124"
-        ]
-      },
-      {
-        "geo": "Europe SOLO HiDiff",
-        "urls": [
-          "eu.rxd.k1pool.com:3125"
-        ]
-      },
-      {
-        "geo": "USA SOLO",
-        "urls": [
-          "us.rxd.k1pool.com:3124"
-        ]
-      },
-      {
-        "geo": "USA SOLO HiDiff",
-        "urls": [
-          "us.rxd.k1pool.com:3125"
-        ]
-      },
-      {
-        "geo": "Asia SOLO",
-        "urls": [
-          "cn.rxd.k1pool.com:3124"
-        ]
-      },
-      {
-        "geo": "Asia SOLO HiDiff",
-        "urls": [
-          "cn.rxd.k1pool.com:3125"
+          "cn.quantus.k1pool.com:5660"
+        ],
+        "ssl_urls": [
+          "cn.quantus.k1pool.com:5660"
         ]
       }
     ],
     "miners": {
-      "_prototype": "miners_radiant",
-      "asicminer": {
-        "url": "stratum+tcp://%URL%",
-        "template": "%WAL%.%WORKER_NAME%"
-      }
+      "_prototype": "miners_quantus"
     }
   },
   {
-    "coin": "ALPH",
+    "coin": "PROX",
     "servers": [
       {
-        "geo": "Europe 549G",
+        "geo": "Europe",
         "urls": [
-          "eu.alph.k1pool.com:1220"
+          "eu.prox.k1pool.com:9701"
+        ],
+        "ssl_urls": [
+          "eu.prox.k1pool.com:9701"
         ]
       },
       {
-        "geo": "Europe 8.8T",
+        "geo": "Russia",
         "urls": [
-          "eu.alph.k1pool.com:1221"
+          "ru.prox.k1pool.org:9701"
+        ],
+        "ssl_urls": [
+          "ru.prox.k1pool.org:9701"
         ]
       },
       {
-        "geo": "Europe 17.6T",
+        "geo": "USA",
         "urls": [
-          "eu.alph.k1pool.com:1222"
+          "us.prox.k1pool.com:9701"
+        ],
+        "ssl_urls": [
+          "us.prox.k1pool.com:9701"
         ]
       },
       {
-        "geo": "Russia 549G",
+        "geo": "Asia",
         "urls": [
-          "ru.alph.k1pool.org:1220"
-        ]
-      },
-      {
-        "geo": "Russia 8.8T",
-        "urls": [
-          "ru.alph.k1pool.org:1221"
-        ]
-      },
-      {
-        "geo": "Russia 17.6T",
-        "urls": [
-          "ru.alph.k1pool.org:1222"
-        ]
-      },
-      {
-        "geo": "USA 549G",
-        "urls": [
-          "us.alph.k1pool.com:1220"
-        ]
-      },
-      {
-        "geo": "USA 8.8T",
-        "urls": [
-          "us.alph.k1pool.com:1221"
-        ]
-      },
-      {
-        "geo": "USA 17.6T",
-        "urls": [
-          "us.alph.k1pool.com:1222"
-        ]
-      },
-      {
-        "geo": "Asia 549G",
-        "urls": [
-          "cn.alph.k1pool.com:1220"
-        ]
-      },
-      {
-        "geo": "Asia 8.8T",
-        "urls": [
-          "cn.alph.k1pool.com:1221"
-        ]
-      },
-      {
-        "geo": "Asia 17.6T",
-        "urls": [
-          "cn.alph.k1pool.com:1222"
-        ]
-      },
-      {
-        "geo": "Europe SOLO 549G",
-        "urls": [
-          "eu.alphsolo.k1pool.com:1230"
-        ]
-      },
-      {
-        "geo": "Europe SOLO 8.8T",
-        "urls": [
-          "eu.alphsolo.k1pool.com:1231"
-        ]
-      },
-      {
-        "geo": "Europe SOLO 17.6T",
-        "urls": [
-          "eu.alphsolo.k1pool.com:1232"
-        ]
-      },
-      {
-        "geo": "Russia SOLO 549G",
-        "urls": [
-          "ru.alphsolo.k1pool.org:1230"
-        ]
-      },
-      {
-        "geo": "Russia SOLO 8.8T",
-        "urls": [
-          "ru.alphsolo.k1pool.org:1231"
-        ]
-      },
-      {
-        "geo": "Russia SOLO 17.6T",
-        "urls": [
-          "ru.alphsolo.k1pool.org:1232"
-        ]
-      },
-      {
-        "geo": "USA SOLO 549G",
-        "urls": [
-          "us.alphsolo.k1pool.com:1230"
-        ]
-      },
-      {
-        "geo": "USA SOLO 8.8T",
-        "urls": [
-          "us.alphsolo.k1pool.com:1231"
-        ]
-      },
-      {
-        "geo": "USA SOLO 17.6T",
-        "urls": [
-          "us.alphsolo.k1pool.com:1232"
-        ]
-      },
-      {
-        "geo": "Asia SOLO 549G",
-        "urls": [
-          "cn.alphsolo.k1pool.com:1230"
-        ]
-      },
-      {
-        "geo": "Asia SOLO 8.8T",
-        "urls": [
-          "cn.alphsolo.k1pool.com:1231"
-        ]
-      },
-      {
-        "geo": "Asia SOLO 17.6T",
-        "urls": [
-          "cn.alphsolo.k1pool.com:1232"
+          "cn.prox.k1pool.com:9701"
+        ],
+        "ssl_urls": [
+          "cn.prox.k1pool.com:9701"
         ]
       }
     ],
     "miners": {
-      "_prototype": "miners_alephium"
+      "forgeminer": {
+        "url": "%URL%",
+        "algo": "prox",
+        "template": "%WAL%",
+        "worker": "%WORKER_NAME%",
+        "pass": "x"
+      }
     }
   },
   {
@@ -1627,6 +1443,15 @@
         ],
         "ssl_urls": [
           "eu.neb.k1pool.com:3370"
+        ]
+      },
+      {
+        "geo": "Russia",
+        "urls": [
+          "ru.neb.k1pool.org:3370"
+        ],
+        "ssl_urls": [
+          "ru.neb.k1pool.org:3370"
         ]
       },
       {
@@ -1650,52 +1475,6 @@
     ],
     "miners": {
       "_prototype": "miners_nebhash"
-    }
-  },
-  {
-    "coin": "PROX",
-    "servers": [
-      {
-        "geo": "Europe",
-        "urls": [
-          "eu.prox.k1pool.com:9701"
-        ],
-        "ssl_urls": [
-          "eu.prox.k1pool.com:9701"
-        ]
-      },
-      {
-        "geo": "USA",
-        "urls": [
-          "us.prox.k1pool.com:9701"
-        ]
-      },
-      {
-        "geo": "Asia",
-        "urls": [
-          "cn.prox.k1pool.com:9701"
-        ],
-        "ssl_urls": [
-          "cn.prox.k1pool.com:9701"
-        ]
-      }
-    ],
-    "miners": {
-      "rgminer": {
-        "url": "%URL%",
-        "algo": "proxima",
-        "proto": "k1pool",
-        "worker": "%WORKER_NAME%",
-        "template": "%WAL%",
-        "pass": "x"
-      },
-      "forgeminer": {
-        "url": "%URL%",
-        "algo": "prox",
-        "template": "%WAL%",
-        "worker": "%WORKER_NAME%",
-        "pass": "x"
-      }
     }
   }
 ]
