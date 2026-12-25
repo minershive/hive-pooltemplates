@@ -125,7 +125,52 @@
                 "pass": "x",
                 "miner": "koboldpool-miner",
                 "template": "%WAL%.%WORKER_NAME%",
-                "install_url": "https://github.com/koboldpool/koboldpool-miner/releases/download/v0.3.3/koboldpool-miner-0.3.3.tar.gz"
+                "install_url": "https://github.com/koboldpool/koboldpool-miner/releases/download/v0.4.7/koboldpool-miner-0.4.7.tar.gz"
+            }
+        }
+    },
+    {
+        "coin": "ABEL",
+        "note": "GPU (ABEL-ETHash), needs 8 GB of GPU memory or more",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "abelgpu.koboldpool.com:3720"
+                ]
+            }
+        ],
+        "miners": {
+            "rigel": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "abelian",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "teamredminer": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "abel",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "PCN",
+        "servers": [
+            {
+                "geo": "Europe (Frankfurt)",
+                "urls": [
+                    "pcn.koboldpool.com:4060"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "randompcn",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
             }
         }
     }
