@@ -1,9 +1,10 @@
+
 [
     {
         "pool": {
             "name": "RBMpool",
             "url": "https://rbmpool.com",
-            "fee": 1,
+            "fee": 0.5,
             "type": "PPLNS"
         }
     },
@@ -36,6 +37,23 @@
         }
     },
     {
+        "coin": "XMR",
+        "servers": [
+            {
+                "geo": "USA",
+                "urls": [
+                    "xmr.rbmpool.com:2222"
+                ],
+                "ssl_urls": [
+                    "xmr.rbmpool.com:3333"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_randomx"
+        }
+    },
+    {
         "coin": "RTM",
         "servers": [
             {
@@ -53,22 +71,23 @@
         }
     },
     {
-        "coin": "BTX-megabtx",
+        "coin": "VRSC",
         "servers": [
             {
                 "geo": "USA",
                 "urls": [
-                    "btx.rbmpool.com:1111"
+                    "verus.rbmpool.com:1111"
                 ]
             }
         ],
         "miners": {
-            "wildrig-multi": {
+            "bzminer": {
                 "url": "stratum+tcp://%URL%",
-                "algo": "megabtx",
+                "algo": "verus",
                 "template": "%WAL%.%WORKER_NAME%",
                 "pass": "x"
             }
         }
     }
 ]
+
