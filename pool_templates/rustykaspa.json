@@ -9,25 +9,48 @@
     },
     {
         "coin": "KAS",
+        "note": "Wallet: your Kaspa address with the kaspa: prefix. ZKas is merge-mined: set the asicminer password to your zkas: address to get it too.",
         "servers": [
             {
-                "geo": "Solo (6666)",
+                "geo": "US Solo (6666)",
                 "urls": [
                     "stratum.rustykaspa.org:6666",
                     "mining.dablacksplash.online:6666"
                 ]
             },
             {
-                "geo": "Solo (5555)",
+                "geo": "US Solo (5555)",
                 "urls": [
                     "stratum.rustykaspa.org:5555",
                     "mining.dablacksplash.online:5555"
                 ]
             },
             {
-                "geo": "Solo direct (7666)",
+                "geo": "US Solo direct (7666)",
                 "urls": [
+                    "stratum.rustykaspa.org:7666",
                     "mining.dablacksplash.online:7666"
+                ]
+            },
+            {
+                "geo": "EU Solo (6666)",
+                "urls": [
+                    "eu.stratum.rustykaspa.org:6666",
+                    "eu.mining.dablacksplash.online:6666"
+                ]
+            },
+            {
+                "geo": "EU Solo (5555)",
+                "urls": [
+                    "eu.stratum.rustykaspa.org:5555",
+                    "eu.mining.dablacksplash.online:5555"
+                ]
+            },
+            {
+                "geo": "EU Solo (7666)",
+                "urls": [
+                    "eu.stratum.rustykaspa.org:7666",
+                    "eu.mining.dablacksplash.online:7666"
                 ]
             }
         ],
@@ -43,16 +66,71 @@
         "coin": "BTC",
         "servers": [
             {
-                "geo": "Solo",
+                "geo": "US Solo",
                 "urls": [
+                    "btc.stratum.rustykaspa.org:3333",
                     "mining.dablacksplash.online:3333"
                 ]
             },
             {
-                "geo": "PPLNS",
+                "geo": "US PPLNS",
                 "urls": [
                     "btc.stratum.rustykaspa.org:3334",
                     "mining.dablacksplash.online:3334"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "btc.eu.stratum.rustykaspa.org:3333",
+                    "eu.mining.dablacksplash.online:3333"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "btc.eu.stratum.rustykaspa.org:3334",
+                    "eu.mining.dablacksplash.online:3334"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "BTC1",
+        "servers": [
+            {
+                "geo": "US Solo",
+                "urls": [
+                    "btc1.stratum.rustykaspa.org:23335",
+                    "mining.dablacksplash.online:23335"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "btc1.stratum.rustykaspa.org:23336",
+                    "mining.dablacksplash.online:23336"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "btc1.eu.stratum.rustykaspa.org:23335",
+                    "eu.mining.dablacksplash.online:23335"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "btc1.eu.stratum.rustykaspa.org:23336",
+                    "eu.mining.dablacksplash.online:23336"
                 ]
             }
         ],
@@ -68,9 +146,71 @@
         "coin": "XBT",
         "servers": [
             {
-                "geo": "Solo",
+                "geo": "US Solo",
                 "urls": [
+                    "blake2b.stratum.rustykaspa.org:23334",
                     "mining.dablacksplash.online:23334"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "blake2b.stratum.rustykaspa.org:23337",
+                    "mining.dablacksplash.online:23337"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "blake2b.eu.stratum.rustykaspa.org:23334",
+                    "eu.mining.dablacksplash.online:23334"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "blake2b.eu.stratum.rustykaspa.org:23337",
+                    "eu.mining.dablacksplash.online:23337"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "BCH",
+        "servers": [
+            {
+                "geo": "US Solo",
+                "urls": [
+                    "bch.stratum.rustykaspa.org:8669",
+                    "mining.dablacksplash.online:8669"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "bch.stratum.rustykaspa.org:8670",
+                    "mining.dablacksplash.online:8670"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "bch.eu.stratum.rustykaspa.org:8669",
+                    "eu.mining.dablacksplash.online:8669"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "bch.eu.stratum.rustykaspa.org:8670",
+                    "eu.mining.dablacksplash.online:8670"
                 ]
             }
         ],
@@ -84,18 +224,34 @@
     },
     {
         "coin": "XMR",
+        "note": "Merged mining: XMR + XTM (Tari). Wallet: your XMR address. To get XTM, set the miner password to xtm=<Tari address>.",
         "servers": [
             {
-                "geo": "Solo",
+                "geo": "US Solo",
                 "urls": [
+                    "xmr.stratum.rustykaspa.org:3335",
                     "mining.dablacksplash.online:3335"
                 ]
             },
             {
-                "geo": "PPLNS",
+                "geo": "US PPLNS",
                 "urls": [
                     "xmr.stratum.rustykaspa.org:3336",
                     "mining.dablacksplash.online:3336"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "xmr.eu.stratum.rustykaspa.org:3335",
+                    "eu.mining.dablacksplash.online:3335"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "xmr.eu.stratum.rustykaspa.org:3336",
+                    "eu.mining.dablacksplash.online:3336"
                 ]
             }
         ],
@@ -104,17 +260,140 @@
         }
     },
     {
+        "coin": "LTC",
+        "note": "Merged mining: LTC + DOGE (+ SOQ). Wallet: your LTC address. To get DOGE and SOQ, set the asicminer password to doge=<DOGE address>,soq=<sq1p SOQ address>. On PPLNS, DOGE and SOQ go to the miner who finds the block.",
+        "servers": [
+            {
+                "geo": "US Solo",
+                "urls": [
+                    "ltc.stratum.rustykaspa.org:3338",
+                    "mining.dablacksplash.online:3338"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "ltc.stratum.rustykaspa.org:23338",
+                    "mining.dablacksplash.online:23338"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "ltc.eu.stratum.rustykaspa.org:3338",
+                    "eu.mining.dablacksplash.online:3338"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "ltc.eu.stratum.rustykaspa.org:23338",
+                    "eu.mining.dablacksplash.online:23338"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
         "coin": "QUAN",
         "servers": [
             {
-                "geo": "Solo",
+                "geo": "US Solo",
                 "urls": [
+                    "qtc.stratum.rustykaspa.org:9846",
                     "mining.dablacksplash.online:9846"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "qtc.eu.stratum.rustykaspa.org:9846",
+                    "eu.mining.dablacksplash.online:9846"
                 ]
             }
         ],
         "miners": {
             "_prototype": "miners_quantus"
+        }
+    },
+    {
+        "coin": "PRL",
+        "note": "Wallet: your prl1 address. PPLNS pays PRL only and rejects KAS payout tags.",
+        "servers": [
+            {
+                "geo": "US Solo",
+                "urls": [
+                    "pearl.stratum.rustykaspa.org:3337",
+                    "mining.dablacksplash.online:3337"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "pearl.stratum.rustykaspa.org:23341",
+                    "mining.dablacksplash.online:23341"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "pearl.eu.stratum.rustykaspa.org:3337",
+                    "eu.mining.dablacksplash.online:3337"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "pearl.eu.stratum.rustykaspa.org:23341",
+                    "eu.mining.dablacksplash.online:23341"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_pearlhash"
+        }
+    },
+    {
+        "coin": "NEB",
+        "note": "Wallet: your standard 62-character neb1 address. The newer 63-character post-quantum addresses are not accepted.",
+        "servers": [
+            {
+                "geo": "US Solo",
+                "urls": [
+                    "neb.stratum.rustykaspa.org:3339",
+                    "mining.dablacksplash.online:3339"
+                ]
+            },
+            {
+                "geo": "US PPLNS",
+                "urls": [
+                    "neb.stratum.rustykaspa.org:23339",
+                    "mining.dablacksplash.online:23339"
+                ]
+            },
+            {
+                "geo": "EU Solo",
+                "urls": [
+                    "neb.eu.stratum.rustykaspa.org:3339",
+                    "eu.mining.dablacksplash.online:3339"
+                ]
+            },
+            {
+                "geo": "EU PPLNS",
+                "urls": [
+                    "neb.eu.stratum.rustykaspa.org:23339",
+                    "eu.mining.dablacksplash.online:23339"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
         }
     }
 ]
