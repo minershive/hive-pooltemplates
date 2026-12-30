@@ -1,3 +1,762 @@
+##### 0.6-231@261130 2026-11-30
+*   ForgeMiner v2.1.3 (Improved Pearl mining on RTX 50 at about 6% less power, RTX 40 slightly faster; Improved NEB mining on every architecture: RTX 20 +17%, AMD +18% to +71%; Improved Quantus mining up to +3% on RTX 20 and CMP; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.9.2 (Added since v3.9.1 and improved algorithm `neb` for mining NEB/Neural Engine Byte for NVIDIA GPUS, fee 1.5%; Fixed broken algorithm `randomjuno`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   NekoMiner v0.22.3 (Initial support Pearl (PRL) added with a 0.5% devfee, currently better optimized for NVIDIA Ampere GPUs; NOTES: Please, see full changelog at https://github.com/nr800/nekominer/releases)
+*   PeakMiner v2.22.1 (Improved NEB mining: hashrate and efficiency; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune v2.4.3 (Most effecient miner on Pearl on 80% GPUs for now; Major CMP 50HX hashrate boost; Optimized for RTX 20+ series and professional cards; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   Suprminer v1.9.71 (Add support new coin mining MCA/Mercatura on `mercahash` algorithm; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261129 2026-11-29
+*   OneZeroMiner v1.8.7 (Efficiency improvement on `pearlhash` for 20xx, 30xx, 40xx, and 50xx cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.22.0 (Add support new coin mining `NEB` on `nebhash` algorithm, devfee 2%; Improved ParanO(1)d (NOID) mining on GTX 10, RTX 20, RTX 30, RTX 40 and RTX 50 series; Add new command line option `--exit-on-error` to stop instead of recovering, and let your mining OS restart the rig; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)  
+
+##### 0.6-231@261124 2026-11-24
+*   PeakMiner v2.21.0 (Add new coin for mining `xtmc29` XTM on `cuckaroo 29`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+
+##### 0.6-231@261123 2026-11-23
+*   ForgeMiner v2.1.2 (Add new coin: NEB; Improved hashrate on PROX/Proxima mining up to +26 % on the RTX 20, 30 and 40 series; Add support PROX/Proxima mining on the AMD RX 400/500 and RX Vega 56/64; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.9.0 (Improvements on algorithm `quantus` for NVIDIA GPUs; Fine tuned many NVIDIA GPUs on algorithm `pearlhash`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   Suprminer v1.9.57 (Prepares for Pearl's FP8 upgrade; Faster NEB mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   PeakMiner v2.21.0rc2 (Add new coin for mining `xtmc29` XTM on `cuckaroo 29`; NOTES: Need manual version selection on miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   Fixed NekoMiner v0.21.0 package
+*   Fixed OneZeroMiner stats
+   
+##### 0.6-231@261121 2026-11-21
+*   ForgeMiner v2.1.1 (Changes vs v1.9.2: Add new coins: PROX/Proxima, Zano, CSD/Compute Substrate; Improved mining performance on most algorithm; Improved Nvidia OC options; Add support Qubitcoin and Conflux on AMD GPUs; Lowered devfee on Pearl, Quantus and NOID to 1%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner-Multi v3.8.9 (Changes vs v3.8.6: Efficiency improvements on algorithm `pearlhash` for NVIDIA 3000..5000 series GPUs; Improved fine-tuner feature; Lowered to 0% devfee for algorithm `fishhash`; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.6 (Efficiency `pearlhash` improvement for 30xx, 40xx, and 50xx series; Performance `pearlhash` improvement for 20xx and CMP 40/50HX; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.20.9 (Hashrate efficiency on `pearlhash` improved on RTX 20/30/40/50 series cards; Higher Quantus hashrate on the whole RTX line; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   RGMiner v1.1.7 (Added support mining PROX/Proxima coin; Improved mining efficiency across most of supported alrorithms; Improved miner telemetry and overclocking; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)  
+*   WildRig-Multi v0.52.3 (Improved `pearlhash` power efficiency up to 4% for NVIDIA RTX 20/30/40/50 series GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.21.0 (Changes vs v0.19.3: Added NVIDIA overclock controls; Added `blake2b_prox` for PROX/Proxima with 1% devfee in v0.20.3; Reduced devfee for mining RigorChain to 2% since v0.19.6; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune v2.4.1 (Better efficiency on the 30/40/50 series: more hashrate at the same power, or less power at the same hashrate; Add support setting for 405/810 MHz memory clock for NVIDIA RTX 20 / 30 / 40 and professional cards; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.82 (Improved `pearlhash` hashrate for AMD 7000/9000 series and Nvidia 20/30/40/50 series GPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   Suprminer v1.9.52 (Adds NEB/Neural Engine Byte proof-of-training mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261109 2026-11-09
+*   WildRig-Multi v0.52.1 (Improved `pearlhash` power efficiency up to 8% for NVIDIA GPUs; Iimproved pearlhash for AMD gpu's; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   PearlFortune v2.3.9 (Performance optimization for the 30/40/50 / Pro series; Supports multiple servers and SOCKS5 proxies; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+ 
+##### 0.6-231@261108 2026-11-08
+*   ForgeMiner v1.9.2 (Improved Quantus on the NVIDIA RTX 30/40/50 series; Fixed support AMD RX 7000 series cards; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v3.8.6 (Improved efficiency on algorithm `pearlhash` for NVIDIA 3000, 4000 and 5000 GPUs; Improvements on algorithm `quantus` for NVIDIA 2000 and 5000 series GPUs; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.5 (Added experimental support for locking memory clock of CMP 30/40/50/70/90 HX at 5000, 810, and 405 MHz which brings 20..50% more efficiency to cmp cards on all core algos; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.20.7 (Improved Pearl and Quantus hashrate and better hashrate per watt on GTX 16, RTX 20, RTX 30 and RTX 40 series cards when the memory clock is locked at 405 or 810 MHz with `--gpu-lmem 405` or `--gpu-lmem 810`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   WildRig-Multi v0.51.9 (Improved network backend for `pearlhash`, less stales now; Improved `pearlhash` efficiency for NVIDIA RTX 2000, 3000, 4000 and 5000 series GPUs; Improvements on algorithm `quantus` for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   PearlFortune v2.3.8 (Performance ~2–3% optimization for the 20 series; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.70 (Improved pearl hashrate/efficiency on Nvidia Ampere, Ada, Blackwell and AMD RDNA4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   cpuMiner-opt-Rplant v6.0.26 (Add `rx/opca` algo for mining OPCA/Opacra; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   Suprminer v1.9.35 (Various NOID/TAPE improvements & fixes; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   TeamBlackMiner v2.45 (Added NVIDIA and AMD support for `pearlhash`; Added NVIDIA and AMD support for `autolykos2`; Fixed GPU stats for older AMD cards; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.27)
+
+##### 0.6-231@261029 2026-10-29
+*   SRBMiner v3.8.2 (Improvements to efficiency fine-tuner feature; Minor improvements on algorithm `pearlhash` for NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PearlFortune Miner v2.3.6 (Improved mining performance across all supported GPU series; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@261028 2026-10-28
+*   ForgeMiner v1.9.0 (Add support `ironfish` for Nvidia and AMD GPUs; Improved efficiency on `pearhash` for RTX 30/40 series, less power draw ~7%; Fixed `pearlhash` on GTX 16 series; Many other improvemnets and bug fixes; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.8.1 (New feature: efficiency fine-tuner for your existing OC; Improvements on algorithm `quantus` for NVIDIA GPUs; Improvements on algorithm `noid` for AMD GPUs; Improvements on algorithm `pearlhash` for NVIDIA A100/CMP170HX; Minor improvements on algorithm `pearlhash` for NVIDIA 20xx and newer GPUs; Added parameters `--gpu-power-tuner` and `--gpu-power-tuner-loss`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.20.3 (Fixed a crash on RTX 20xx while Pearl and had to be restarted; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+
+##### 0.6-231@261026 2026-10-26
+*   PeakMiner v2.20.2 (Higher hashrate on Pearl mining on RTX 20xx and newer Nvidia GPUs; Higher hashrate on Quantus mining on RTX 20xx Nvidia GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   OneZeroMiner v1.8.4 (Efficiency `pearlhash` improvement for 30xx, 40xx, and 50xx series by 2%; Minor performance `pearlhash` improvement of both kernel 1 and kernel 2 for Turing - 20xx series and CMP 50HX; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig v0.51.8 (Minor `pearlhash` improvements to NVIDIA RTX 3000, 4000 and 5000 series GPUs; Improved `pearlhash` for NVIDIA A100/CMP 170HX and AMD RDNA2/RDNA3; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.19.3 (Improved `poscan` hashrate; vs 0.18.0: Added `sha3_256` algorithm for mining RigorChain; Improved `quantus` hashrate on Nvidia Turing and newer; Improved `btxv4` hashrate on Nvidia Ada and Blackwell; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune Miner v2.3.5 (Improved stability; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   BzMiner v100.52 (Fixed `pearl` hashrate for Nvidia Blackwell; Optimized `quantus` on Nvidia Blackwell; Optimized `pearl` + `c29` for AMD RDNA 1-4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   DankMiner v1.5.5a (Improved Quantus mining on Nvidia Ada; NOTES: Please, see full changelog at https://github.com/DankMiner/DankMiner/releases)
+
+##### 0.6-231@261023 2026-10-23
+*   ForgeMiner v1.8.9 (Add support for AMD Radeon 5000+ series and newer for every coin supported by miner; Improved Quantus and NOID on NVIDIA; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.20.0 (Higher `pearlhash` hashrate on RTX 50xx; Bug fixes for `pearlhash` on RTX 30xx and RTX 40xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.8.0 (Improvements on algorithm `pearlhash` for NVIDIA 30xx/40xx series GPUs; Minor improvements on algorithm `pearlhash` for NVIDIA 50xx series GPUs; Minor improvements on algorithm `quantus` for AMD RX4xx/RX5xx GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.8.3 (Improved `pearlhash` for 20xx series and newer Nvidia GPUs with locked mem at 810 MHz; Quantus performance improvement from 2% to 4% and ~10% for A100/H100; Parano1d performance improvement; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   RGMiner v1.1.4 (Improved Pearl mining efficiency on RTX 20/30/40/50 series and CMP 40HX/50HX/70HX/90HX; Improved Quantus mining efficiency on RTX 20 and newer, depending on GPU family; Improved Nockchain mining efficiency by dropping power draw, depending on GPU family; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   WildRig v0.51.7 (Improved `pearlhash` power efficiency up to 4% for NVIDIA 3000, 4000 and 5000 series GPUs; Improved `pearlhash` for AMD 9070/9060 XT, NVIDIA Tesla V100; Decreased amount of stale shares for `pearlhash`; Improved `qhash` for NVIDIA and AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.18.0 (Add support `equihash 144/5`; Add initial support for `quantus`; Improved `vela`; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   BzMiner v100.50 (Improved `pearlhash` on Nvidia 30 and newer GPUs; Improved `quantus` Nvidia 30 and newer GPUs;  Improvements on c29 cpu usage; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   PearlFortune Miner v2.3.4 (Significantly optimized system RAM and VRAM usage; Significantly improved mining performance for RTX 20 Series and CMP 40HX / 50HX GPUs; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   CPUminer-Opt-Rplant v6.0.24a (Add algo `verushash` support: VerusHash v2.2; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261017 2026-10-17
+*   WildRig v0.51.5 (Improved `pearlhash` up to 5% for NVIDIA 3000 and 4000 series GPUs by locking memory clocks at 810Mhz for maximum performance; Slightly better `--pearlhash-kernel 2` for NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   OneZeroMiner v1.8.2 (Added support `poseidon2b` for NOID mining on all Nvidia GPUs, dev fee 1%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   NekoMiner v0.16.3 (Added `vela` algorithm, the model ~1.2 GB is downloaded on first start; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   Suprminer v1.9.32 (Improves `noid` mining performance across supported NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261015 2026-10-15
+*   PeakMiner v2.19.1 (Fixed hashrate drop on Quantus; Fixed hashrate drop and stability improvements on Pearl; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   NekoMiner v0.15.0 (Added `cmfd` algorithm, the model ~6.4G is downloaded on first start; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   CPUminer-Opt-Rplant v6.0.23 (Add `randomgnr` algo for mining GNR/Genoryn; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261014 2026-10-14
+*   ForgeMiner v1.8.8 (Improved Pearl mining efficiency with new kernels for RTX 30/40/50 and the CMP 70HX/90HX; Improved Quantus mining efficiency for the RTX 30/40; Improved NOID mining efficiency for the RTX 30/40/50; Reduced memory usage on Pearl mining; Bug fixes; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.19.0 (Higher hashrate and better efficiency for Compute Substrate/CSD,  Midstate/MDS and ParanO(1)d/NOID; Reduced power usage on Pearl mining by locking the memory clock at 810 MHz is now supported on RTX 30xx/40xx/50xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.7.6 (Improvements on algorithm `pearlhash` for NVIDIA 3000, 4000 series GPUs; Improvements on algorithm `quantus` for NVIDIA and AMD GPUs; Minor improvements on algorithm `noid` for NVIDIA 3000,4000,5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v100.46 (Slight improvements on Pearl for Nvidia; Slight improvements on Quantus for Nvidia; Improved c29 on AMD RDNA 1-4; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@261011 2026-10-11
+*   RGMiner v1.1.3b (Improved `Pearl` mining efficiency on RTX 30/40/50 series and CMP 70HX/90HX; Improved `Quantus` mining efficiency on Turing and newer, depending on GPU family; Improved `Nockchain` mining efficiency on Turing and newer GPUs, depending on GPU family; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   OneZeroMiner v1.8.1 (`Quantus` performance improvement ~3%; Bug fixes; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   Suprminer v1.9.31 (Adds `xnt` algorithm for GPU mining XNT / Neptune Privacy; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261010 2026-10-10
+*   ForgeMiner v1.8.6 (Improvements `quantus` by using new kernels on every generation: about +11% on the RTX 20-series, +7% on the RTX 30-series, +8% on the RTX 40-series and +14% on the RTX 50-series, with hashrate per watt up by about the same; Improveemnts `pearlhash` for GTX 10-series about +55% hashrate and +34% hashrate per watt on a GTX 1080 Ti; CMP 40HX/50HX now mine the same tuned kernel as the RTX 20-series; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.7.5 (Improvements on algorithm `noid` for NVIDIA and AMD GPUs; Improvements on algorithm `quantus` for NVIDIA GPUs and some some AMD GPUs; Improvements on algorithm `pearlhash` for NVIDIA 2000 and 5000 series GPUs; Added support for NVIDIA SM80 (A100, CMP170HX) on algorithm `noid`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.18.3 (Higher `quantus` hashrate, and a smaller gap between the hashrate the miner reports and pool hashrate; Higher `quantus` hashrate on NVIDIA Pascal, Volta, Turing families and A100/CMP170HX v2.18.2; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   OneZeroMiner v1.8.0 (Improved `pearlhash` by adding a new compact kernel `--kernel 2` for locked 810 memory clock for Ampere, Ada, and Blackwell cards, also performance improvement of the primary kernel mem 5001/7001/unlocked for all supported cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig v0.51.4 (Implemented power efficient kernel for `pearlhash` via parameter `--pearlhash-kernel 2`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NekoMiner v0.14.60 (Equihash 192/7: minor hashrate improvement on Pascal and Turing; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   Suprminer v1.9.30 (NOID is faster on RTX 50-, 40- and 30-series GPUs. Every other algorithm and GPU is unchanged; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)   
+
+##### 0.6-231@261008 2026-10-08
+*   SRBMiner v3.7.3 (New experimental NVIDIA `pearlhash` kernels are now the DEFAULT for Ampere, Ada and Blackwell - kernels are significantly more efficient and need new OC settings, e.g., memory clock can now be locked at 810MHz; Improvements on algorithm `pearlhash` for AMD GPUs; Improvements on algorithm `quantus` for NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   PeakMiner v2.18.1 (Fixed Quantus for AMD Polaris RX 470/RX 480/RX 570/RX 580 on older amdgpu-pro 20.x runtime AMD OpenCL drivers; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.9 (Optimized memory usage; Improved mining performance for RTX 30 Series GPUs; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   Suprminer v1.9.28 (Add new algorithm `npt` for the Neptune Cash HardforkDelta PoW, requieres Nvidia Ampere and newer GPUs, removed old pre-fork 'neptune' and 'xnt' code; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@261006 2026-10-06
+*   RGMiner v1.1.2 (Improved `pearlhash` performance depending on GPUs, e.g.: CMP 170HX hashrate by 0.7%, CMP 70HX/90HX hashrate by 1.3%, RTX 40 series energy efficiency improved by 7% and RTX 50 series energy efficiency by 8.5%; Improved `quantus` hashrate depending on GPUs, e.g. RTX 20 series by 1.1%, RTX 30 series by 0.9%, RTX 40 series by 0.7%, RTX 50 series by 0.3%; Reduced rejected shares by 10% on `quantus`; Reduced binary size, RAM usage, and system load average across all algorithms; Fixed GPU mapping with nonstandard PCIe device ordering; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   SRBMiner v3.7.2 (Added new experimental code for `pearlhash` for Nvidia 30/40/50 series; Improvements on algorithm `quantus` for NVIDIA and AMD GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   OneZeroMiner v1.7.9 (Performance improvement on `quantus` for Turing, Ampere, Ada, and Blackwell cards, by 5..10% depending on GPUs arch; Significant performance improvement on `quantus` for Pascal GPUs: ~80% for P100 and ~20% for the consumer GPUs; Added `--cpu-check` flag, default is false, but if set true then miner will verify shares found on cpu before sending them to the pool; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.18.0 (Bug fixes and a steadier mining loop on `quantus`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.21 (Add `yespowerksh` algo for mining KSH / Korsh; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@261005 2026-10-05
+*   PeakMiner v2.17.7 (Improved `quantus` on AMD Polaris by +3.2%, on the RX 470/RX 570/RX 580 GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.5 (Huge `pearlhash` improvements on Nvidia Turing 20-series GPUs: about +43% hashrate on an RTX 2080 Ti, and about +30% more hashrate per watt; Improved `pearlhash` on Nvidia Ampere 30 series GPUs: about +4% hashrate and +3% hashrate per watt; Reduced stale shares rate on `pearlhash`; Improved `quantus`: about +4% on the RTX 30-series, +2% on the RTX 40-series and +2.5% on the RTX 20-series; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+
+##### 0.6-231@261004 2026-10-04
+*   PeakMiner v2.17.6 (Improved `quantus` hashrate on Tesla P100 by +21.3%; Improved `pearlhash` efficiency on CMP 90HX gains hashrate +2.6% and drops about 19W power consumption; Improved `pearlhash` hashrate on RTX 50xx and RTX PRO cards, from +0.5% to +1.5%; Fixed GPU utilization dropping on the H100, H200, B200 and B300; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.8 (Significantly improved mining performance across all supported GPU series; Drops support Kryptex Pool, only PearlFortune Pool supported; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+*   DankMiner v1.5.5 (Add support Quantus mining; Warthog OpenCL backend and startup repair; Corrected Xelis GPU selection; NOTES: Please, see full changelog at https://github.com/DankMiner/DankMiner/releases)
+  
+##### 0.6-231@261003 2026-10-03
+*   OneZeroMiner v1.7.8 (Added support for `quantus` algorithm on Nvidia GPUs Pascal and newer, dev fee ~2%; Minor `pearlhash` performance improvement for A100/CMP 170HX, dev fee ~2%; Added option `--intensity` for Quantus: comma separated list of values between 6 and 12, default is 8; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.17.6rc2 (Fixed GPU utilization dropping on the H100, H200, B200 and B300; NOTES: This version need manual selection v2.17.6 in miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.45 (Improvements on Pearl for Nvidia by ~2%; Improvements on Quantus on both AMD and Nvidia 30 and 50 series; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   Suprminer v1.9.27 (Improved Quantus performance; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+*   FiroMiner v1.5.3 (ethminer fork; CUDA 12.9 & OpenCL build; NOTES: Please, see full changelog at https://github.com/firoorg/firominer/releases)
+
+##### 0.6-231@261002 2026-10-02
+*   OneZeroMiner v1.7.7 (Added support `pearlhash` for Blackwell and Hopper: 50xx series, H100/H200/H800, B200; Significant performance improvement for the previously supported generations; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   PeakMiner v2.17.6rc1 (Improved `pearlhash` on Nvidia CMP 90HX which gains +2.6% hashrate and drops about power consumption by 19W, also improved across the RTX 50xx and RTX PRO cards, from +0.5% to +1.5%; Improved Quantus mining on NVIDIA Tesla P100 which gains +21.3%; NOTES: This version need manual selection v2.17.6 in miner settings; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.19 (Add `rx/2b` algo RandomX v2 over the bitcoin header: CONN/ConnectCoin; Add `rx/arq` algo: PDC/Privacy Data Coin; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   RGminer: Improved integration
+
+##### 0.6-231@261001 2026-10-01
+*   RGMiner v1.1.1 (Improved Quantus mining: hashrate increased by 41% on Pascal, 4.4% on Turing, 1.7% on Ampere, 2.3% on Ada, and 0.7% on Blackwell, also fixed autotune on Ampere; Improved Nockchain mining: faster proof generation on all GPUs reduces the risk of orphaned blocks; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.5 (Improved Quantus mining on Pascal and Volta GPUs: GTX 1080 +3.8%, GTX 1070 +3.2%, GTX 1060 +2.7%, Tesla V100-SXM2 gains +10.3%; Bug fixes, and a steadier mining loop; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.41 (Improved mining `pearlhash`, `quantus`, `c29`, `cn` on Nvidia GTX 1660 series cards; Improved mining Pearl to 20 series Nvidia; Improved `quantus` on AMD GPUs; Minor `pearlhash` improvements to all AMD GPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   NekoMiner v0.14.59 (Equihash 192/7: small speedups on Ampere, Ada and Blackwell; NOTES: Please, see full changelog at https://github.com/nr800/nekominer/releases)
+*   Suprminer v1.9.26 (Faster Quantus on NVIDIA RTX 40-series "Ada" GPUs; Faster Quantus OpenCL arithmetic in the AMD / GTX 10-series; Improved Pearl mining; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer/releases)
+
+##### 0.6-231@260930 2026-09-30
+*   ForgeMiner v1.8.4 (Reduced CPU load on Quantus mining; Quantus hashrate is slightly higher on almost every GPU; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   RGMiner v1.1.0 (Improved `pearlhash` on Blackwell by 1.4%; Added an SM60 backend for CMP 100-100 and Tesla P100 on Quantus mining; Fixed a pool connection error on PearlFortune on Pearl mining; Added `Nock-ZK` algorithm with dev-fee 2%, supported RabbitMiner pool; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   FiroMiner v1.5.2 (ethminer fork; CUDA 12.9 & OpenCL build; NOTES: Please, see full changelog at https://github.com/firoorg/firominer/releases)
+
+##### 0.6-231@260929 2026-09-29
+*   PeakMiner v2.17.4 (Improved `quantus` on Nvidia GTX 10xx series, Titan Xp and the Quadro P cards gain +18.7% to +22.4% hashrate, and +18.5% to +25.3% efficiency; Improved `quantus` on Nvidia Tesla V100 and Titan V gain +3.0% to +4.0% hashrate and up to +4.5% efficiency; Add support Nvidia Tesla P100 on `quantus`; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   SRBMiner v3.7.1 (Improvements on algorithm `quantus` for AMD and INTEL GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUminer-Opt-Rplant v6.0.17 (Add `towerwalk` algo — JTM/Jetsam; Add `rx/zecnero` algo — ZMR/Zecnero; Faster `yespower` and `power2b` on AMD EPYC; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   ForgeMiner: Improved integration
+
+##### 0.6-231@260928 2026-09-28
+*   PeakMiner v2.17.3 (Add support Quantus mining on AMD cards RX 400/500 "Polaris" and RX 5x00 Navi10 GPUs; Higher hashrate on Quantus mining and better efficiency on the GTX 10xx series, on the Tesla V100, and across the RTX 40xx and RTX Ada cards; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.3 (Faster Quantus and more efficient on every supported GPU: up to about +3% more hashrate, and more hashrate-per-watt too; Fixed startup for 6 GB cards; Improved hashrate for Turing and Blackwell about +2%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   SRBMiner v3.7.0 (Minor improvements on `pearlhash` for NVIDIA GPUs; Improved algorithm `quantus` on AMD GPUs and on NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   NekoMiner v0.14.57 (Equihash 192/7: Pascal and Turing fixes; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   PearlFortune Miner v2.2.7 (Significantly improved B200 / H100 / H800 mining performance; Optimized mining performance for RTX 5090 / 5090D; Optimized memory usage for better compatibility with devices equipped with 4 GB of system RAM; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@260927 2026-09-27
+*   PeakMiner v2.17.2 (Higher hashrate and efficiency on RTX 30xx on Quantus mining; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   ForgeMiner v1.8.2 (Pearl mining draws less power on every supported GPU  — the same hashrate at lower wattage, up to 8% depending on GPU; Improved hashrate for Turing and Blackwell about +2%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   BzMiner v100.40 (Big Nvidia & AMD Pearl optimizations; Further `randomx` optimizations; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260925-2 2026-09-25
+*   WildRig v0.51.3 (Improved `pearlhash` power efficiency up to 10% across NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260925 2026-09-25
+*   RGMiner v1.0.9b (Hashrate increased on `Quantus` mining by 5% on Turing, 3% on Ampere, 1.3% on Ada and 1.8% on Blackwell; Add Unlocker v3 for CMP 170HX : four more SM blocks are unlocked; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.1 (Add option `--cmp-unlock` to unlock compute performance on CMP HX GPUs; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   Suprminer v1.9.25 (Adds PRL + NOCK merged mining on compatible pools; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer)
+  
+##### 0.6-231@260924 2026-09-24
+*   RGMiner v1.0.8 (Improved `pearlhash` performance for all supported GPUs, with updated power and efficiency figures; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   PeakMiner v2.17.0rc2 (Improved `pearlhash` hashrate and efficiency: RTX 20xx, 30xx, 40xx, 50xx, CMP 40HX, 50HX, 90HX, 170HX, T4, A100, H100, H200, B200, B300; NOTES: Version for manual selection as v2.17.0; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   PearlFortune Miner v2.2.6 (Optimized low-power mining performance for RTX 4070 / 4070 SUPER / 4070 Ti SUPER / 5090; Improved A100 / A800 / CMP 170HX mining performance by an average of 20%; Improved RTX 4090 full-power mining: market-leading performance; Fixed all known reported issues; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner/releases)
+
+##### 0.6-231@260923 2026-09-23
+*   PeakMiner v2.17.0rc1 (Improved `pearlhash` hashrate and efficiency: RTX 20xx, 30xx, 40xx, 50xx, CMP 40HX, 50HX, 90HX, 170HX, T4, A100, H100, H200, B200, B300; NOTES: Version for manual selection as v2.17.0; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   BzMiner v100.36 (Big `pearlhash` improvement on AMD RDNA4 and other AMD too; Improved `c29`, `randomx`; Some other changes & improvements; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260922 2026-09-22
+*   PeakMiner v2.16.5 (Improved `quantus` on RTX 20xx/16xx, A100, CMP, RTX 50xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   CPUminer-Opt-Rplant v6.0.16 (Add `poscan` algo for mining NUMN/Numen; Add `isochron` algo for mining PLNE/Plaine; NOTES: https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260921 2026-09-21
+*   SRBMiner v3.6.9 (Huge efficiency improvements on algorithm `pearlhash` for NVIDIA GPUs; Improved algorithm `quantus` on AMD GPUs and on NVIDIA 5000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   ForgeMiner v1.8.1 (Quantus is faster on every supported architecture: Turing up to +29%, Ampere up to +9%, Ada up to +5%, Blackwell up to +30%; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner/releases)
+*   PeakMiner v2.16.5rc1 (Improved `quantus` on RTX 20xx/16xx, A100, CMP, RTX 50xx; NOTES: Version for manual selection as v2.16.5; Please, see full changelog at https://github.com/peakminer/peakminer/releases)
+*   🆕 PearlFortune Miner v2.2.4 (Initial Hive OS integration: 0% dev-fee mining on PearlFortune, mining on Kryptex will incur a 1.5%–2% dev-fee; NOTES: Please, see full changelog at https://github.com/pearlfortune/pearl-miner)
+*   RGMiner: improved Hive OS integration
+
+##### 0.6-231@260920 2026-09-20
+*   SRBMiner v3.6.8 (Hashrate improvement on `pearlhash` for NVIDIA GPUs; Added support `quantus` for AMD RX400/RX500 series GPUs; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v100.31 (Improved `pearlhash` hashrate on AMD and NVIDIA; Add AMD Vega 56/64 GPU support for `warthog`; Add AMD RX400/500 series support for `quantus`; Improved `randomx` performance on Intel and AMD Zen CPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   RGMiner v1.0.7 (Minor improvement of Pearl mining performance; v1.0.6: added support for mining Quantus, dev fee 2%; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer/releases)
+*   🆕 PeakMiner v2.16.4 (Initial Hive OS integration: Algorithms: `pearlhash`, `btx-matmul`, `sha256_csd`, `blake3_seq`, `blake3_an`, `poseidon2b` for NOID and `poseidon2` for Quantus; v2.16.4: Faster and more efficient `pearlhash` on datacentre cards - H100, H200, B200 and B300; Faster and more efficient on `quantus`; Improved `pearlhash` by 1-2% higher hashrate and efficiency on RTX 20xx; NOTES: Please, see full changelog at https://github.com/peakminer/peakminer)
+*   🆕 ForgeMiner v1.8.0 (Initial Hive OS integration: Algorithms: `pearlhash`, `qhash`, `quantus`, `btx`, `noid`, `octopus`, `kawpow`, `xelis`; v1.8.0: Added algorithm `quantus` on Kryptex and LuckyPool, RTX 20-series (Turing) and newer, CMP 50HX and 90HX included; Hashrate now refreshes twice a second on every algorithm, and the smoothed figure is what the Hive OS stats, the API and the luck estimate report; NOTES: Please, see full changelog at https://github.com/0xHashRaptor/ForgeMiner)
+*   🆕 NekoMiner v0.14.44 (Initial Hive OS integration: Algorithms: `poscan`, `btx`, `equihash 192/7` and some other; NOTES: Please, see full changelog at https://github.com/nr800/nekominer)
+*   🆕 Suprminer v1.9.24 (Initial Hive OS integration: Algorithms: `pearl`, `sha3t`, `xelis`, `qhash`, `gap`, `nock`, `quantus` and some other; NOTES: Please, see full changelog at https://github.com/ocminer/suprminer)
+
+##### 0.6-231@260916 2026-09-16
+*   BzMiner v100.23 (Miner completely rewritten; New algos: `pearlhash`, `quantus`, `cuckaroo29`; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-231@260915 2026-09-15
+*   SRBMiner v3.6.7 (Improved algorithm `noid` for mining Parano1d on NVIDIA 3000 and newer GPUs; Improved algorithm `quantus` for mining Quantus on NVIDIA 2000 and newer GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.51.2 (Some stability fixes; Improved `pearlhash` for AMD 6000, 7000 and 9000 series; Fixed `pearlhash` support for AMD; Slightly better eff for NVIDIA RTX 5000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   RGMiner v1.0.5 (Improved GPU `pearlhash` performance and efficiency, up to 0.61-0.91% hashrate gain on RTX 3000 series; Reduced video memory usage during mining and preparation; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+*   OneZeroMiner v1.7.6 (Added support for `pearlhash` algorithm on Nvidia GPUs 20xx and newer; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.7.6)
+*   Clore Rentals v012
+  
+##### 0.6-231@260907 2026-09-07
+*   SRBMiner v3.6.3 (Added algorithm `noid` for mining NOID/Parano1d for NVIDIA 3000, 4000, 5000 + H100, B200, B300 GPUs and AMD RDNA 2/3/4, fee 3%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260906 2026-09-06
+*   WildRig v0.51.1 (Improved `pearlhash` up to 5% for NVIDIA H20/H100/H200/H800; Improved `pearlhash` for NVIDIA RTX 2000, 3000 and 4000 series including CMP 40HX/50HX; Minor `pearlhash` improvements for NVIDIA CMP 70HX/90HX; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner v3.6.2 (Improved algorithm `pearlhash` for NVIDIA H100, H200, B200; Improved algorithm `pearlhash` for 4000 series GPUs; Minor improvements on `pearlhash` for CMP 70HX, CMP 90HX, CMP 170HX, A100; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   RGMiner v1.04b (Improved energy efficiency of CMP 170HX and Volta GPUs by up to 17%; Improved Turing hashrate by up to 18%, depending on the GPU, with energy efficiency gains of up to 8%; Slightly improved hashrate for all other supported GPUs; Other improvements & fixes; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+*   CPUminer-Opt-Rplant v6.0.14 (Add `homescrypt` algo for mining LMT/Lumenite; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260831 2026-08-31
+*   WildRig v0.50.9.1 (Slightly improved `pearlhash` for NVIDIA H20/H100/H200/H800; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   CPUminer-Opt-Rplant v6.0.11 (Add `randompbc` algo for mining PBC/Privacy Bank Chain; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260830 2026-08-30
+*   WildRig v0.50.8 (Improved `pearlhash` speed and efficiency up to 10% for NVIDIA RTX 2000 series including CMP 40HX/CMP 50HX; Minor speed bump of `pearlhash` for NVIDIA RTX 4000 series; Fixed extra memory allocation for non-Blackwell GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner v3.6.1 (Added support for NVIDIA B300 on algorithm `pearlhash`; Improved algorithm `pearlhash` for NVIDIA B200, unlocked CMP 70HX; Added AMD RDNA GPUs support for algorithm `pearlhash`; Improved algorithm `pearlhash` for 2000 series GPUs, also for unlocked CMP 40HX/CMP 50HX; Added optional `pearlhash` kernel for 2080 Ti / CMP 50HX, use `--pearl-k2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260826 2026-08-26
+*   WildRig v0.50.6 (Implemented `pearlhash` support for NVIDIA B200; Improved `pearlhash` for NVIDIA Hopper family; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   🆕 RGMiner v1.0.3 (Initial Hive OS integration: CUDA miner for `pearlhash`, `exfer-argon2id`, `memhash`; Unlock Nvidia CMP 40HX / 50HX / 70HX / 90HX / 170HX, performed by the miner at startup - it's requires special NVIDIA on the rig, installing the driver is not part of this integration; Use `--no-cmp-unlock` or `--unlock-level-map` in the flight sheet "Extra config arguments" field to control the unlock path; NOTES: Please, see full changelog at https://github.com/Printscan/rgminer)
+
+##### 0.6-231@260823 2026-08-23
+*   SRBMiner v3.5.9 (Improved algorithm `pearlhash` for unlocked CMP 90HX; Improved algorithm `pearlhash` for 2000 series GPUs for efficiency and hashrate; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.50.4 (Improved `pearlhash` up to 130% for NVIDIA Tesla V100; Improved `pearlhash` up to 10% for NVIDIA A100/CMP 170HX; Improved `pearlhash` up to 8% for NVIDIA RTX 2000 series; Improved `pearlhash` up to 20% for unlocked NVIDIA CMP 90HX; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260820 2026-08-20
+*   SRBMiner v3.5.8 (Added algorithm `sha256d_csd`  for mining CSD/Compute Substrate on AMD[RDNA]/NVIDIA/INTEL GPUs, fee 1%; Improved algorithms `xelishashv3`, `verushash` on CPUs; Removed algorithms 'progpow_sero', 'progpow_telestai', 'walahash', 'karlsenhashv2' and related dual implementations; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260819 2026-08-19
+*   SRBMiner v3.5.7 (Added algorithm `randomdrgx` for CPU mining DRGX/DragonX, fee 0.85%; Added algorithm `blake3_an` for mining ALP/Alphanumeric on AMD[RDNA]/NVIDIA/INTEL GPUs, fee 2%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260817 2026-08-17
+*   SRBMiner v3.5.6 (Added algorithm `randompcn` for CPU mining PCN/Pcoin, fee 0.85%; Added algorithm `randomzqvx` for CPU mining ZQV/Zerqavon, fee 0.85%; Improved algorithm `pearlhash` for NVIDIA 2000 series GPUs, aprox. ~3.5%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260816 2026-08-16
+*   SRBMiner v3.5.5 (Added algorithm `sha3t` for mining BC3/BitcoinIII on AMD/NVIDIA/INTEL GPUs, fee 1.0%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.10 (Add `randomzqvx` algo for mining ZQV/Zerqavon; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260813 2026-08-13
+*   SRBMiner v3.5.4 (Improved algorithm `pearlhash` for NVIDIA 4000 series GPUs, mostly efficiency; Improved algorithm `pearlhash` for NVIDIA H100 GPUs, for efficiency mode use `--gpu-cclock 900`; Minor efficiency improvements for some 2000 and 3000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.8 (Add `rx/hobc` algo for HOBC/HobbyHash coin; Add `civiclight` algo for CIVC/CivicNet coin; Misc improvements & fixes; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-231@260811 2026-08-11
+*   SRBMiner v3.5.3 (MANDATORY UPDATE: Emergency hardfork for Pearl coin, algorithm `pearlhash`; Added optional `pearlhash` kernel for 3070, 3070ti which can be used with higher core clocks, use `--pearl-k2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.50.1 (Implemented support hardfork for Pearl on pearlhash.xyz pool; Tuned `pearlhash` kernels for NVIDIA RTX 3000/4000 to be efficient instead of max hashrate; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+   
+##### 0.6-231@260809 2026-08-09
+*   SRBMiner v3.5.1 (Improved algorithm `pearlhash` for all NVIDIA GPUs, except Turing architecture; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.9 (Slight power efficiency bump for `pearlhash` on NVIDIA RTX 3000, 4000 and 5000 series; Fixed `pearlhash` support for AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260806 2026-08-06
+*   SRBMiner v3.5.0 (MANDATORY UPDATE: for upcoming `rank-128` softfork of `pearlhash` algorithm; Fixes for algorithm `pearlhash` on 3000 series NVIDIA GPUs; Removed AMD RDNA2 support for algorithm 'pearlhash'; Removed algorithms 'btx' and 'sha256mem'; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.8 (MANDATORY UPDATE: for upcoming `rank-128` softfork of `pearlhash` algorithm; Improved `pearlhash` for NVIDIA RTX 5000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-231@260802 2026-08-02
+*   SRBMiner v3.4.8 (Improved algorithm `pearlhash` for NVIDIA 3000 series, A100 and CMP 170HX GPUs; Other improvements & bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-231@260801 2026-08-01
+*   Improved `nvidia-driver-update` (New `--legacy` and `--open` options force the proprietary (Maxwell/Pascal/Volta) or open (Turing and newer) kernel modules; without an option, the tool picks the module type automatically based on the GPUs in the rig)
+*   Improved `hive-replace` (Safer OS reinstall on rigs with low free RAM (installer now checks available memory upfront, enables ZRAM if that makes the data fit, or aborts early with a clear message instead of failing mid-process)
+*   Stopped showing a bogus memory temperature on NVIDIA Blackwell GPUs until a proper fix is ready
+*   Fixed DNSCrypt not working on the new Ubuntu 24.04-based Image which needs to proper DNS over HTTPS (DoH)
+*   Fixed Linux kernel install/switch on the Ubuntu 24.04-based Image sometimes downgrading the running kernel
+*   Fixed an issue where a false error message caused the installation of CUDA 13 drivers to fail with the error "library does not exist"
+*   Other improvements and fixes
+
+##### 0.6-230@260728 2026-07-28
+*   SRBMiner v3.4.7 (Improved algorithm `pearlhash` for NVIDIA 2000, 3000, 4000 and 5000 series GPUs; Added optimised code for unlocked CMP 170HX on algorithm `pearlhash`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v6.0.7 (Miner completely rewritten and now has 0% devfee; Add `randomkadikama` algo for mining KAD/Kadikama coin; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+
+##### 0.6-230@260720 2026-07-20
+*   WildRig v0.49.6 (Improved `pearlhash` for NVIDIA RTX 3000, 4000 series and unlocked CMP170HX; Improved `pearlhash` up to 10% for AMD 9000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+  
+##### 0.6-230@260712 2026-07-12
+*   SRBMiner v3.4.6 (Improved algorithm `btx` for Turing and Ampere based NVIDIA CMP GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.3 (Fixed high RAM usage for algorithm `pearlhash`; Fixed broken `qhash` algorithm for NVIDIA RTX 4000 series GPUs; Fixed `pearlhash` for AMD 6000 series GPUs; Fixed broken AMD support for all algorithms except `pearlhash`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   BzMiner v25.0.1b2 BETA (Supports gzip for pearl stratum; Improved `pearlhash` hashrate on Nvidia; Fixed ROCm drivers; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   [NEW] DankMiner v1.5.3 (Adds support CPU mining CRB/Cereblix coin on algo `NeuroMorph` ; Miner also can mine CapStash, Xelis, Warthog, Monero; NOTES: Please, see full changelog at https://github.com/DankMiner/DankMiner/releases)
+
+##### LINUX IMAGE RELEASE 0.6-230 2026-07-08
+*   Stable Image branch Ubuntu 22.04 LTS based ("jammy")
+*   Linux kernel: v6.12.95
+*   Nvidia driver: v580.173.02
+*   AMD OpenCL ROCm (kernel module):  v6.4.4 (v6.19.2606)
+*   Hive OS Linux GPU client: v0.6-230
+*   md5sum efa1a8e412e69b310ae3eae93234e7e8
+
+##### 0.6-230@260706 2026-07-06
+*  Prepared the client for the new Ubuntu 24.04-based image (required before migrating your rig).
+*  Added support for NVIDIA Blackwell cards (RTX 5090 / 5080 / 5070 Ti and others), including VBIOS flashing and monitoring/overclocking via `nvtool` v1.8.7.
+*  Added support for AMD Radeon RX 9000 series cards, including initial overclocking support.
+*  Added CUDA 13 support for the latest NVIDIA GPUs.
+*  Fixed SSH and Web Shell being turned off despite being enabled in the dashboard.
+*  Improved failover to backup Hive Worker API servers: your rigs should stay connected more reliably.
+*  More reliable and safer OS image reinstall directly from the rig.
+*  Added the `hpkg kernel` command to list, install, and switch Linux kernels directly on the rig.
+*  Other improvements and fixes.
+
+##### 0.6-229@260704 2026-07-04
+*   SRBMiner v3.4.3 (Added algorithm `btx` for BTX coin for AMD/NVIDIA GPUs, fee 1%; Some `pearlhash` related fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.49.1 (Improved `pearlhash` for NVIDIA RTX 3000, 4000 and 5000 series; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   BzMiner v25.0.0b9 BETA (Improved `pearlhash` hashrate on Ampere; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-229@260627 2026-06-27
+*   SRBMiner v3.4.2 (Improved algorithm `pearlhash` for NVIDIA GPUs; Readded `pearlhash support for NVIDIA A100; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v25.0.0b8 BETA (Optimization `pearlhash` support for NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-229@260626 2026-06-26
+*   SRBMiner v3.4.1 (Improved algorithm `pearlhash` for NVIDIA GPUs and lowered devfee to 2%; Hashrate improvement on algorithm `neuromorph` for AVX2 CPUs and lowered devfee to 1%; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.9 (Improved `pearlhash` for NVIDIA RTX 4000, up to 4% vs v0.48.6; Slightly improved `pearlhash` for NVIDIA RTX 3000; Improved `pearlhash` for NVIDIA RTX 2000 series GPUs, up to 10% vs v0.48.6; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   BzMiner v25.0.0b7 (Add support `pearlhash` support for NVIDIA Ampere and newer GPUs and AMD RDNA architecture; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   [NEW] cpuminer-opt-supr v1.47 (Fork of cpuminer-opt by ocminer / Suprnova pool; NOTES: Please, see full changelog at https://github.com/ocminer/cpuminer-opt-supr)
+
+##### 0.6-229@260617 2026-06-17
+*   SRBMiner v3.3.9 (Added algorithm `neuromorph` for CPU mining CRB/Cereblix coin, fee 3.0%; Minor hashrate improvement on algorithm `pearlhash` for all supported GPUs; Fixed support for progpow algorithms, 'autolykos2', 'verthash', 'fishhash' and 'xhash' on Nvidia Volta GPUs; Reduced poolside rejected shares on algorithm 'qhash'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.6 (Improved `pearlhash` for NVIDIA RTX 4000 & 5000 series GPUs; Improved power efficiency of `pearlhash` for NVIDIA RTX 3000 series since v0.48.5; Improved `pearlhash` for NVIDIA RTX 2000 series GPUs v0.48.5; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@260614 2026-06-14
+*   SRBMiner v3.3.8 (Minor hashrate improvement on algorithm `pearlhash` for NVIDIA 3000, 4000 and 5000 series GPUs; Added support for progpow algorithms, 'autolykos2', 'verthash', 'fishhash' and 'xhash' on Nvidia Volta GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.4 (Slightly improved `pearlhash` for NVIDIA RTX 3000, 4000, 5000 GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   ApoolMiner v3.7.1 (Performance improvements; Fixed a bug causing zero compute; NOTES: Please, see full changelog at https://github.com/apool-io/apoolminer/releases)
+
+##### 0.6-229@260610 2026-06-10
+*   SRBMiner v3.3.7 (Huge hashrate improvement on algorithm `pearlhash` for NVIDIA B200 GPU's ~1,1PH/S @ 985W; Fixed broken algorithm `oggpow` on rplant pool; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.3 (Significantly improved power efficiency for NVIDIA RTX 3000 and 4000 gpu's. Use locked memory at 5001; Bug fixes; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@260609 2026-06-09
+*   SRBMiner v3.3.6 (Added algorithm `oggpow` for OGG/Ogg coin mining on AMD/NVIDIA/INTEL GPUs , fee 0.85%; Improved hashrate on algorithm `pearlhash` for NVIDIA H100/H200 GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.1 (Improved `pearlhash` performance for NVIDIA RTX 3000/4000/5000 GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@260608 2026-06-08
+*   SRBMiner v3.3.5 (Added AMD RDNA2 series support for algorithm `pearlhash`; Minor hashrate improvement on algorithm `pearlhash` for NVIDIA 3000 series GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@260607 2026-06-07
+*   Fixed display per GPU hashrate for SRBMiner when mining Pearl
+
+##### 0.6-229@260606 2026-06-06
+*   SRBMiner v3.3.4 (Huge hashrate improvement on algorithm `pearlhash` for 2000 series GPU's; Improved hashrate on algorithm 'pearlhash' for weaker 5000 series GPU's; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.48.0 (Experimental release for Pearl mining made in collaboration with pearlhash.xyz team, 0% dev-fee on miner side; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   BzMiner v25.0.0b2 (New coin: Pearl (2% dev fee, CPU only this beta, must be sure to enable CPU mining; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+*   ApoolMiner v3.7.0 (Qubic epoch 215; NOTES: Please, see full changelog at https://github.com/apool-io/apoolminer/releases)
+*   Rigel v1.23.2 (Minor performance improvements on 50xx cardson Xelis; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+*   XMRig v6.26.0 (Added support for RandomX v2; RandomX: added VAES-512 support for Zen5; RandomX: Optimized VAES code; NOTES: Please, see full changelog at https://github.com/xmrig)
+*   XMRig-MO v6.26.0-mo3 (MoneroOcean pool fork, synced to XMRig v6.26.0 code; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig)
+
+##### 0.6-229@260320 2026-03-20
+*   SRBMiner-Multi v3.2.2 (Added algorithm `yespowerbitok` for CPU mining BITOK/Bitok coin, fee 0.85%; Hashrate improvement on all 'yescrypt' variants for NVIDIA & AMD GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@260226 2026-02-26
+*   SRBMiner-Multi v3.1.8 (Added support for dual mining XHASH+QHASH on AMD RDNA and NVIDIA GPUs; Minor improvements on AUTOLYKOS2/IRONFISH + QHASH for all supported GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@260225 2026-02-25
+*   SRBMiner-Multi v3.1.7 (Hashrate improvement on algorithm `qhash` for all supported GPUs; Improved efficiency on algorithm `qhash` for AMD RDNA GPUs; Minor hashrate improvement on AUTOLYKOS2/IRONFISH + QHASH for NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@260223 2026-02-23
+*   SRBMiner-Multi v3.1.6 (Added algorithm `qhash` for GPU mining QTC/Qubit coin on AMD/NVIDIA/INTEL GPUs, fee 1.5%; Added support for dual mining modes FISHHASH/QHASH and AUTOLYKOS2/QHASH; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@260222 2026-02-22
+*   SRBMiner-Multi v3.1.5 (Added algorithm `randomc64` for CPU mining C64/C64 Chain , fee 0.85%; Added algorithm `randomsnap` for CPU mining SNAP/Snap Coin, fee 0.85%; Added NVIDIA & AMD GPU support for algorithm `xelishashv3`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BZMiner v24.0.1 (Add new coin XEL/Xelix, CPU mining only; Improved `warthog` and `verus` hashrates; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-229@260112 2026-01-12
+*   SRBMiner-Multi v3.1.1 (Added algorithm `yespowermwc`  for CPU mining MinersWorldCoin, fee 0.85%; Fixed algorithm `blake3_decred` pool login issue; Removed algorithm `tht`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   XMRigCC v3.4.9 (Added SCASH/Satoshi Cash RandomX variant `rx/scash`; NOTES: Please, see full changelog at https://github.com/Bendr0id)
+*   XMRig-MO v6.25.0-mo1 (MoneroOcean pool fork, synced to XMRig v6.25.0 code; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig)
+*   CPUMiner-Opt-Rplant v5.0.48 (Add `yespowerMWC` for mining WMC/MinersWorldCoin; NOTES: Please, see full changelog at https://github.com/rplant-pool/cpuminer-rplant/releases)
+*   CPUMiner-Opt-JayDDee v26.1 (Fixed segfault in `scrypt` algo on some older CPUs; NOTES: Please, see full changelog at https://github.com/JayDDee/cpuminer-opt/releases)
+
+##### 0.6-229@251226 2025-12-26
+*   OneZeroMiner v1.7.4 (Performance improvement `xelishhashv3` for CMP 170HX and AMD cards, mostly Vega and Radeon VII; Improvement in xelis/qubitcoin dual mining stability and autotuning; Fixed `xelishhashv3` the initialization error on Polaris 4GB cards; Fixed xelishhashv3 a dev fee pool issue for miners in some regions; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   Rigel miner v1.23.1 (Major performance increase on 170HX for `xelishashv3`, small improvements on other cards; Remove the following algorithms: `quai`, use algo `kawpow` and option `--coin quai` instead, 'xelishash', 'xelishashv2'; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+*   XMRig v6.25.0 (Added Zen4 aka "Hawk Point" CPUs detection; Added support for transparent huge pages; Other minor fixes & improvemenrs; NOTES: Please, see full changelog at https://github.com/xmrig)
+*   XMRigCC v3.4.8 (Added VRL/Virel RandomX variant `rx/vrl`; Rebase on latest xmrig-6.25.0; NOTES: Please, see full changelog at https://github.com/Bendr0id)
+  
+##### 0.6-229@251222 2025-12-22
+*   SRBMiner-Multi v3.1.0 (Fixed regression on algorithm `xelishashv3` for some CPUs; Stale shares sending is now enabled by default for progpow based algorithms; Removed algorithms 'progpow_veil', 'progpow_quai', 'ethashr5'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251221 2025-12-21
+*   SRBMiner-Multi v3.0.9 (Performance improvement for algorithm `xelishashv3` on AVX2 and newer CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   BzMiner v23.0.4 (Various improvements & fixes; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-229@251218 2025-12-18
+*   SRBMiner-Multi v3.0.8 (Added algorithm `randomjuno` for CPU mining Juno Cash, fee 0.85%; Performance improvement for algorithm `xelishashv3` on some CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251216 2025-12-16
+*   SRBMiner-Multi v3.0.7 (Performance improvement for algorithm `xelishashv3`; Fixed algorithm 'blake3_decred'; Removed algorithm 'xelishashv2'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251215 2025-12-15
+*   WildRig-Multi v0.47.9 (Slightly improved `qhash` for NVIDIA Ampere+ ~0.1%, AMD ~1% and Intel ~5% GPUs; Removed support `progpow-ethercore` and `progpow-quai`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251213 2025-12-13
+*   OneZeroMiner v1.7.3 (Added support for `xelishashv3` for AMD and Nvidia GPUs, dev fee 2%; Added support for `xelishashv3`+`qhash` dual mining for Nvidia GPUs; Removed `xelishashv2`; Minor efficiency improvement for `qhash`; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   Rigel miner v1.23.0 (Add `xelishashv3` algorithm, dev fee 2%; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+
+##### 0.6-229@251206 2025-12-06
+*   SRBMiner-Multi v3.0.6 (Added algorithm `xelishashv3` for Xelis hardfork approx. Dec 13 2025, for CPU mining, fee 1.5%; Added support for dual mining XHASH/BLAKE3_DECRED on AMD RDNA arch and NVIDIA GPUs; Performance improvement for algorithm `tht`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251204 2025-12-04
+*   WildRig-Multi v0.47.8 (Improved speed and power efficiency of `qhash` for NVIDIA and AMD GPUs; Fixed support `qhash` on AMD RDNA3 and RDNA4 GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251203 2025-12-03
+*   OneZeroMiner v1.7.2 (Performance `qhash` improved for CMP cards ~5% and minor improvements for the other GPUs; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251130 2025-11-30
+*   WildRig-Multi v0.47.7 (Slightly increased `qhash` speed for NVIDIA and AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251128 2025-11-28
+*   OneZeroMiner v1.7.1 (Minor performance improvement for Qubitcoin on 20xx, 30xx, and 40xx series; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251124 2025-11-24
+*   OneZeroMiner v1.6.9 (Added support for dual mining Xelis & Qubitcoin on Nvidia GPUs; Added a new argument `--dual-intensity`; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251123 2025-11-23
+*   SRBMiner-Multi v3.0.5 (Performance improvement for algorithm `tht` on CPUs; Fixed random crashing on algorithm `tht`; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251119 2025-11-19
+*   WildRig-Multi v0.47.6 (Slightly increased `qhash` speed for Ampere family and newer NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251118 2025-11-18
+*   WildRig-Multi v0.47.5 (Slightly increased `qhash` performance ~1.2%; Implemented support of FiroPow hardfork; Various fixes; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251117 2025-11-17
+*   SRBMiner-Multi v3.0.4 (Performance improvement for algorithm `tht` on CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251116 2025-11-16
+*   WildRig-Multi v0.47.4 (Minor improvements for `qhash` and fix possible rejects; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   CPUminer-Opt-JayDDee v25.7 (Fixed a bug calculating TTF longer than 1 year; Faster implementation argon2d, hamsi AVX512, switfftx AVX2; Other small fixes and improvements; NOTES: Please, see full changelog at https://github.com/JayDDee/cpuminer-opt/releases)
+
+##### 0.6-229@251115 2025-11-15
+*   WildRig-Multi v0.47.3 (Improved `qhash` speed and power efficiency across all GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251114 2025-11-14
+*   WildRig-Multi v0.47.2 (Improved `qhash` speed and power efficiency across all GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   OneZeroMiner v1.6.8 (Minor performance `qhash` improvement for mining QTC/Qubitcoin; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251113 2025-11-13
+*   WildRig-Multi v0.46.9 (Up to 25% improvements for `qhash` across all GPUs; Reduced devfee on `qhash` to 2%; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   OneZeroMiner v1.6.7 (Significant performance `qhash` improvement for mining QTC/Qubitcoin vs v1.6.5; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   SRBMiner-Multi v3.0.3 (Performance improvement for algorithm `xhash` on Nvidia CMP 100-210 and other Volta based GPUs; Performance improvement for algorithm `tht` on AVX2 CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251108 2025-11-08
+*   WildRig-Multi v0.46.7 (Ultimate speedup of `qhash` for AMD up to 250%, NVIDIA up to 100% and Intel up to 500%; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251106 2025-11-06
+*   WildRig-Multi v0.46.6 (Significant speed improvements for `qhash` across all GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner-Multi v3.0.2 (Minor performance improvement for algorithm `tht` on CPUs with AVX512; Various bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251105 2025-11-05
+*   WildRig-Multi v0.46.5 (Huge, up to 100%, speed improvements for `qhash` algorithm  across all GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner-Multi v3.0.1 (Performance improvements for algorithm `tht`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+   
+##### 0.6-229@251104 2025-11-04
+*   OneZeroMiner v1.6.5 (Significant hashrate and efficiency `qhash` improvement for mining QTC/Qubitcoin, varies bym GPUs generation; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251103 2025-11-03
+*   Clore.AI Rental Service v011 (Added failover repository for service installation which can fail happens on some world regions)
+*   SRBMiner-Multi v3.0.0 (Added algorithm `randomhscx` for CPU mining HSCX/HashCoinX, fee 2.0%; Performance improvements for algorithm `tht` on AVX2 CPUs; Fixed broken argon2 family algorithms; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@251030 2025-10-30
+*   SRBMiner-Multi v2.9.9 (Added algorithm `xhash` for GPU mining LAX/Parallax on AMD/NVIDIA/INTEL platforms, fee 3.0%; Added algorithm `tht` for CPU mining THT/ThoughtAI, fee 5.0%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   miniZ v2.5e3 (Fixed Equihash 192,7/Progpow/Kawpow/Ethash algorithms; Removed Equihash 125/4 and 150/5 algorithms; Other bug fixes; NOTES: Please, see full changelog at https://github.com/miniZ-miner/miniZ/releases)
+
+##### 0.6-229@251027 2025-10-27
+*   WildRig-Multi v0.46.4 (Improved power efficiency of `qhash` for all NVIDIA and AMD Vega/RDNA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251026 2025-10-26
+*   WildRig-Multi v0.46.3 (Significantly increased `qhash` hashrate for all NVIDIA and AMD Vega/RDNA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251024 2025-10-24
+*   OneZeroMiner v1.6.4 (Improved performance of the `qhash` algorithm for QTC/Qubitcoin mining by 20-30%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@251023 2025-10-23
+*   WildRig-Multi v0.46.2 (Slightly increased `qhash` hashrate for AMD RDNA and NVIDIA Turing and newer GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251021 2025-10-21
+*   WildRig-Multi v0.46.1 (Slight `qhash` hashrate increase for NVIDIA ~1%; Up to 5% `qhash` hashrate increase for AMD RDNA/VEGA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251020 2025-10-20
+*   WildRig-Multi v0.46.0 (Up to 5% improvements of `qhash` for NVIDIA GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251019 2025-10-19
+*   OneZeroMiner v1.6.3 (Improved performance of the `qhash` algorithm for QTC/Qubitcoin mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.45.9 (Significant improvements of `qhash` across all GPUs; Decreased `qhash` dev-fee to 3%; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251012 2025-10-12
+*   OneZeroMiner v1.6.2 (Performance `qhash` improvement for Qubitcoin mining up to ~150%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.45.8 (Up to 220% boost of `qhash` across all GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@251009 2025-10-09
+*   OneZeroMiner v1.6.1 (Added the latest changes to `qhash`  algorithm; Performance `qhash` improvement for Qubitcoin mining up to ~100%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.45.7 (Up to 100% boost of `qhash` across all GPUs; Removed `phihash`, `progpow-veil` and `vprogpow`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250928 2025-09-28
+*   SRBMiner-Multi v2.9.8 (Performance improvements for `rinhash` on AVX2 CPUs; Minor performance improvements to all `randomx` and `yespower` based algorithms; Removed algorithms: 'blake3_lbrt', 'sha256dt'; Bug fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250924 2025-09-24
+*   WildRig-Multi v0.45.6 (Implemented auto-switch to new `qhash` after QTC hardfork planned to Sep 25, 2025; Up to 10% speed improvement of `qhash` for NVIDIA GPUs; Up to 25% speed improvement of `qhash` for AMD and NVIDIA CMP 70HX/90HX GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250921 2025-09-21
+*   lolMiner v1.98a (Various bug fixes vs previous v1.98, see full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases)
+*   OneZeroMiner v1.6.0 (Performance `qhash` improvement for Qubitcoin mining up to ~100%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.45.5 (Hashrate improved up to 30% speed improvement for `qhash` across all GPUs except NVIDIA CMP 70HX/90HX vs v0.45.4; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250916 2025-09-16
+*   lolMiner v1.98 (Added support for mining algorithm `Cuckaroo 29` as used for XTM/Tari for all Nvidia GTX 1000 cards and newer as well as AMD RX 400 cards and newer with at least 6G of memory, fee is 2%; Misc bug fixes; NOTES: See full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases)
+*   WildRig-Multi v0.45.3 (Fixed low hashrate of `qhash` on AMD Radeon 4xx/5xx series; Slightly better tuned `qhash` on other AMD, Intel and NVIDIA Pascal/Blackwell GPUs; Reverted `--qhash-kernel` parameter back to 1 by default for CMP 30HX/40HX; Possible compatibility fix for some Zano pools; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250912 2025-09-12
+*   WildRig-Multi v0.45.2 (Performance `qhash` improved up to ~7% for all AMD/Nvidia GPUs; Fixed some cases of connection issue; Fixed `qhash` hashrate stability and reduced stale shares; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250911 2025-09-11
+*   WildRig-Multi v0.45.1 (Implemented experimental kernel 3 for CMP 70HX/90HX, use `--qhash-kernel 3` option; Added back-up pool for `qhash` dev-fee; Slightly improved `qhash` on some cards; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250909 2025-09-09
+*   WildRig-Multi v0.45.0 (Improved up to 100% `qhash` hashrate across all GPUs; Fixed memory corruption on AMD rigs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250908 2025-09-08
+*   OneZeroMiner v1.5.9 (Improved performance `qhash` for Qubitcoin for Pascal/30xx/40xx series up to ~40%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@250907 2025-09-07
+*   WildRig-Multi v0.44.8 (Further speed bump for `qhash` across all GPUs; Improved rejects ratio for `qhash`; Fixed AMD Vega kernels for `qhash`; Fixed some connection issues and crash on start; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250906 2025-09-06
+*   OneZeroMiner v1.5.8 (Huge `qhash` hashrate improvement for Qubitcoin mining, up to 3x times; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.44.6 (Huge improvements for `qhash` across all GPUs; Added Hopper architecture support; Removed `heavyhash` support; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250904 2025-09-04
+*   SRBMiner-Multi v2.9.7 (Added algorithm `yespowereqpay` for CPU mining EQPAY/Equitypay, fee 2; Added algorithm `yespowerinterchained` for CPU mining ITC/Interchained, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v5.0.46 (Added `interchained` algo; NOTES: Please, see full changelog at https://github.com/rplant8/cpuminer-opt-rplant/releases)  
+
+##### 0.6-229@250831 2025-08-31
+*   OneZeroMiner v1.5.7 (Qubitcoin mining performance improvement up to ~30% vs v1.5.6; Dropped dev fee on Qubitcoin mining to 3%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   Rigel miner v1.22.3 (Minor performance improvement on Xelis mining on Nvidia 30xx/40xx, and CMP 170HX cards; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+  
+##### 0.6-229@250827 2025-08-27
+*   OneZeroMiner v1.5.5 (Performance improvement up to 100% for most cards on Qubitcoin mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   miniZ v2.5e2 (Added support for RTX 50XX GPUs; Misc fixes; NOTES: Please, see full changelog at https://github.com/miniZ-miner/miniZ/releases)
+
+##### 0.6-229@250824 2025-08-24
+*   WildRig-Multi v0.44.5 (Up to 20% speed improvements on `qhash` for AMD and NVIDIA GPUs; Added `--qhash-kernel 2` for CMP 50HX and other Volta/Turing cards; Fixed support AMD RX4x0/RX5x0/Vega GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   OneZeroMiner v1.5.4 (Another major performance boost for Qubitcoin on Nvidia 30xx/40xx/50xx series; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   SRBMiner-Multi v2.9.6 (Added algorithm `randomvirel` for CPU mining VRL/Virel blockchain, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250815 2025-08-15
+*   OneZeroMiner v1.5.3 (Performance improvement on `qhash` up to 50% for Nvidia 40xx/50xx series and up to 25% for 30xx series; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@250814 2025-08-14
+*   WildRig-Multi v0.44.0 (Improved `qhash` for AMD RDNA1/2/3 architectures; Significantly improved `qhash` for NVIDIA Ampere and older architectures; Fixed low hashrate on CMP 170HX for `qhash`, use parameter `--qhash-kernel 2`;  Up to 20% improvements for NVIDIA Ada Lovelace and Blackwell; Lowered CPU usage; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250811 2025-08-11
+*   WildRig-Multi v0.43.9 (Improved auto-tune for `qhash`; Significant improved `qhash` on Intel GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250810 2025-08-10
+*   OneZeroMiner v1.5.2 (Added a new kernel `--kernel 2` for CMP cards with nerfed f32/f64 performance for Qubitcoin mining; Performance improvement on Qubitcoin mining for the other cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@250809 2025-08-09
+*   WildRig-Multi v0.43.8 (Improved `qhash` for AMD, Intel and Nvidia 4000/5000 series; Improved auto-tune for `qhash` and added parameter `--qhash-blocks`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250807 2025-08-07
+*   OneZeroMiner v1.5.1 (Significant performance boost for Qubitcoin mining; NOTES: 1) Adjust the OC settings for this new version 2)Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.43.7 (Improved `qhash` on different GPUs; Reduced CPU usage for `qhash`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250805 2025-08-05
+*   OneZeroMiner v1.5.0 (Performance boost about 50% for 30xx and older generations, 25% for the newer cards on Qubitcoin mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@250804 2025-08-04
+*   OneZeroMiner v1.4.9 (QTC/Qubitcoin: Significant performance improvement for 40xx and 50xx series up to 100%, also performance improved for the other cards; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.43.6 (Significant improvements to `qhash` for all cards; Hashrate of `qhash` should be the same in miner and on pool side now; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250803 2025-08-03
+*   OneZeroMiner v1.4.8 (Support for the Qubitcoin hardfork and hash function changes, which should significantly reduce the number of rejected shares, but the hashrate on this version will also be lower than on previous versions due to the changes; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.43.5 (Implemented new changes to `qhash` to avoid rejects, but pool hashrate will be lower now; Fixed auto-tunig of `qhash` for AMD GPUs; Enabled support for all NVIDIA GPUs for `qhash`, but RTX 3000 series and lower is not optimized yet; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250802 2025-08-02
+*   OneZeroMiner v1.4.6 (Added `qhash` algo for mining QTC/Qubitcoin on Nvidia cards, fee 5%; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+*   WildRig-Multi v0.43.4 (Implemented in v0.43.3 `qhash` algo for mining QTC/Qubitcoin on AMD/Intel/NVIDIA 40xx/50xx series GPUs, fee 5%; Significant improvements for NVIDIA and Intel GPUs and slightly improved on AMD in v0.43.4; Fixed high rejects rate on `qhash`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   SRBMiner-Multi v2.9.5 (Added algorithm `randomalpha` for CPU mining APLHA/Unicity coin, fee 1%; Performance/efficiency improvements for algorithm 'nxlhash' on AMD RDNA and NVIDIA GPUs; Fixed broken dual mining of algorithms 'autolykos2/sha256dt' and 'autolykos2/heavyhash' on NVIDIA 5000 series; Removed some algorithms; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   CPUMiner-Opt-Rplant v5.0.45 (Added `rinhash2` algo; NOTES: Please, see full changelog at https://github.com/rplant8/cpuminer-opt-rplant/releases)  
+*   CPUMiner-Opt-JayDDee v25.6 (Added `argon2d1000` and `argon2d16000` algos; Some performance improvements & bug fixes; NOTES: Please, see full changelog at https://github.com/JayDDee/cpuminer-opt/releases)  
+
+##### 0.6-229@250707 2025-07-07
+*   OneZeroMiner v1.4.5 (Added support `cryptix` for mining CPAY/Cryptix on Nvidia cards, 2% dev fee; Minor performance improvements for Nvidia GPUs on Xelis mining; Hashrate improvement on CMP 170HX 80+ kH/s at 1305 core Xelis mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases)
+
+##### 0.6-229@250706 2025-07-06
+*   Rigel miner v1.22.2 (Improved XTM/Tari coin mining on `sha3x` algorithm by ~3-5% depending from GPUs; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+
+##### 0.6-229@250701 2025-07-01
+*   lolMiner v1.97 (Improved performance/efficiency of `sha3x` code for RDNA1 and newer AMD cards as well as Turing and newer Nvidia cards by 1-3%; Fixed a bug when mining Grin Cuckatoo-32 not submitting shares; NOTES: See full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases)
+
+##### 0.6-229@250630 2025-06-30
+*   SRBMiner-Multi v2.9.4 (Fixed dual mining broke in previous version v2.9.3; Minor improvements to all RandomX-based algorithms on CPU's with AVX2; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250626 2025-06-26
+*   SRBMiner-Multi v2.9.3 (Performance/efficiency improvements for algorithm `walahash` on AMD RDNA and NVIDIA GPUs; Fixed a few algorithms on NVIDIA 5000 series broken since v2.9.0; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   lolMiner v1.96a (Fixed a bug causing `octopus+sha3x` dual mining not starting on some Nvidia GPUs; NOTES: See full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases)
+*   XMRig v6.24.0 (Fixed detection of L2 cache size for some complex NUMA topologies; Fixed auto-config for AMD CPUs with less than 2 MB L3 cache per thread; NOTES: Please, see full changelog at https://github.com/xmrig/xmrig/releases)
+*   XMRig-MO v6.24.0-mo1 (Rebase on latest XMRig v6.24.0;  NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases)
+*   CPUMiner-Opt-JayDDee v25.4 (Minor bug fixes & improvements; NOTES: Please, see full changelog at https://github.com/JayDDee/cpuminer-opt/releases)
+
+##### 0.6-229@250619 2025-06-19
+*   XMRig v6.23.0 (Tweaked auto-config for AMD CPUs with < 2 MB L3 cache per thread; NOTES: Please, see full changelog at https://github.com/xmrig/xmrig/releases)
+*   XMRig-MO v6.23.0-mo1 (Rebase on latest XMRig v6.23.0;  NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases)
+
+##### 0.6-229@250615 2025-06-15
+*   SRBMiner-Multi v2.9.2 (More performance improvements for algorithm `sha3x` on AMD RDNA and NVIDIA GPUs; More performance improvements for DUAL mining FISHHASH+SHA3X and AUTOLYKOS2+SHA3X on AMD RDNA and NVIDIA GPUs; Fixed AMD Vega GPUs on algorithm `sha3x` so they now work on older drivers; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250611 2025-06-11
+*   lolMiner v1.96 (Added support for Tari-Sha3x on Nvidia Pascal and newer and AMD RX 400 series and newer GPUs fee 1%; Added support for Tari-Sha3x dual mining with Octopus (Conflux), Autolykos V2 (Ergo), Fishhash and Karlsenhash V2 algorithms; NOTES: See full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases)
+*   SRBMiner-Multi v2.9.1 (Performance/efficiency improvements for algorithm 'sha3x' on AMD and Nvidia GPUs; Performance/efficiency improvements for dual mining `fishhash+sha3x` on AMD RDNA and Nvidia GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250609 2025-06-09
+*   WildRig-Multi v0.43.2 (Fixed rejects and improved speed on some x-like algorithms for Nvidia Blackwell; Proper parameters for evohash by default, no need to set diff factor and so on; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250606 2025-06-06
+*   lolMiner v1.96 beta (Added support `sha3x` algorithm for Tari coin mining on AMD GPUs for pool mining, devfee 1%; Removed support of some unused algorithms; NOTES: Since the version is marked as beta, please select it manually from the UI; See full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.96beta)
+*   SRBMiner-Multi v2.9.0 (Added algorithm `evohash` (EvoAI coin) for CPU mining, fee 1%; Minor performance/efficiency improvement for algorithm `sha3x`; Lowered devfee on algorithm `sha3x` to 0.65%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig-Multi v0.43.1 (Implemented `evohash` with zero dev-fee, use addition parameters e.g. `-i 18 --gpu-threads 1 --diff-factor 256`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   XMRig v6.22.3 (CUDA backend: added missing RandomX dataset update; Optimized auto-config for AMD CPUs with less than 2 MB L3 cache per thread; NOTES: Please, see full changelog at https://github.com/xmrig/xmrig/releases/tag/v6.22.3)
+*   XMRig-MO v6.22.3-mo1 (Rebase on latest XMRig v6.22.3;  NOTES: miner use XMRig-CUDA plugin v6.22.1-mo1 compatible with CUDA v12.4+; Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases/tag/v6.22.3-mo1)
+*   XMRigCC v3.4.6 (Rebase on latest XMRig v6.22.3;  NOTES: miner use XMRig-CUDA plugin v6.22.1-mo1 compatible with compatible with CUDA v12.4+ by MoneroOcean; Please, see full changelog at https://github.com/Bendr0id/xmrigCC/releases/tag/3.4.6)
+
+##### 0.6-229@250601 2025-06-01
+*   Rigel miner v1.22.1 (Add support `sha3x` algo; Add dual mining scheme `abelian+sha3x`, `autolykos2+sha3x`, `fishhash+sha3x`, `octopus+sha3x`, `karlsenhashv2+sha3x`; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases) 
+
+##### 0.6-229@250517 2025-05-17
+*   SRBMiner-Multi v2.8.8 (Added support for dual mining 'fishhash' and 'autolykos2' + 'sha3x' on AMD RDNA architectures and Nvidia GPUs; Fixed mining of algorithm 'sha3x' on AMD Vega generation GPUs; Fixed detection of Nvidia GPUs on newer drivers; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250511 2025-05-11
+*   SRBMiner-Multi v2.8.7 (Added algorithm `sha3x` for GPU mining XTM/Tari coin on AMD/Nvidia/Intel, fee 3%; Removed algorithm 'blocx_autolykos2'; Removed everything related to ZIL mining; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   miniZ v2.5e (Added support for KarlsenhashV2 for KLS/Karlsen support for AMD and Nvidia, fee 0.95%; Adjusted/improved parameters for dual mining; Removed ZIL support; NOTES: Please, see full changelog at https://miniz.cc/2025/04/27/miniz-v25e-is-out/)
+
+##### 0.6-229@250507 2025-05-07
+*   Rigel miner v1.21.3 (Allow 8GB GPUs mine CFX/Conflux on `octopus` algorithm at a reduced hashrate when DAG becomes too large; Add support for Blackwell datacenter GPUs; Remove support for the following algorithms: 'blocx', 'pyrinhash', 'pyrinhashv2', 'karlsenhash'; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+*   SRBMiner-Multi v2.8.6 (Added algorithm `yespoweradvc` for CPU mining ADVC/Adventure coin, fee 0.85%; Huge performance improvement for algorithm `curvehash` on CPUs; Removed algorithm 'hoohashv1'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250502 2025-05-02
+*   WildRig-Multi v0.43.0 (Implemented `clchash` for AMD Navi and newer, Nvidia and Intel GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250430 2025-04-30
+*   lolMiner v1.95a (Added support for continuous mining for Conflux on 8G Nvidia GPUs aka "zombie mode"; Added support for Nvidia RTX 5000 and AMD RX 9000 series please, see full changelog for details at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.95a)
+*   SRBMiner-Multi v2.8.5 (Major performance improvement for algorithm `clchash` on CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250424 2025-04-24
+*   SRBMiner-Multi v2.8.4 (Added algorithm `clchash` for mining CLC Crypto on CPU, fee 2%; Performance improvement for algorithm 'curvehash' on CPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   cpuMiner-Opt-Rplant v5.0.43 (Add `yespowerADVC` algo for mining ADVC/AdventureCoin; NOTES: Please, see full changelog at https://github.com/rplant8/cpuminer-opt-rplant/releases)
+
+##### 0.6-229@250420 2025-04-20
+*   SRBMiner-Multi v2.8.3 (Added algorithm `blake3_lbrt` for GPU mining LBRT/Liberty Project on AMD/Nvidia/Intel, fee 2%; Added algorithm `randomy` for CPU mining XCB/Core Coin, fee 1%; Fixed broken algorithm 'ethashr5' on AMD Polaris GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250415 2025-04-15
+*   SRBMiner-Multi v2.8.2 (Added algorithm `ethashr5` for  for GPU mining R5/R5 Network coin on AMD/Nvidia/Intel GPUs, fee 2%; Added algorithm `rinhash`  for CPU mining RIN/Rincoin, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig-Multi v0.42.7 (Fixed crash on start for some systems; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   cpuMiner-Opt-Rplant v5.0.42 (Add `rinhash` algo for mining RIN/Rincoin; NOTES: Please, see full changelog at https://github.com/rplant8/cpuminer-opt-rplant/releases)
+
+##### 0.6-229@250325 2025-03-25
+*   SRBMiner-Multi v2.8.1 (Performance improvement on AMD RX 9xxx series for `progpow` and minor improvement for `autolykos2`/`blocx` algorithms; Fixed invalid shares on AMD RX 9xxx series for algorithms: 'xehash', 'fphash', 'cryptonight_gpu'; Removed GPU support for algorithm 'verushash'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig-Multi v0.42.5 (Improved progpow family algorithms on AMD GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250315 2025-03-15
+*   Rigel miner v1.21.2 (Minor efficiency improvements on XEL/Xelis mining; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+*   SRBMiner-Multi v2.8.0 (Added support for AMD RDNA4 generation RX 9000-series GPUs. It's initial support with no special optimizations and only for newer algorithms; Performance improvement on AMD RX 5xxx series for algorithms: 'walahash', 'cryptixhash', 'nxlhash' and 'astrixhash'; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig-Multi v0.42.4 (Implemented support of AMD RDNA4 - RX 9000 series GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   NanoMiner v3.10.0 (Add support Nvidia Blackwell RTX 50xx series GPUs; Fixed dual Zilliqa + some coins on f2pool and k1pool; Removed support Alephium mining; NOTES: Please, see full changelog at https://github.com/nanopool/nanominer/releases)
+*   XMRigCC v3.4.5 as *xmrig-new fork* (Rebase on latest xmrig-6.22.0; NOTES: Please, see full changelog at https://github.com/Bendr0id/xmrigCC/releases)
+
+##### 0.6-229@250225 2025-02-25
+*   OneZeroMiner v1.4.4 (Added support for DynexSolve 2.4; Minor performance improvements on Xelis mining for some Nvidia GPUs; Added support for Nvidia 50 series GPUs; Various fixes & improvements; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.4.4)
+*   BzMiner v23.0.2 (Various improvements & fixes on `Warthog` mining; Add support for Nvidia Blackwell for all algos; Bug fixes and optimizations, see details at https://github.com/bzminer/bzminer/releases)
+*   WildRig-Multi v0.42.3 (Fixed support different pools for `progpow-quai`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250219 2025-02-19
+*   Rigel miner v1.21.0 (Add `progpowz` algorithm for mining ZANO, fee 1%; Improved performance `octopus` algorithm on mining CFX/Conflux for GPUs without tensor cores, e.g. Pascal, Volta, CMPs and minor efficiency improvements on the rest of the cards; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+
+##### 0.6-229@250218 2025-02-18
+*   SRBMiner-Multi v2.7.9 (Added algorithm `xehash` for mining XE / Xechain coin on AMD/Nvidia/Intel GPUs, fee 1%; Added algorithm `fphash` for mining Cyberchain coin on AMD/Nvidia/Intel GPUs, fee 1%; Added support for mining algorithm `cryptonight_gpu` on Intel GPUs; Fixes for AMD BC-250 on some algorithms incl. dual mining modes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250206 2025-02-06
+*   SRBMiner-Multi v2.7.7 (Added support for dual mining `fishhash`+`cryptixhash` on AMD RDNA/RDNA2/RDNA3, Nvidia Turing and newer; Added support for dual mining `autolykos2`/`blocx` + `crypixhash` on AMD RDNA/RDNA2/RDNA3, Nvidia GPUs; Minor performance improvement on NVIDIA 30xx series for algorithm `progpow_quai`; Sending stale shares on algorithm 'progpow_quai' is now enabled by default; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250203 2025-02-03
+*   Rigel miner v1.20.1 (Add RTX 50xx support; Fixed "failed to parse" stratum error on QUAI mining; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+
+##### 0.6-229@250202 2025-02-02
+*   Rigel miner v1.20.0 (Add progpow's family alrorithm `quai` for mining QUAI/Quai Network, dev fee 1%; Fixed displayed memory temperatures on drivers 570+ series; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+*   SRBMiner-Multi v2.7.6 (Added algorithm `cryptixhash` for GPU mining CYTX/Cryptix Network on AMD, Nvidia & Intel GPUs, fee 1%; Added algorithm `phihash`  for GPU mining PHI/Phicoin on AMD&Nvidia, fee 0.85%; Updated algorithm `progpow_quai` to use mainnet parameters; Added support for Nvidia Blackwell architecture; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   lolMiner v1.94a (Fixed a bug causing CFX/Conflux mining to crash on some Nvidia GPUs e.g. Turing based GPUs; Fixed a bug causing Ethash / Etchash mining not to start on AMD Navi33 / gfx1102 GPUs e.g. RX 7600; NOTES: Please, see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.94a)
+*   WildRig-Multi v0.42.2 (Fixed support Nvidia Blackwell based GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-229@250126 2025-01-26
+*   lolMiner v1.94 (Added support `octopus` algo to mine CFX/Conflux on Nvidia GPUs; NOTES: Please, see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.94)
+*   WildRig-Multi v0.42.0 (Initial support Nvidia Blackwell based GPUs; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   CPUminer-Opt-JayDDee v25.3 (Small bug fixes and code cleanups; NOTES: Please, see full changelog at https://github.com/JayDDee/cpuminer-opt/releases/tag/v25.3)
+
+##### 0.6-229@250115 2025-01-15
+*   SRBMiner-Multi v2.7.5 (Added support for dual mining `autolykos2` + `walahash` on AMD RDNA and newer and Nvidia GPUs; Various fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+
+##### 0.6-229@250105 2025-01-05
+*   Rigel miner v1.19.4 (Minor performance improvements on `xelishashv2` algorithm for Nvidia 30xx/40xx GPUs; Fixed extranonce error when mining `xelishashv2` on Nicehash; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
+
+##### 0.6-229@241231 2024-12-31
+*   lolMiner v1.93 (Significantly improved core requirements and efficiency of AMD GPUs on mining `Conflux`; Added support to mine `Cortex` for AMD RX 7000 series; NOTES: Please, see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.93)
+
+##### LINUX IMAGE RELEASE 0.6-229 2024-12-31
+*   Stable Image branch Ubuntu 22.04 LTS based ("jammy")
+*   Linux kernel: v6.6.60
+*   Nvidia driver: v550.142
+*   AMD OpenCL ROCm (kernel module):  v5.6.1 (v6.8.2411)
+*   Hive OS Linux GPU client: v0.6-229
+*   md5sum cc685377bf05f077336fb58b10798790
+
+##### 0.6-229@241230 2024-12-30
+*   `HIVEON OS LINUX CLIENT v0.6-229`
+*   Minor improvements & fixes
+
+##### 0.6-228@241229 2024-12-29
+*   SRBMiner-Multi v2.7.4 (Added support for dual mining `fishahsh`+`walahash` on AMD RDNA and newer and Nvidia Turing and newer GPUs; Various fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.41.9 (Stability fixes mainly for progpow family algorithms; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+
+##### 0.6-228@241223 2024-12-23
+*   SRBMiner-Multi v2.7.3 (Hashrate improvement for algorithms `walahash`/ `astrixhash`/ `nxlhash` on Nvidia CMP GPUs; Added support for 'hoohashv1' to mine coin PugDag; Various fixes; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   WildRig v0.41.8 (Slightly improved `phihash`; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+*   BzMiner v22.0.0 (Add support mining `Blocx` coin; Add new dual modes: Ergo+Warthog and Blocx+Warthog on Nvidia GPUs; Bug fixes and optimizations, see details at https://github.com/bzminer/bzminer/releases)
+
+##### 0.6-228@241219 2024-12-19
+*   miniZ v2.4e (Added support for `fishhash` algo for AMD and NVIDIA GPUs, fee 1%; Added support for `meraki` algo for mining TLS/Telestai coin on AMD and and NVIDIA GPUs, fee 1%; Added support for `nxlhash` algo for mining NXL/Nexell-AI coin on AMD and and NVIDIA GPUs,fee 1%; Removed support for KarlsenHash and PyrinHash; NOTES: Please, see full changelog at https://miniz.cc/2024/12/15/miniz-v24e-is-out )
+*   WildRig v0.41.7 (Fixes & improvements on Intel GPUs support; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
+  
+##### 0.6-228@241216 2024-12-16
+*   `HIVEON OS LINUX CLIENT v0.6-228`
+*   Update `nvtool` to v1.85 (add option `--maxtemp` to show max GPU temp)
+*   Small improvements and fixes on supporting Nvidia GPUs (Add display GPU max temp to `nvidia-info`; Add workaround to fix setting PL on laptop chips on the latest drivers)
+*   Small improvements and fixes on supporting AMD GPUs (Add support ROCm v6.0; Fixed some AMD GPUs reporting issues on latest drivers)
+*   Add support reporting temp & fan speed on Intel dGPUs on newer kernel modules
+*   Other minor improvements & fixes
+
 ##### 0.6-227@241210 2024-12-10
 *   OneZeroMiner v1.4.3 (Performance improvement on Nvidia cards on XEL/`Xelis` mining; Minor performance on XEL/`Xelis` mining mprovement on some AMD cards; Some bugs fixes on Dynex mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.4.3)
 *   miniZ v2.4d2 (Fixed memory leak on ProgPow family algorithms; Added support for `meowpow` algo for mining MEWC/MeowCoin, fee 1%; NOTES: Please, see full changelog at https://miniz.cc/2024/12/10/miniz-v24d2-is-out)
@@ -7,7 +766,7 @@
   
 ##### 0.6-227@241127 2024-11-27
 *   Rigel miner v1.19.3 (Fixed `kawpow` algorithm which is broken in v1.19.2; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases)
-*   SRBMiner v2.7.2 ( Added algorithm `yespowerdogemone` for mining Dogemone coin on CPU, fee 0.85%; Added support for dual mining KARLSENHASHV2/BLAKE3_DECRED on AMD RDNA/RDNA2/RDNA3, Nvidia and Intels GPUs; Fixed broken progpow algorithms on AMD VEGA GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.7.2 ( Added algorithm `yespowerdogemone` for mining Dogemone coin on CPU, fee 0.85%; Added support for dual mining KARLSENHASHV2/BLAKE3_DECRED on AMD RDNA/RDNA2/RDNA3, Nvidia and Intels GPUs; Fixed broken progpow algorithms on AMD VEGA GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   WildRig v0.41.4 (Fixed crash on big Nvidia rigs (8+ GPUs) for progpow family algorithms; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases)
   
 ##### 0.6-227@241126 2024-11-26
@@ -18,7 +777,7 @@
 
 ##### 0.6-227@241122 2024-11-22
 *   lolMiner v1.92 (Added support `octopus` algo to mine Conflux on AMD Vega and newer GPUs; NOTES: Please, see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.92)
-*   SRBMiner v2.7.1 (Updates dual modes for `hoohash`; Added algorithm `progpow_quai` for GPU mining, fee 0.85% NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.7.1 (Updates dual modes for `hoohash`; Added algorithm `progpow_quai` for GPU mining, fee 0.85% NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   OneZeroMiner v1.4.2 (Improved `xelis` mining performance on Nvidia CMP 170HX; Minor `xelis` mining performance improvements on AMD VEGAs; Lowered dev-fee to 2% on `dynex`; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.4.2)
 *   BzMiner v21.5.3 (Bug fixes and optimizations, see details at https://github.com/bzminer/bzminer/releases/tag/v21.5.3)
 *   WildRig v0.40.9 (Returned back `progpow-quai` with 0.75% dev-fee; NOTES: Please, see full changelog at https://github.com/andru-kun/wildrig-multi/releases/tag/0.40.9)
@@ -26,24 +785,24 @@
 *   XMRig-MO v6.22.2-mo1 (Synced code with XMRig v6.22.2; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases/tag/v6.22.2-mo1)
 
 ##### 0.6-227@241017 2024-10-17
-*   SRBminer v2.6.9 (Added algorithm `walahash` for mining Waglayla coinon AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.9 (Added algorithm `walahash` for mining Waglayla coinon AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 
 ##### 0.6-227@241015 2024-10-15
 *   OneZeroMiner v1.4.1 (Performance improvement for AMD RDNA GPUs on Xelis mining; Minor improvement for AMD VEGA GPUs on Xelis mining; Add AMD "Polaris" support for Xelis mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.4.1)
 *   BzMiner v21.5.1 (New dual modes: IRON/KLS +WART; Slightly improved Ironfish on Nvidia; Various bug fixes; NOTES: Please, see full changelog at https://github.com/bzminer/bzminer/releases/tag/v21.5.1)
-*   SRBminer v2.6.8 (Added algorithm `nxlhash` for Nexell-AI coin for  mining on AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.8 (Added algorithm `nxlhash` for Nexell-AI coin for  mining on AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   NanoMiner v3.9.3 (Added `karlsenhashv2` algo; NOTES: Please, see full changelog at https://github.com/nanopool/nanominer/releases/tag/v3.9.3)
 *   TeamBlackMiner v2.27 (Up to 33% faster DAG on older Nvidia GPUs on progpow-like algos; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.27)
 
 ##### 0.6-227@240926 2024-09-26
-*   SRBminer v2.6.6 (Added algorithm `hoohash`HTN/Hoosat coin for GPU mining HTN/Hoosat coin on AMD/Nvidia/Intel GPUs, fee 2%; Added support for dual mining `fishhash` and `karlsenhashv2` with `hoohash` on AMD RDNA and newer, Nvidia newer than Pascal and Intel Arc GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.6 (Added algorithm `hoohash`HTN/Hoosat coin for GPU mining HTN/Hoosat coin on AMD/Nvidia/Intel GPUs, fee 2%; Added support for dual mining `fishhash` and `karlsenhashv2` with `hoohash` on AMD RDNA and newer, Nvidia newer than Pascal and Intel Arc GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   TeamBlackMiner v2.26 (Various vug fixes; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.26)
 
 ##### 0.6-227@240923 2024-09-23
 *   lolMiner v1.91 (Added support to mine `autolykos2` and `karlsenhashv2` on AMD RX 400/500 series and experimental support AMD Vega 1st and 2nd generation, which also require updated OpenCL drivers; Added `autolykos2`, `karlsenhashv2` and `fishhash` dual mine capabilities with GRAM/TON for AMD RX 400/500 and Vega family GPUs; Improved performance `fishhash` on RX 400/500 series by about 3%; NOTES: See full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.91)
 
 ##### 0.6-227@240918 2024-09-18
-*   SRBminer v2.6.5 (Added algorithm `astrixhash` for GPU mining AIX/Astrix Network coin on AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.5 (Added algorithm `astrixhash` for GPU mining AIX/Astrix Network coin on AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   Rigel miner v1.19.1 (Minor 2-3% performance improvements on `pyrinhashv2` for Ampere GPUs and newer; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.19.1)
 
 ##### 0.6-227@240916 2024-09-16
@@ -55,16 +814,16 @@
 
 ##### 0.6-227@240911 2024-09-11
 *   Rigel miner v1.19.0 (Add `karlsenhashv2` algorithm incl. dual/triple combos supported as the primary algorithm) with PYI/GRAM/ZIL; Add support `pyrinhashv2  algorithm incl. support dual/triple combos supported as the secondary algorithm with ABEL/ERGO/BLOCX/IRON/CFX/KLS/ZIL; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.19.0)
-*   SRBminer v2.6.4 (Added algorithm `pyrinhashv2` for Pyrin coin for GPU mining on AMD/Intel, fee 0.85%; Added support for dual mining `pyrinhashv2` as second algo with `karlsenhashv2`/`fishhash`/`autolykos2` on AMD RDNA* and Intel' GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.4 (Added algorithm `pyrinhashv2` for Pyrin coin for GPU mining on AMD/Intel, fee 0.85%; Added support for dual mining `pyrinhashv2` as second algo with `karlsenhashv2`/`fishhash`/`autolykos2` on AMD RDNA* and Intel' GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
     
 ##### 0.6-227@240903 2024-09-03
 *   Rigel v1.18.2) (Add support for mining BLOCX coin, please use `autolykos2` algo and mandatory option `--coin blocx`; Fixed performance regression on CMP 170HX cards on XEL mining; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.18.2)
 
 ##### 0.6-227@240902 2024-09-02
-*   SRBminer v2.6.3 (Add support `blocx_autolykos2` algorithm for mining BLOCX coin by AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.3 (Add support `blocx_autolykos2` algorithm for mining BLOCX coin by AMD/Nvidia/Intel GPUs, fee 1%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 
 ##### 0.6-227@240823 2024-08-23
-*   SRBminer v2.6.2 ( Added `xelishashv2_pepew` for CPU mining PEPEW coin, fee 1.5%; Improved hashrate for all progpow based algorithms on AMD Vega and RX 4xx/5xx; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.2 ( Added `xelishashv2_pepew` for CPU mining PEPEW coin, fee 1.5%; Improved hashrate for all progpow based algorithms on AMD Vega and RX 4xx/5xx; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   XMRig v6.22.0 (rebuilded with gcc v13 version with fixed broken dashboard stats on some cases
 
 ##### 0.6-227@240818 2024-08-18
@@ -72,7 +831,7 @@
 *   XMRig-MO v6.22.0-mo3 (Synced with XMRig v6.22.0; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases)
 
 ##### 0.6-227@240807 2024-08-07
-*   SRBMiner v2.6.1 (Added algorithm `progpow_telestai` for GPU mining TLS/TelestAI coin; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.6.1 (Added algorithm `progpow_telestai` for GPU mining TLS/TelestAI coin; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   WildRig-Multi v0.40.8 (Implemented support algos: `progpow-telestai`, `meowpow` and `x7` (hashx7); Notes: see full changelog and details at https://github.com/andru-kun/wildrig-multi/releases)
 *   CPUMiner-Opt-Rplant v5.0.41 (Implemented support `hashx7` algo; NOTES: Please, see full changelog at https://github.com/rplant8/cpuminer-opt-rplant/releases)
 
@@ -84,7 +843,7 @@
 
 ##### 0.6-227@240712 2024-07-12
 *   OneZeroMiner v1.3.6 (Efficiency improvement on `xelishashv2`; Add new option `--xelis-solo` for support Xelis solo mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.3.6)
-*   SRBMiner v2.5.9 (Added AVX512 support for CPU algorithm `xelishashv2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.9)
+*   SRBMiner-Multi v2.5.9 (Added AVX512 support for CPU algorithm `xelishashv2`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.9)
 
 ##### 0.6-227@240711 2024-07-11
 *   OneZeroMiner v1.3.5 (Add support for `xelishashv2` with 2% devfee and removed support of xelishash; Disable snapshot by default for Dynex for enabling use `--enable-snapshot` flag; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.3.5)
@@ -92,18 +851,18 @@
 
 ##### 0.6-227@240709 2024-07-09
 *   Rigel v1.18.0 (Add `xelishashv2` algorithm for upcoming XLS/Xelis hardfork, devfee 2%; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.18.0)
-*   SRBMiner v2.5.8 (Added algorithm `xelishashv2` / Xelis for CPU mining, fee 2%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.8)
+*   SRBMiner-Multi v2.5.8 (Added algorithm `xelishashv2` / Xelis for CPU mining, fee 2%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.8)
 *   TT-Miner v2024.3.1 (Add support of native CPU algos: `flex`, `spectrex`, `ghostrider`; NOTES: full changelog at https://github.com/TrailingStop/TT-Miner-release/releases/tag/2024.3.1)
 *   NanoMiner v3.9.2 (Fixed ProgPOW-like algorithms `kawpow`, `firopow` on Nvidia GPUs; Added support mining Alephuim /`blake3` algo on AMD and Nvidia GPUs; Added support mining Pyrin on AMD GPUs; NOTES: Full changelog at https://github.com/nanopool/nanominer/releases/tag/v3.9.2)
 *   BzMiner v21.4.0 (Updated Warthog to support upcoming verus 2.2 change; NOTES: full changelog at https://github.com/bzminer/bzminer/releases/tag/v21.4.0)
 *   CPUminer-Opt-JayDDee v24.4 (Fixed some bugs appeared in v24.2 on some algos & AVX2; NOTES: full changelog: https://github.com/JayDDee/cpuminer-opt/releases/tag/v24.4)
 
 ##### 0.6-227@240617 2024-06-17
-*   SRBMiner v2.5.7 (Improved performance on algorithms `ghostrider` and `mike`; Improved performance on algorithm `flex` for AVX2 CPUs; Miner now automatically allocates the needed number of huge pages; Removed parameters: `--disable-cpu-optimisations`, `--disable-hw-aes`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.7)
+*   SRBMiner-Multi v2.5.7 (Improved performance on algorithms `ghostrider` and `mike`; Improved performance on algorithm `flex` for AVX2 CPUs; Miner now automatically allocates the needed number of huge pages; Removed parameters: `--disable-cpu-optimisations`, `--disable-hw-aes`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.7)
 *   miniZ v2.4d (Improved hashrate for PyrinHash and KarlsenHash up to 7%;  Added support for PyrinHash algo for AMD, fee: 0.8%; Added support for KarlsenHash algo for AMD, fee: 0.8%; Added support for 192,7 algo, for AMD; NOTES: Please, see full changelog at https://miniz.cc/2024/06/15/miniz-v24d-is-out/)
 
 ##### 0.6-227@240604 2024-06-04
-*   SRBMiner v2.5.6 (Added algorithm `flex` for mining KCN/Kylacoin on CPU, fee 2%; Added algorithm `randomxeq` for mining XEQ/Equilibria coin on CPU, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.6)
+*   SRBMiner-Multi v2.5.6 (Added algorithm `flex` for mining KCN/Kylacoin on CPU, fee 2%; Added algorithm `randomxeq` for mining XEQ/Equilibria coin on CPU, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.6)
 *   Fixed run latest XMRig v6.21.3 on Ubuntu 20.04-based Images
 
 ##### 0.6-227@240601 2024-06-01
@@ -115,7 +874,7 @@
 *   XMRig-MO v6.21.3-mo13 (Various fixes mostly for `flex` algo; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases/tag/v6.21.3-mo13)
 *   TeamRedMiner: config generator fix (Fixed worker name processing for Abelian pools)
 
-##### LINUX IMAGE RELEASE 0.6-227 2024-05-30
+#####  ##### LINUX IMAGE RELEASE 0.6-227 2024-05-30
 *   New Stable Image branch Ubuntu 20.04 LTS based
 *   Distro base: Ubuntu v20.04.6 LTS
 *   Linux kernel: v6.1.90
@@ -136,7 +895,7 @@
 *   XMRigCC v3.4.2 (Added XEQ/Equilibria RandomX varirant: `rx/xeq`; NOTES: Please, see full changelog at https://github.com/Bendr0id/xmrigCC/releases/tag/3.4.2)
 
 ##### 0.6-226@240527 2024-05-27
-*   SRBMiner v2.5.5 (Performance improvement on algorithm `xelishash` for AMD GPUs and AVX2 CPUs, up to 13%; Added support for mining `xelishash` algorithm on Intel Arc GPUs; Added support for dual mining fishhash+karlsenhash on AMD RDNA/RDNA2/RDNA3 and Intel Arc GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.5)
+*   SRBMiner-Multi v2.5.5 (Performance improvement on algorithm `xelishash` for AMD GPUs and AVX2 CPUs, up to 13%; Added support for mining `xelishash` algorithm on Intel Arc GPUs; Added support for dual mining fishhash+karlsenhash on AMD RDNA/RDNA2/RDNA3 and Intel Arc GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.5)
 *   Rigel v1.17.3 (Performance / efficiency improvements on `xelishash` up to ~10%; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.17.3)
 *   OneZeroMiner v1.3.4 (Add support for the new enhanced core algorithm for DNX/`Dynex`; Performance improvement on XEL/`Xelis` mining; NOTES: Please, see full changelog at https://github.com/OneZeroMiner/onezerominer/releases/tag/v1.3.4)
 *   XMRig-MO v6.21.3-mo5 (Improved MO benchmark logic; Added `RandomXEQ` algo support for XEQ/Equilibria coin; Add `Flex` algo for KCN/Kylacoin; NOTES: Please, see full changelog at https://github.com/MoneroOcean/xmrig/releases/tag/v6.21.3-mo5)
@@ -147,7 +906,7 @@
 *   Rigel v1.17.2 (Performance/efficiency improvements on `xelishash` up to ~10%; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.17.2)
 
 ##### 0.6-226@240515 2024-05-15
-*   SRBMiner v2.5.3 / v2.5.4 (Added algorithm `xelishash` for mining XEL/Xelis, fee 2% on GPU and 0.85% for CPU; Added algorithm `randomtuske` for CPU mining TSK / Tuske Network, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.4)
+*   SRBMiner-Multi v2.5.3 / v2.5.4 (Added algorithm `xelishash` for mining XEL/Xelis, fee 2% on GPU and 0.85% for CPU; Added algorithm `randomtuske` for CPU mining TSK / Tuske Network, fee 0.85%; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.4)
 *   Rigel v1.17.1 (Performance/efficiency improvements on `xelishash`; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.17.1)
 
 ##### 0.6-226@240512 2024-05-12
@@ -205,21 +964,21 @@
 
 ##### 0.6-225@240407 2024-04-07
 *   TeamRedMiner v0.10.19 (Added `alph` to support mining Alephium for all GPUs including dual/tripple mining as dual algo where primary is "autolykos2", "ethash", etchash"; NOTES: please see full changelog at https://github.com/todxx/teamredminer/releases/tag/v0.10.19)
-*   SRBMiner v2.5.2 (Added algorithm `randomscash` for CPU mining SCASH / Satoshi Cash coin, fee 1%; Performance improvement on algorithm `fishhash` for AMD RX 400/500 GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.2)
+*   SRBMiner-Multi v2.5.2 (Added algorithm `randomscash` for CPU mining SCASH / Satoshi Cash coin, fee 1%; Performance improvement on algorithm `fishhash` for AMD RX 400/500 GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.2)
 *   
 ##### 0.6-225@240404 2024-04-04
 *   BzMiner v21.0.3 (Add support mining `Warthog` coin; Add warthog specific options: `warthog_cpu_threads`, `warthog_max_ram_gb`, `warthog_verus_hr_target` see miner manual for details; NOTES: https://github.com/bzminer/bzminer/releases/tag/v21.0.3)
 *   Nanominer v3.9.1 (Fixed wrong reported hashrate ETC on some AMD GPUs; NOTES: https://github.com/nanopool/nanominer/releases/tag/v3.9.1)
 
 ##### 0.6-225@240403 2024-04-03
-*   SRBMiner v2.5.1 (Lowered devfee for `fishhash` algorithm to 0.85%; Added support for AMD BC-250 mining GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.1)
+*   SRBMiner-Multi v2.5.1 (Lowered devfee for `fishhash` algorithm to 0.85%; Added support for AMD BC-250 mining GPUs; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.1)
 *   TeamBlackMiner v2.22 (Fixed rejected shares on epoch change `kawpow` / `firopow` on AMD GPUs; Reduced rejected shares on fee thread changes 'kawpow' / 'firopow'; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.22)
 
 ##### 0.6-225@240402 2024-04-02
 *   lolMiner v1.86 (Added support for `FishHash` including dual mining codes; Significantly increased Ton / Gram mining performance on all supported AMD GPUs vs v1.84; NOTES: please, see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.86)
 
 ##### 0.6-225@240331 2024-03-31
-*   SRBMiner v2.5.0 (Added `fishhash` algorithm and dual mining modes with Alephium and Decred variants Blake3/SHA512_256D/PyrinHash; Added support for mining `yescrypt` algorithms on AMD RDNA3; Fixed dual mining of `autolykos2 + pyrinhash` on Intel Arc GPUs; Removed support algorithms: `blake3_ironfish`, `xdag`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.0)
+*   SRBMiner-Multi v2.5.0 (Added `fishhash` algorithm and dual mining modes with Alephium and Decred variants Blake3/SHA512_256D/PyrinHash; Added support for mining `yescrypt` algorithms on AMD RDNA3; Fixed dual mining of `autolykos2 + pyrinhash` on Intel Arc GPUs; Removed support algorithms: `blake3_ironfish`, `xdag`; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.5.0)
 
 ##### 0.6-225@240330 2024-03-30
 *   Rigel v1.15.1 (Add `ironfish` -> `fishhash` auto-switch; Report hashrate to RVN/Ravencoin mining pools; NOTES: Please, see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.15.1)
@@ -233,7 +992,7 @@
 *   XMRig v6.21.2 (Fixed, the file log writer was not thread-safe; Update CUDA plugin to v6.21.1; NOTES: please, see full changelog at https://github.com/xmrig/xmrig/releases/tag/v6.21.2)
 
 ##### 0.6-225@240318 2024-03-18
-*   SRBMiner v2.4.9 (Added support for `meowpow` algorithm for mining MEWC since hardfork on March 18, 2024; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.9)
+*   SRBMiner-Multi v2.4.9 (Added support for `meowpow` algorithm for mining MEWC since hardfork on March 18, 2024; NOTES: Please, see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.9)
 *   TT-Miner v2024.1.6 (Added support for `meowpow` algorithm for mining MEWC since hardfork on March 18, 2024; Improved hashrate for `ghostrider`; Added support for zkBTC coin; NOTES: Please, see full changelog at https://github.com/TrailingStop/TT-Miner-release/releases)
 *   miniZ v2.3c (Added support for `KarlsenHash` algorithm for mining KLS/Karlsen, NXL/Nexell-ia, NTL/Nautilus with dual/tripple mining ability, fee: 0.8%; Added support for `PyrinHash` algorithm for mining Pyrin/PYI, HTN/Hoosat, CAS/Kaspa Classic with dual/tripple mining ability, fee: 0.8%; NOTES: Please, see full changelog at https://miniz.cc/2024/03/13/miniz-v23c-is-out/)
 *   TeamBlackMiner v2.21 (Fixed rejected shares on startup `kawpow` / `firopow`; Fixed ZIL switch crash bug on multicard rigs; Fixed crash in the ZIL powerlimit setting; NOTES: Please, see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.21)
@@ -356,7 +1115,7 @@
 
 ##### 0.6-224@231212 2023-12-12
 *   lolMiner v1.81  (Added support to mine `PYRIN` on Nvidia Turing and newer / AMD Navi and newer, fee is 1%; Added support to dual mine EthashB3 and Pyrin on Nvidia Turing and newer / AMD Navi and newer, fee is 1% + 1%; Added support to dual mine EthashB3 and Karlsen on AMD RX 5000 series; Notes: see full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.81)
-*   SRBMiner v2.4.3 (Performance improvement on algorithm `karlsenhash` for some AMD GPUs and Intel Arc GPUs; Added support for dual mining Autolykos2+KarlsenHash on AMD RDNA/RDNA2/RDNA3 and Intel Arc GPUs; Added support for dual mining EthashB3+KarlsenHash on AMD Ellesmere, RDNA/RDNA2/RDNA3 and Intel Aarc GPUs; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.3)
+*   SRBMiner-Multi v2.4.3 (Performance improvement on algorithm `karlsenhash` for some AMD GPUs and Intel Arc GPUs; Added support for dual mining Autolykos2+KarlsenHash on AMD RDNA/RDNA2/RDNA3 and Intel Arc GPUs; Added support for dual mining EthashB3+KarlsenHash on AMD Ellesmere, RDNA/RDNA2/RDNA3 and Intel Aarc GPUs; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.3)
 *   BzMiner v19.0.1 (Add support for Karlsen on Intel Arc GPUs; Fixed mining Karlsen on AMD GPUs; Notes: see full changelog and notes at https://github.com/bzminer/bzminer/releases/tag/v19.0.1)
 *   Rigel v1.10.1 (Add `CFX+KLS` and `CFX+KLS+ZIL` mining support; Add support for Volta architecture; Fixed bug on KLS mining "Unexpected EOF error" when mining to MRR; Notes: see full changelog at https://github.com/rigelminer/rigel/releases/tag/1.10.1)
 *   WildRig-Multi v0.39.9c (Fixed hang on "Start mining" message for some rigs; Notes: see full changelog and details at https://github.com/andru-kun/wildrig-multi/releases/tag/0.39.9c)
@@ -391,7 +1150,7 @@
 *   TeamBlackMiner v2.12 (Fixed issues in Kawpow and +kawpow on AMD; Notes: see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v2.12)
 
 ##### 0.6-224@231130 2023-11-30
-*   SRBMiner v2.4.2 (Minor performance improvement on algorithm `karlsenhash`; Added support for AMD Radeon VII GPUs on drivers > 22.40; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.2)
+*   SRBMiner-Multi v2.4.2 (Minor performance improvement on algorithm `karlsenhash`; Added support for AMD Radeon VII GPUs on drivers > 22.40; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.4.2)
 *   WildRig-Multi v0.39.7.1 (Notes: see full changelog and details at https://github.com/andru-kun/wildrig-multi/releases/tag/0.39.7)
 *   CPUMiner-Opt-JayDDee v23.15 (Fixed x11gost (sib) algo for all architectures, broken in v3.23.4; Notes: see full changelog and details at https://github.com/JayDDee/cpuminer-opt/releases/tag/v23.15)
 *   TT-Miner v2023.4.3 (Fixed fix: bug in `Sha256DT`; fix: bug in http protocol for Etica; new: coin EGAZ/Etica; Notes: see full changelog at https://github.com/TrailingStop/TT-Miner-release/releases/tag/2023.4.3)
@@ -458,6 +1217,7 @@
 *   TT-Miner v2023.4.1 (See changelog at https://github.com/TrailingStop/TT-Miner-release/releases)
 
 ##### 0.6-224@230909 2023-09-09
+*   `HIVEON OS LINUX CLIENT v0.6-224`
 *   Updated misc devices IDs and related tools (USB, PCI-E, AMD GPUs)
 *   Add support Nvidia driver v535 series (updated `nvtool` to v1.8.1 which fixes temperature sensors reading)
 *   Added support CUDA RTL v12.2 (`nvidia-driver-install` tool updated, added RTL v12.2.2)
@@ -707,6 +1467,7 @@
 *   md5sum 765a4897e70f477b4166e7691b443ae9
 
 ##### 0.6-222@230404 2023-04-04
+*   `HIVEON OS LINUX CLIENT v0.6-222`
 *   Updated `nvtool` v1.8.0 (add PCI-E utilization along with output this info by `nvidia-info` tool)
 *   Improvements and fixes for `amd-ocl-install` tool (Please note tool still experimental so use at your own risk!)
 *   Fixed `disk-expand` on calculation size of partition to expand
@@ -721,7 +1482,7 @@
 *   Rigel miner v1.3.11 (Minor performance/efficiency improvements on `NEXA` mining; Notes: see full release changelog at https://github.com/rigelminer/rigel/releases/tag/1.3.11)
 
 ##### 0.6-221@230401 2023-04-01
-*   SRBMiner v2.2.4 (Improved mining performance on algorithm 'dynex' for AMD/Nvidia; Lowered devfee for algorithm 'dynex' to 2.5%; Small hashrate improvements on algorithms 'blake3_alephium' & 'blake3_ironfish' & lower power consumption; Notes: see full chagelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.2.4)
+*   SRBMiner-Multi v2.2.4 (Improved mining performance on algorithm 'dynex' for AMD/Nvidia; Lowered devfee for algorithm 'dynex' to 2.5%; Small hashrate improvements on algorithms 'blake3_alephium' & 'blake3_ironfish' & lower power consumption; Notes: see full chagelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.2.4)
 
 ##### 0.6-221@230330 2023-03-30
 *   BzMiner v14.1.1 (Significantly improved `Kaspa` hashrate&efficiency, Improved `Nexa` and `Radiant` hashrate&efficiency; Notes: see full changelog at https://github.com/bzminer/bzminer/releases/tag/v14.1.1)
@@ -749,7 +1510,7 @@
 *   Rigel miner: slight config generation fix
 
 ##### 0.6-221@230315 2023-03-15
-*   SRBMiner v2.2.2 (Better CPU utilization on `dynexsolve` algorithm; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.2.2)
+*   SRBMiner-Multi v2.2.2 (Better CPU utilization on `dynexsolve` algorithm; Notes: see full changelog at https://github.com/doktor83/SRBMiner-Multi/releases/tag/2.2.2)
 
 ##### LINUX IMAGE RELEASE 0.6-221 2023-03-15
 *   Universal boot mode: BIOS | UEFI
@@ -762,7 +1523,7 @@
 *   md5sum 7661f9dab61e1f6596e9cf8ee240abda
 
 ##### 0.6-221@230312 2023-03-12
-*   SRBMiner v2.2.0 & v2.2.1 (Add `dynexsolve` support for DNX/Dynex coin mining; Many fixes & improvements: read more at https://github.com/doktor83/SRBMiner-Multi/releases)
+*   SRBMiner-Multi v2.2.0 & v2.2.1 (Add `dynexsolve` support for DNX/Dynex coin mining; Many fixes & improvements: read more at https://github.com/doktor83/SRBMiner-Multi/releases)
 *   Rigel v1.3.9 (Add `--kernel` parameter to switch between different `nexapow` implementations; Notes: read more at https://github.com/rigelminer/rigel/releases/tag/1.3.9)
 *   lolMiner v1.70 (Improved Nexa mining performance by 6-8% on all supported GPUs, except AMD Vega / VII; Improved power efficiency of Nexa mining; Notes: See full changelog at https://github.com/Lolliedieb/lolMiner-releases/releases/tag/1.70)
 *   BzMiner v13.4.0 (Improved `NEXA` hashrate/efficiency; Fixes for Nexa, Radiant, Ergo mining; Notes: see full changelog at https://github.com/bzminer/bzminer/releases/tag/v13.4.0 )
@@ -794,6 +1555,7 @@
 *   TeamBlackMiner v1.91 (Added support for `ETH+RVN`, `ETH+VTC` dual and tripple mining with zil; Bug fixes; Notes: see full changelog at https://github.com/sp-hash/TeamBlackMiner/releases/tag/v1.91)
 
 ##### 0.6-221@230220 2023-02-20
+*   `HIVEON OS LINUX CLIENT v0.6-221`
 *   Added CUDA v12 support (add CUDA RT libs v12.0.1; updated `nvidia-driver-update` tool)
 *   Updated PCI/USB devices IDs
 *   Fixed Nvidia driver support on laptop GPUs
@@ -894,6 +1656,7 @@
 *   cpuMiner-Opt-JayDDee v3.21.0 (Added `minotaurx` algo for stratum only; Prehash optimised 'blake256' & 'sha256' to ignore zero-padded data for AVX2 & AVX512; Other small improvements)
 
 ##### 0.6-220@221221 2022-12-21
+*   `HIVEON OS LINUX CLIENT v0.6-220`
 *   Updated `nvtool` to v1.7.8 (Implemented Nvidia CMP idle mode; Added support for Locked Core Clock for Pascal GPUs; Added support for Locked Memory Clock for Pascal and newer GPUs. Notes: If memory overclocking doesn't affect hashrate i.e. mining Kaspa then user can set MemClk offset as '-3000 MHz', as result memory clock will actually set to 810MHz with a significant reduction in energy consumption.  Experimental usage until dashboard is updated)
 *   Updated `NVFlash` to v5.792.0
 *   Updated `nvidia-info`
@@ -1128,6 +1891,7 @@
 *   CPUminer-Opt-JayDDee v3.20.2 (Bit rotation optimizations in Blake* for SSE2 & AVX2; Code cleanup in yescrypt)
 
 ##### 0.6-219@220802 2022-08-02
+*   `HIVEON OS LINUX CLIENT v0.6-219`
 *   Enhanced Web Console (improved color scheme; more convenient copy/paste functionality)
 *   Improved `hive-replace` tool (updated to v2.1: added new option `--select` for interactive replacing image on non-system disks; fixed compatibility with old 4.x kernels)
 *   Fixed `amdvbflasher` v4.100 (in some cases tool couldn't flash modded/non-native VBIOS due RSA signature checking even in force mode)
@@ -1194,6 +1958,7 @@
 *   XMRig-MO v6.18.0 MoneroOcean fork (Synced with XMRig v6.18.0)
 
 ##### 0.6-218@220615 2022-06-15
+*   `HIVEON OS LINUX CLIENT v0.6-218`
 *   Improved `hive-replace` tool (bumped to v2.0: greatly improved compatibility with Debian-based OS; HiveOS rig user password remains the same after replace; diagnostic msgs are sent to dashboard during replace; new option `--rigconf` to use supplied rig.conf for new image configuration; other minor improvements)
 *   Updated `nvtool` to v1.6.6 (added LHR detection and indication sign to the dashboard - added LHR to the end of GPU name, e.g. "GeForce RTX 3080 Ti LHR"; minor bug fixes and improvements)
 *   Updated AMD GPU BIOS Flasher Utility to v4.100  (added support Navi23/Navi24 GPUs)
@@ -1304,12 +2069,14 @@
 *   md5sum a9e813b7992deb9cb876eb25a04221ef
 
 ##### 0.6-217@220422 2022-04-22
+*   `HIVEON OS LINUX CLIENT v0.6-217`
 *   Fixed bug with AMD OC (overclocking for Radeon Pro VII and Radeon Pro W5700 applied incorrectly since the version v0.6-214)
 *   Minor system updates (updated PCI IDs to v2022.04.16: added new IDs eg. Nvidia RTX 3090 Ti, A4000H)
 *   NanoMiner v3.6.2 (significantly reduced stale Ethash shares on Nvidia GPUs)
 *   XMRigCC v3.2.1 XMRig fork (rebase upstream 6.17.1-dev; integrated XDagger Randomx variant `rx/xdag`; fixed Yadacoin `rx/yada` mining)
    
 ##### 0.6-216@220418 2022-04-18
+*   `HIVEON OS LINUX CLIENT v0.6-216`
 *   Small improvements (minor changes to ensure compatibility with newer Linux kernels and future OS Images; reworked miner installation and update procedure)
 *   Minor bug fixes
 
@@ -1322,6 +2089,7 @@
 *   PhoenixMiner 6.1b (Fixed an issue with expired SSL certificate that led to "certificate verify failed" errors; Now the miner will send SSL SNI host name which may be needed by some pools for SSL certificate validation. To go back to the old behavior (no SNI host name), use the new command-line parameter `-nosni`; Other small fixes; *Note: Beta version for testing purposes you should select version manually in miner settings*)
 
 ##### 0.6-215@220409 2022-04-09
+*   `HIVEON OS LINUX CLIENT v0.6-215`
 *   Updated `nvtool` to v1.6.1 (improved memory temperature reporting for GDDR6X memory; mem temp now reports by default from command line if sensor available)
 *   Added OC support for AMD BC-250 board (need new AMD driver)
 *   Updated CUDA RTL to v11.6.2
@@ -1346,6 +2114,7 @@
 *   XMRigCC v3.2 (rebase upstream 6.16.5-dev; added support mining DERO-HE: `astrobwt/v2` algorithm)
 
 ##### 0.6-214@220331 2022-03-31
+*   `HIVEON OS LINUX CLIENT v0.6-214`
 *   Improved Nvidia MEM Temp reporting (updated `nvtool` to v1.6.0: added memory temperature for GDDR6X; fixed vendor detection for HBM2 memory)
 *   Reworked GPU flashing procedure (updated `nvflash` to v5.728; reworked GPUs index mapping)
 *   Improved GPUs detection and overclocking (improved GPU detection; improved `amd-info` and `nvidia-info` tools: added ROM flashing support and disabled/mulfunction GPU info; now OC applies params per GPU without skipping disabled/missed/malfunction; Nvidia: disable P0 state forcing by default; AMD: small OC fixes/workarounds, added AMD Navi24 overclocking support /need new kernel driver/, updated amdgpu.ids to v2022.02.16, added support ASpeed onboard GPU used on some servers boards)
@@ -1632,6 +2401,7 @@
 *   CPUMiner-Opt: fixed display of statistics on the dashboard, broken in previous update
 
 ##### 0.6-212@211124 2021-11-24
+*   `HIVEON OS LINUX CLIENT v0.6-212`
 *   Added display temperature of memory for Nvidia GPUs equipped with HBM/HBM2 memory e.g. A100, CMP 170HX, etc
 *   Updated `nvtool` to v1.57 (added memory temperature reporting using option `--memtemp` for GPUs with HBM/HBM2 memory; added option `--throttle` to show throttle reason which also reported by `nvidia-info` tool, so you can look all info using it)
 *   Updated PCI IDs to v2021-11-20
@@ -1718,6 +2488,7 @@
 *   NBMiner v39.7 (added LHR mode support for new GA104 version of RTX 3060; fixed detection LHR lock on certain situation; fixed Nvidia GPU power consumption issue on certain rig config; removed support for mining `sero`)
 
 ##### 0.6-211@211029 2021-10-29
+*   `HIVEON OS LINUX CLIENT v0.6-211`
 *   Reduced power usage on AMD RDNA2 RX 6x00 series (Recommended SoC ranges to reduce power usage: clock: 800-960MHz, voltage: 800-900mV. **WARNING** Only change these settings if you know what you're doing!)
 *   Added OC support for AMD Radeon PRO cards: PRO VII (Vega20), V520 (Navi12), W6600 (Navi23)
 *   Fixed issue with fluctuating hashrate on some AMD RX 6800 (not XT)
@@ -1836,6 +2607,7 @@
 *   Gminer v2.67 BETA (partial LHR cards unlock without additional power consumption; use `--lhr 1` to force enable unlock for RTX 3060 V1; use `--lhr_tune1` / `lhr_tune2` to tune unlock parameters, positive values increase performance, negative values decrease probability of lock; *Note: added for testing purposes - need select version manually in miner settings while latest version is still v2.66*)
 
 ##### 0.6-210@210909 2021-09-09
+*   `HIVEON OS LINUX CLIENT v0.6-210`
 *   Improved Nvidia OC (improved support of fanless and mobile GPUs; updated nvtool to v1.5.5)
 *   Added support for AMD RX 6900 XT Ultimate (added definitions for AMD RX 6900 XTX/W6900X/RX 6700M/RX 6600M; added OC support for RX 6900 XTX known as Ultimate; fixed displaying name for RX 6700 XT with ASIC NAVI22 XTLH)
 *   Improved update process (added GPUs re-detection after update; added attempt to fix broken packages)
@@ -1874,6 +2646,7 @@
 *   AMD kernel driver v5.11.0701 with supporting the latest GPUs including AMD RX 6600 series
 
 ##### 0.6-208@210818 2021-08-18
+*   `HIVEON OS LINUX CLIENT v0.6-208`
 *   Fixed `agent` (in some cases overall rig stats was broken)
 *   Improvements and fixes for AMD GPUs overclocking (fixed OC for Tonga families GPUs, ex. FirePro S7150; added support OC/UV for "Navi23" RX 6600 series. *Notes about AMD RX 6600 series support: currently requires Beta image. Support will be added to the updated Stable image which will be uploaded in the next several hours*)
    
@@ -1889,6 +2662,7 @@
 *   T-Rex v0.21.6 (added last submitted share timestamp in API; improved compatibility with mining pools on `autolykos` algo; fixed "`fork-at`" option functionality)
 
 ##### 0.6-207@210808 2021-08-08
+*   `HIVEON OS LINUX CLIENT v0.6-207`
 *   updated `nvtool` to v1.5.4 (fixed memory detection for some GPU)
 *   updated PCI IDs definitions to v2021-07-30 (added Nvidia CMP 170HX)
 *   updated `amdmeminfo` to v2.1.10 (added FirePro S7150; minor fixes)
@@ -1910,6 +2684,7 @@
 *   Gminer v2.63 (fixed periodic miner restarts)
 
 ##### 0.6-206@210722 2021-07-22
+*   `HIVEON OS LINUX CLIENT v0.6-206`
 *   Updated `nvtool` to v1.5.2 (improves compatibility with Linux kernel 5.10 which is used on Latest Beta Image; fixed crash under X server terminal)
 *   Minor improvements for `sreboot` command (reboot immediately if root filesystem is already read-only; prevent hang on unmounting; fail safe reboot after 90 sec)
 *   Fixed some confirmed `amd-oc` bugs on Vega20/Navi10/Navi20 (fixed setting core voltage on some RX 6800; fixed reducing performance for Radeon VII with some user's OC settings; fixed processing OC user's settings which is out of range)
@@ -1936,6 +2711,7 @@
 *   AMD OpenCL v20.40
    
 ##### 0.6-205@210715 2021-07-15
+*   `HIVEON OS LINUX CLIENT v0.6-205`
 *   reworked overclocking procedure for AMD Vega20/Navi/BigNavi GPUs (extends acceptable limits for clocks and voltages, reworked BigNavi OC - need AMD kernel module v5.9.0501 or later, added software unlock to support OC/UV for Radeon Pro W5x00 GPUs, fixed bugs)
 *   updated `nvtool` to v1.5.0 (added option `--forcestate n` to support for P0 state forcing; web interface integration will be added soon)
 *   updated CUDA RT libs up to CUDA v11.3 (updated CUDA libs/driver version definition for `nvidia-driver-update`; updated CUDA RT libs from CUDA Toolkit v11.2.2, added CUDA RT libs from CUDA Toolkit v11.3.1)
@@ -1981,6 +2757,7 @@
 *   XMRigCC v2.94 (improved hashrate on RX based algorithms: synced improvements with v6.12.2; fixed invalid shared on panthera algo)
 
 ##### 0.6-204@210608 2021-06-08
+*   `HIVEON OS LINUX CLIENT v0.6-204`
 *   Improved Nvidia OC (improved memory clock setting; added checks for `nvidia-settings` errors)
 *   Added amdgpu version kernel driver display
 *   Updated some system tools (amdmeminfo, amdmemtweak, hugepages)
@@ -2101,6 +2878,7 @@
 *   AMD OpenCL v20.40
 
 ##### 0.6-203@210403 2021-04-03
+*   `HIVEON OS LINUX CLIENT v0.6-203`
 *   Hotfixes for v0.6-202 (fixed lack of video output to monitor on Nvidia GPUs; fixed CPU temp display for Zen3 arch/Ryzen 5000 series CPUs; other minor fixes)
 *   GMiner v2.50 Beta (improved beamhash performance up to 2%; improved cuckatoo32 performance up to 5%; added display of GPU model in statistics table; added `--worker` parameter to specify worker name for ETH pools thats doesn't support wallet.worker notation; added option `--log_date` to display date in log; added option `--log_stratum` to log stratum; display epoch and block number on new job; uses `--proto stratum` for NiceHash by default; bug fixes and stability improvements;  *Notes: added for testing purposes - need select version manually in miner settings*)
 *   Fixed SRBMiner-Multi stats in some dual algo modes
@@ -2109,6 +2887,7 @@
 *   NanoMiner v3.3.3 (faster dataset creation for Ergo coin/autolykos2 algo; added zombie mode for Ergo on 2 Gb GPUs both Nvidia and AMD; fixed issues with shardpool on Zilliqa)
    
 ##### 0.6-202@210331 2021-03-31
+*   `HIVEON OS LINUX CLIENT v0.6-202`
 *   Improved `agent` (introduced new command `tweakers` for testers; fixed VRAM size in VBIOS filenames)
 *   Improved support for 3rd-party hardware (added support for new Octofan controller)
 *   Updated Nvidia tools (Nvidia Flasher v5.692: adds RTX 3060 support, nvtool v1.4.0: added fixed core clocks option for Turing and Ampere)
@@ -2168,6 +2947,7 @@
 *   XMRig v6.10.0 (fixed many new job messages when solo mining; fixed crash in cn-heavy on Zen3 with manual thread count; fixed possible out of order write to log file)
 
 ##### 0.6-201@210306 2021-03-06
+*   `HIVEON OS LINUX CLIENT v0.6-201`
 *   Minor selfupgrade improvements (added option -c | --consolefont to change default text console font to more suitable version with correct pseudographics; added exit codes output for each apt command in case of errors during update process)
 *   Minor agent improvement (skip miner stats if no miner is running)
 *   Updated hive-replace (due End-Of-Life of Vega Images removed Vega image options)
@@ -2182,6 +2962,7 @@
 *   Verthasminer fixes (fixed miner uptime report)
 
 ##### 0.6-200@210301 2021-03-01
+*   `HIVEON OS LINUX CLIENT v0.6-200`
 *   Fixed AMD OC errors on when applied on "Big Navi"
 *   Improved stability hive-replace on some 3rd party hardware (added watchdog-octofan to exclude list)
 *   Improved nvidia-driver-update (added new option `--repo` for custom repository; prefer Hive servers for download by default; skip 32bit libs installation; internal optimizations)
@@ -2195,7 +2976,7 @@ misc fixes and code refactoring)
 *   GMiner v2.45 (improved performance on Ethash for Nvidia and AMD GPUs; improved performance on KAWPOW for Nvidia GPUs; decreased stale shares rate on Nvidia GPUs for Ethash and KAWPOW algorithms; removed kernel №3 and added 2 energy efficiency kernels (№5 and №6) on Ethash for Nvidia GPUs; improved kernel auto-tuning, auto-tuning takes into account energy efficiency of kernels; optimized NVML polls to decrease memory leaks caused by recent Nvidia drivers, to exclude memory leaks completely use --pec 0 option)
 *   miniZ v1.73x3 latest stable (added support for ethash – ETH/ETC (beta), fee 0.75%; improved stale shares for all algos; added support with 1% fee for RVN, ZELS, SERO, ZANO, VEIL, VBK; fixed 192,7 mining; minor improvements for 210,9 and 96,5; removed support for 150,5,3; improved overall stability)
 *   miniz v1.73x4 beta (improved --quit-disconnect option)
-*   SRBMiner v0.6.8 (added algorithm 'rx2' for LUX/LuxCoin for CPU mining, 8GB Ram needed, fee 1.25%; performance increase on 'autolykos2' algorithm on Vega GPU's ~6-9% and ~3-5% on other; added abort mechanism for 'autolykos2' dataset creation on GPU)
+*   SRBMiner-Multi v0.6.8 (added algorithm 'rx2' for LUX/LuxCoin for CPU mining, 8GB Ram needed, fee 1.25%; performance increase on 'autolykos2' algorithm on Vega GPU's ~6-9% and ~3-5% on other; added abort mechanism for 'autolykos2' dataset creation on GPU)
 
 ##### 0.6-199@210218 2021-02-18
 *   **(NEW)** VerthashMiner v0.6.2 (open source miner for both AMD&Nvidia platforms for mining VTC/VertCoin on new algorithm 'verthash')
@@ -2713,7 +3494,7 @@ misc fixes and code refactoring)
 ##### 0.6-158@200913 2020-09-13
 *   Minor autofan changes (changed type of messages to error instead warning when reboot action required)
 *   Improved DoH support (added `dnscrypt` tool)
-*   SRBMiner v0.5.1 (added support new algos: argon2id_chukwa, argon2d_dynamic, cryptonight_ccx, cryptonight_xhv, cryptonight_gpu,
+*   SRBMiner-Multi v0.5.1 (added support new algos: argon2id_chukwa, argon2d_dynamic, cryptonight_ccx, cryptonight_xhv, cryptonight_gpu,
 cryptonight_upx, cryptonight_heavyx, verushash; added GPU auto tune functionality; other improvements and bug fixes)
 *   CCminer-X11k v2.3.2 (fork with X11K support)
 *   Bminer: fixed stats for rigs with iGPU

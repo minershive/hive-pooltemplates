@@ -1,0 +1,252 @@
+[
+    {
+        "pool": {
+            "name": "Rabid Pool",
+            "url": "https://pool.rabidmining.com",
+            "fee": 1,
+            "type": "PPLNS"
+        }
+    },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "neb.rabidmining.com:3470"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
+        }
+    },
+    {
+        "coin": "NOID",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "noid.rabidmining.com:9833"
+                ]
+            },
+            {
+                "geo": "Singapore",
+                "urls": [
+                    "asia-noid.rabidmining.com:9833"
+                ]
+            },
+            {
+                "geo": "USA West",
+                "urls": [
+                    "na-west-noid.rabidmining.com:9833"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "suprminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            },
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "parano1d",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "noid",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "QUAN",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "quan.rabidmining.com:9733"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_quantus"
+        }
+    },
+    {
+        "coin": "PRL",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "prl.rabidmining.com:9933"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_pearlhash"
+        }
+    },
+    {
+        "coin": "BTC1",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "btc1.rabidmining.com:6533"
+                ]
+            },
+            {
+                "geo": "Germany (rented hashrate)",
+                "urls": [
+                    "btc1.rabidmining.com:6543"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "LTC",
+        "note": "Merged mining: LTC + DOGE (+ SOQ). Wallet: your LTC address. To get DOGE and SOQ, set the asicminer password to doge=<DOGE address>,soq=<SOQ address>",
+        "servers": [
+            {
+                "geo": "Canada",
+                "urls": [
+                    "ltc.rabidmining.com:9433"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "KAS",
+        "note": "Wallet: your Kaspa address with the kaspa: prefix. ZKas is merge-mined: set the asicminer password to your zkas: address to get it too.",
+        "servers": [
+            {
+                "geo": "Germany",
+                "urls": [
+                    "kas.rabidmining.com:5555"
+                ]
+            },
+            {
+                "geo": "Germany (rented hashrate)",
+                "urls": [
+                    "kas.rabidmining.com:5557"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "BCH",
+        "servers": [
+            {
+                "geo": "USA West",
+                "urls": [
+                    "bch.rabidmining.com:4333"
+                ]
+            },
+            {
+                "geo": "USA West (rented hashrate)",
+                "urls": [
+                    "bch.rabidmining.com:4343"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "XMR",
+        "servers": [
+            {
+                "geo": "Canada",
+                "urls": [
+                    "xmr.rabidmining.com:7333"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_randomx"
+        }
+    },
+    {
+        "coin": "BTC",
+        "servers": [
+            {
+                "geo": "Canada",
+                "urls": [
+                    "btc.rabidmining.com:5333"
+                ]
+            },
+            {
+                "geo": "Canada (rented hashrate)",
+                "urls": [
+                    "btc.rabidmining.com:5343"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "ZEC",
+        "note": "Wallet: your own transparent address (t1 or t3), not an exchange address.",
+        "servers": [
+            {
+                "geo": "Canada",
+                "urls": [
+                    "zec.rabidmining.com:9633"
+                ]
+            }
+        ],
+        "miners": {
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    }
+]

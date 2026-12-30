@@ -1,0 +1,137 @@
+[
+    {
+        "pool": {
+            "name": "NinjaRaider",
+            "url": "https://ninjaraider.com"
+        }
+    },
+    {
+        "coin": "YEC",
+        "servers": [
+            {
+                "geo": "EU",
+                "urls": [
+                    "ninjaraider.com:44560"
+                ],
+                "ssl_urls": [
+                    "ninjaraider.com:44561"
+                ]
+            },
+            {
+                "geo": "EU-Solo",
+                "urls": [
+                    "ninjaraider.com:44570"
+                ],
+                "ssl_urls": [
+                    "ninjaraider.com:44571"
+                ]
+            }
+        ],
+        "miners": {
+            "gminer": {
+                "algo": "192_7",
+                "pass": "x",
+                "server": "%URL_HOST%",
+                "port": "%URL_PORT%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "user_config": "--pers ZcashPoW"
+            },
+            "miniz": {
+                "algo": "192,7",
+                "pass": "x",
+                "url": "%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "user_config": "--pers ZcashPoW"
+            },
+            "lolminer": {
+                "algo": "YEC",
+                "pass": "x",
+                "server": "%URL_HOST%",
+                "port": "%URL_PORT%",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "EXFER",
+        "servers": [
+        {
+            "geo": "Europe",
+            "urls": [
+                "ninjaraider.com:44912"
+            ]
+        },
+        {
+            "geo": "Europe SOLO",
+            "urls": [
+                "ninjaraider.com:44914"
+            ]
+        }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "argon2id_exfer",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "BTX",
+        "servers": [
+        {
+            "geo": "Europe",
+            "urls": [
+                "btx.ninjaraider.com:44950",
+                "btx.ninjaraider.com:44951"
+            ]
+        }
+        ],
+        "miners": {
+            "peakminer": {
+                "url": "%URL%",
+                "algo": "btx",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "forgeminer": {
+                "url": "%URL%",
+                "algo": "btx",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            },
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "btx",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "NUMN",
+        "servers": [
+        {
+            "geo": "Europe",
+            "urls": [
+                "numen.ninjaraider.com:44960"
+            ],
+            "ssl_urls": [
+                "numen.ninjaraider.com:44961"
+            ]
+        }
+        ],
+        "miners": {
+            "nekominer": {
+                "url": "%URL%",
+                "algo": "poscan",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    }
+]

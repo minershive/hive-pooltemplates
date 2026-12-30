@@ -1,0 +1,148 @@
+[
+    {
+        "pool": {
+            "name": "VEIN Pool",
+            "url": "https://veinpool.fr",
+            "fee": 1,
+            "type": "PPLNS"
+        }
+    },
+    {
+        "coin": "QUAN",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3040"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13040"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_quantus"
+        }
+    },
+    {
+        "coin": "SATOX",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3140"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13140"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_kawpow"
+        }
+    },
+    {
+        "coin": "EPIC",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3150"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13150"
+                ]
+            }
+        ],
+        "miners": {
+            "srbminer": {
+                "url": "%URL%",
+                "algo": "progpow_epic",
+                "pass": "x",
+                "template": "%WAL%.%WORKER_NAME%"
+            }
+        }
+    },
+    {
+        "coin": "YEC",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3230"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13230"
+                ]
+            }
+        ],
+        "miners": {
+            "miniz": {
+                "algo": "192,7",
+                "pass": "x",
+                "url": "%URL%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "user_config": "--pers ZcashPoW"
+            },
+            "gminer": {
+                "algo": "192_7",
+                "pass": "x",
+                "server": "%URL_HOST%",
+                "port": "%URL_PORT%",
+                "template": "%WAL%.%WORKER_NAME%",
+                "user_config": "--pers ZcashPoW"
+            }
+        }
+    },
+    {
+        "coin": "XEL",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3120"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13120"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_xelishashv3"
+        }
+    },
+    {
+        "coin": "WART",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3341"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13341"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_warthog"
+        }
+    },
+    {
+        "coin": "NEB",
+        "servers": [
+            {
+                "geo": "Europe",
+                "urls": [
+                    "veinpool.fr:3970"
+                ],
+                "ssl_urls": [
+                    "veinpool.fr:13970"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_nebhash"
+        }
+    }
+]

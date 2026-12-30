@@ -1,0 +1,138 @@
+[
+    {
+        "pool": {
+            "name": "AlphaPool.Tech",
+            "url": "https://alphapool.tech",
+            "fee": 0.75,
+            "type": "PPLNS / SOLO"
+        }
+    },
+    {
+        "coin": "XMR",
+        "servers": [
+            {
+                "geo": "US East - Low Diff",
+                "urls": [
+                    "us1.alphapool.tech:4444"
+                ]
+            },
+            {
+                "geo": "US East - High Diff",
+                "urls": [
+                    "us1.alphapool.tech:4445"
+                ]
+            },
+            {
+                "geo": "Solo - US East",
+                "urls": [
+                    "us1.alphapool.tech:4448"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_randomx"
+        }
+    },
+    {
+        "coin": "ZANO",
+        "servers": [
+            {
+                "geo": "US East",
+                "urls": [
+                    "us1.alphapool.tech:5336",
+                    "us1.alphapool.tech:5337"
+                ]
+            },
+            {
+                "geo": "EU West",
+                "urls": [
+                    "eu1.alphapool.tech:5336",
+                    "eu1.alphapool.tech:5337"
+                ]
+            },
+            {
+                "geo": "Solo / NiceHash / High Diff",
+                "urls": [
+                    "us1.alphapool.tech:5338",
+                    "eu1.alphapool.tech:5338"
+                ]
+            }
+        ],
+        "miners": {
+            "rigel": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "progpowz",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            },
+            "srbminer": {
+                "url": "stratum://%URL%",
+                "algo": "progpowz",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            },
+            "wildrig-multi": {
+                "url": "stratum+tcp://%URL%",
+                "algo": "progpowz",
+                "template": "%WAL%.%WORKER_NAME%",
+                "pass": "x"
+            }
+        }
+    },
+    {
+        "coin": "PRL",
+        "servers": [
+            {
+                "geo": "Auto (nearest relay)",
+                "urls": [
+                    "auto.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "Europe",
+                "urls": [
+                    "eu1.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "Europe (backup)",
+                "urls": [
+                    "eu2.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "N. America (East)",
+                "urls": [
+                    "us1.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "N. America (West)",
+                "urls": [
+                    "us2.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "Russia",
+                "urls": [
+                    "ru1.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "Asia (Singapore)",
+                "urls": [
+                    "sg1.alphapool.tech:5571"
+                ]
+            },
+            {
+                "geo": "India",
+                "urls": [
+                    "in1.alphapool.tech:5571"
+                ]
+            }
+        ],
+        "miners": {
+            "_prototype": "miners_pearlhash"
+        }
+    }
+]

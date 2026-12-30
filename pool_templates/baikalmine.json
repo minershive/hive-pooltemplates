@@ -1,4 +1,10 @@
 [
+    {
+        "pool": {
+            "name": "Baikalmine",
+            "url": "https://baikalmine.com"
+        }
+    },
 
     {
         "coin": "ETC",
@@ -7,18 +13,6 @@
                 "geo": "SOLO EU 9G",
                 "urls": [
                     "etc-solo.baikalmine.com:1444"
-                ]
-            },
-            {
-                "geo": "PPLNS EU 4G",
-                "urls": [
-                    "etc.baikalmine.com:8008"
-                ]
-            },
-            {
-                "geo": "PPLNS EU 9G",
-                "urls": [
-                    "etc.baikalmine.com:8018"
                 ]
             },
             {
@@ -33,36 +27,6 @@
         }
     },
     {
-        "coin":"ETHW",
-        "servers":[
-            {
-                "geo": "PPLNS 4G",
-                "urls": [
-                    "ethw.baikalmine.com:1515"
-                ]
-            },
-            {
-                "geo": "PPLNS 9G",
-                "urls": [
-                    "ethw.baikalmine.com:1514"
-                ]
-             },
-	     {
-                "geo": "PPS+ 4G",
-                "urls": [
-                    "ethw-pps.baikalmine.com:1616"
-                ],
-                "ssl_urls": [
-                    "ethw-pps.baikalmine.com:1615"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_ethash_4g"
-        }
-    },
-
-    {
        "coin": "XEL",
        "servers": [
           {
@@ -71,176 +35,37 @@
                 "xel.baikalmine.com:9030"
              ]
           },
-	  {
-             "geo": "RU SOLO",
-             "urls": [
-                "xel-solo.baikalmine.com:9032"
-             ]
-          },
-	  {
+         {
              "geo": "EU PPLNS",
              "urls": [
                 "xel-eu.baikalmine.com:9030"
              ]
-          },
-          {
-             "geo": "EU SOLO",
-             "urls": [
-                "xel-eu-solo.baikalmine.com:9032"
-             ]
           }
        ],
        "miners": {
-             "_prototype": "miners_xelishashv2"
+             "_prototype": "miners_xelishashv3"
        }
     },
     {
-       "coin": "ZTX",
+       "coin": "CPAY",
        "servers": [
           {
-             "geo": "RU PPLNS",
+             "geo": "PPLNS",
              "urls": [
-                "ztx.baikalmine.com:9040"
+                "cytx.baikalmine.com:9010"
              ]
           },
-	  {
-             "geo": "EU PPLNS",
+         {
+             "geo": "SOLO",
              "urls": [
-                "ztx-eu.baikalmine.com:9040"
-             ]
-          },
-	  {
-             "geo": "RU SOLO",
-             "urls": [
-                "ztx-solo.baikalmine.com:9045"
-             ]
-          },
-	  {
-             "geo": "EU SOLO",
-             "urls": [
-                "ztx-eu-solo.baikalmine.com:9045"
+                "cytx-solo.baikalmine.com:9005"
              ]
           }
        ],
        "miners": {
-             "_prototype": "miners_xelishash"
+           "_prototype": "miners_cryptix"
        }
     },
-    {
-        "coin":"NYC",
-        "servers":[
-            {
-                "geo": "PPLNS 4G",
-                "urls": [
-                    "nyc.baikalmine.com:8095"
-                ]
-            },
-            {
-                "geo": "PPLNS 32G",
-                "urls": [
-                    "nyc.baikalmine.com:8094"
-                ]
-            },
-            {
-                "geo": "SOLO",
-                "urls": [
-                    "nyc-solo.baikalmine.com:8093"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_ethash_4g"
-        }
-    },
-    {
-        "coin":"XPB",
-        "servers":[
-            {
-                "geo": "8G Moscow",
-                "urls": [
-                    "xpb.baikalmine.com:9595"
-                ]
-            },
-            {
-                "geo": "32G Moscow",
-                "urls": [
-                    "xpb.baikalmine.com:9594"
-                ]
-             }
-	],
-        "miners": {
-            "_prototype": "miners_ethash_4g"
-        }
-    },
-    {
-        "coin": "DNX",
-        "servers": [
-            {
-                "geo": "Moscow",
-                "urls": [
-                    "dnx.baikalmine.com:9090"
-                ]
-            },
-	    {
-                "geo": "Netherlands",
-                "urls": [
-                    "dnx-eu.baikalmine.com:9090"
-                ]
-            },
-	    {
-                "geo": "Moscow",
-                "urls": [
-                    "dnx-solo.baikalmine.com:9095"
-                ]
-            }
-	    
-        ],
-        "miners": {
-            "_prototype": "miners_dynexsolve"
-        }
-    },
-    {
-        "coin": "AITT",
-        "servers": [
-            {
-                "geo": "RU",
-                "urls": [
-                    "aitt.baikalmine.com:9801"
-               ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_kawpow"
-        }
-    },
-    {
-        "coin": "HYP",
-        "servers": [
-            {
-                "geo": "Moscow",
-                "urls": [
-                    "rth.baikalmine.com:1515"
-                ]
-            },
-	    {
-                "geo": "Moscow SOLO",
-                "urls": [
-                    "rth.baikalmine.com:1520"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_ethashb3",
-            "srbminer": {
-        "url": "%URL%",
-        "algo": "ethashb3",
-        "pass": "x",
-        "template": "%WAL%.%WORKER_NAME%",
-        "user_config": "--disable-cpu"
-            }
-        }
-    },
-
     {
         "coin": "KAS",
         "servers": [
@@ -250,7 +75,7 @@
                     "kaspa.baikalmine.com:2525"
                 ]
             },
-	    {
+            {
                 "geo": "RU SOLO",
                 "urls": [
                     "kaspa-solo.baikalmine.com:2535"
@@ -258,222 +83,90 @@
             }
         ],
         "miners": {
-            "_prototype": "miners_kaspa"
-        }
-    },
-
-    {
-        "coin": "KLS",
-        "servers": [
-            {
-                "geo": "PPLNS RU",
-                "urls": [
-                    "kls.baikalmine.com:2626"
-                ]
-            },
-	    {
-                "geo": "SOLO RU",
-                "urls": [
-                    "kls-solo.baikalmine.com:2636"
-                ]
-            },
-	    {
-                "geo": "PPLNS EU",
-                "urls": [
-                    "kls-eu.baikalmine.com:2626"
-                ]
-            },
-	    {
-                "geo": "SOLO EU",
-                "urls": [
-                    "kls-eu-solo.baikalmine.com:2636"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_karlsenhashv2",
-            "srbminer": {
-                "url": "%URL%",
-                "algo": "karlsenhashv2",
-                "pass": "x",
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
                 "template": "%WAL%.%WORKER_NAME%"
             }
         }
     },
     {
-        "coin": "NXL",
+        "coin": "QUAN",
         "servers": [
             {
-                "geo": "PPLNS RU",
+                "geo": "RU10G",
                 "urls": [
-                    "nexellia.baikalmine.com:9999"
+                    "qtc.baikalmine.com:2560"
                 ]
             },
-      {
-                "geo": "SOLO RU",
+            {
+                "geo": "RU100G",
                 "urls": [
-                    "nexellia-solo.baikalmine.com:9997"
+                    "qtc.baikalmine.com:2561"
                 ]
             },
-      {
-                "geo": "PPLNS EU",
+            {
+                "geo": "RU10G SOLO",
                 "urls": [
-                    "nexellia-eu.baikalmine.com:9999"
+                    "qtc-solo.baikalmine.com:2562"
                 ]
             },
-      {
-                "geo": "SOLO EU",
+            {
+                "geo": "RU100G SOLO",
                 "urls": [
-                    "nexellia-eu-solo.baikalmine.com:9997"
+                    "qtc-solo.baikalmine.com:2563"
                 ]
             }
         ],
         "miners": {
-            "_prototype": "miners_karlsenhash"
+            "_prototype": "miners_quantus"
         }
     },
     {
-        "coin": "NTL",
+        "coin": "PRL",
         "servers": [
             {
-                "geo": "PPLNS RU",
+                "geo": "Russia",
                 "urls": [
-                    "ntl.baikalmine.com:9971"
+                    "pearl.baikalmine.com:2010"
                 ]
             },
-      {
-                "geo": "SOLO RU",
+            {
+                "geo": "Russia (backup)",
                 "urls": [
-                    "ntl-solo.baikalmine.com:9972"
+                    "pearl-ru2.baikalmine.com:2010"
                 ]
             },
-      {
-                "geo": "PPLNS EU",
+            {
+                "geo": "Europe",
                 "urls": [
-                    "ntl-eu.baikalmine.com:9971"
-                ]
-            },
-      {
-                "geo": "SOLO EU",
-                "urls": [
-                    "ntl-eu-solo.baikalmine.com:9972"
+                    "pearl-eu.baikalmine.com:2010"
                 ]
             }
         ],
         "miners": {
-            "_prototype": "miners_karlsenhash"
+            "_prototype": "miners_pearlhash"
         }
     },
     {
-        "coin": "CSS",
+        "coin": "LTC",
         "servers": [
             {
-                "geo": "PPLNS RU",
+                "geo": "RU SOLO",
                 "urls": [
-                    "css.baikalmine.com:9020"
+                    "ltc-solo.baikalmine.com:1515"
                 ]
             },
-      {
-                "geo": "SOLO RU",
+            {
+                "geo": "RU SOLO (NiceHash / MRR)",
                 "urls": [
-                    "css-solo.baikalmine.com:9026"
+                    "ltc-solo.baikalmine.com:1516"
                 ]
             }
         ],
         "miners": {
-            "_prototype": "miners_karlsenhash"
-        }
-    },
-    {
-        "coin": "PYI",
-        "servers": [
-            {
-                "geo": "PPLNS RU",
-                "urls": [
-                    "pyi.baikalmine.com:2727"
-                ],
-		"ssl_urls": [
-                    "pyi.baikalmine.com:27271"
-                ]
-            },
-	    {
-                "geo": "SOLO RU",
-                "urls": [
-                    "pyi-solo.baikalmine.com:2737"
-                ]
-            },
-	    {
-                "geo": "PPLNS EU",
-                "urls": [
-                    "pyi-eu.baikalmine.com:2727"
-                ],
-		"ssl_urls": [
-                    "pyi-eu.baikalmine.com:27271"
-                ]
-            },
-	    {
-                "geo": "SOLO EU",
-                "urls": [
-                    "pyi-eu-solo.baikalmine.com:2737"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_pyrinhashv2"
-        }
-    },
-    {
-        "coin": "HTN",
-        "servers": [
-            {
-                "geo": "PPLNS RU",
-                "urls": [
-                    "htnd.baikalmine.com:9961"
-                ]
-            },
-	    {
-                "geo": "SOLO RU",
-                "urls": [
-                    "htnd-solo.baikalmine.com:9962"
-                ]
-            },
-	    {
-                "geo": "PPLNS EU",
-                "urls": [
-                    "htnd-eu.baikalmine.com:9961"
-                ]
-            },
-	    {
-                "geo": "SOLO EU",
-                "urls": [
-                    "htnd-eu-solo.baikalmine.com:9962"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_hoohash"
-        }
-    },
-    {
-        "coin": "CLO",
-        "servers": [
-            {
-                "geo": "PPLNS EU",
-                "urls": [
-                    "clo.baikalmine.com:3333"
-                ]
-            },
-            {
-                "geo": "SOLO EU",
-                "urls": [
-                    "clo-solo.baikalmine.com:4433"
-                ]
-            }
-        ],
-        "miners": {
-            "_prototype": "miners_ethash",
-            "claymore": {
-                "claymore_user_config": "-allcoins etc\n-allpools 0"
+            "asicminer": {
+                "url": "stratum+tcp://%URL%",
+                "template": "%WAL%.%WORKER_NAME%"
             }
         }
     }

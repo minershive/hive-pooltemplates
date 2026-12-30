@@ -15,6 +15,12 @@
     },
 
     "miners_warthog": {
+        "dankminer": {
+            "url": "stratum+tcp://%URL%",
+            "algo": "warthog",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
         "bzminer":{
             "url":"%URL%",
             "algo":"warthog",
@@ -23,13 +29,15 @@
         }
     },
 
+    "miners_xhash": {
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "xhash",
+            "template": "%WAL%.%WORKER_NAME%"
+        }
+    },
+
     "miners_alephium": {
-        "bzminer":{
-            "url":"%URL%",
-            "algo":"alph",
-            "pass":"x",
-            "template":"%WAL%.%WORKER_NAME%"
-        },
         "t-rex": {
             "url": "%URL%",
             "algo": "blake3",
@@ -107,6 +115,13 @@
             "port": "%URL_PORT%",
             "server": "%URL_HOST%",
             "template": "%WAL%.%WORKER_NAME%"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "octopus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
         }
     },
 
@@ -168,6 +183,12 @@
     },
 
     "miners_autolykos2_slash_email": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "ergo",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%/%EMAIL%"
+        },
         "nanominer": {
             "url": "%URL%",
             "algo": "autolykos",
@@ -290,7 +311,7 @@
             "pass": "x"
         },
         "teamblackminer": {
-            "algo": "etсhash",
+            "algo": "etchash",
             "host": "%URL_HOST%",
             "port": "%URL_PORT%",
             "worker": "%WORKER_NAME%",
@@ -308,6 +329,13 @@
             "worker": "%WORKER_NAME%",
 	    "template": "%WAL%"
 	},
+        "asicminer": {
+            "url": "stratum+tcp://%URL%",
+            "template": "%WAL%.%WORKER_NAME%"
+        }
+    },
+
+    "miners_cryptonight": {
         "asicminer": {
             "url": "stratum+tcp://%URL%",
             "template": "%WAL%.%WORKER_NAME%"
@@ -658,12 +686,6 @@
             "algo": "ethashb3",
             "url": "ethstratum+tcp://%URL%",
             "template": "%WAL%.%WORKER_NAME%"
-        },
-      
-        "bzminer": {
-            "algo": "rethereum",
-            "url": "ethstratum+tcp://%URL%",
-            "template": "%WAL%.%WORKER_NAME%"
         }
     },
 
@@ -774,6 +796,13 @@
     },
 
     "miners_cryptonight_gpu": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "cn",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
         "xmr-stak": {
             "url": "%URL%",
             "pass": "%WORKER_NAME%",
@@ -888,6 +917,24 @@
     },
 
     "miners_randomx": {
+        "dankminer": {
+            "url": "stratum+tcp://%URL%",
+            "algo": "xmr",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "randomx",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "asicminer": {
+            "url": "%URL%",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
         "xmrig": {
             "url": "%URL%",
             "pass": "x",
@@ -970,6 +1017,11 @@
     },
 
     "miners_randomx_worker": {
+        "asicminer": {
+            "url": "%URL%",
+            "pass": "%WORKER_NAME%",
+            "template": "%WAL%"
+        },
         "xmrig": {
             "url": "%URL%",
             "pass": "%WORKER_NAME%",
@@ -1010,6 +1062,18 @@
     },
 
     "miners_randomx_slash_email": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "randomx",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%/%EMAIL%",
+            "pass": "x"
+        },
+        "asicminer": {
+            "url": "%URL%",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%/%EMAIL%"
+        },
         "xmrig": {
             "url": "%URL%",
             "pass": "x",
@@ -1068,6 +1132,13 @@
    },
 
    "miners_kawpow": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "kawpow",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
         "ethminer":{
             "fork":"kawpowminer",
             "cuda":1,
@@ -1167,6 +1238,13 @@
     },
 
     "miners_kawpow_slash_email": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "kawpow",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%/%EMAIL%",
+            "pass": "x"
+        },
         "ethminer":{
             "fork":"kawpowminer",
             "cuda":1,
@@ -1411,6 +1489,27 @@
             "user_config": "--worker=%WORKER_NAME%"
         }
     },
+
+    "miners_progpow_quai": {
+        "rigel":{
+            "url":"%URL%",
+            "algo":"quai",
+            "pass":"x",
+            "template":"%WAL%.%WORKER_NAME%"
+        },
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "progpow_quai",
+            "template": "%WAL%.%WORKER_NAME%",
+            "user_config": "--disable-cpu"
+        },
+        "wildrig-multi": {
+            "url": "%URL%",
+            "algo": "progpow-quai",
+            "template": "%WAL%",
+            "user_config": "--worker=%WORKER_NAME%"
+        }
+    },
     
     "miners_beamhash": {
         "bminer": {
@@ -1488,12 +1587,6 @@
             "port": "%URL_PORT%",
             "server": "stratum1+ssl://%URL_HOST%",
             "template": "%WAL%.%WORKER_NAME%"
-        },
-        "bzminer": {
-            "url": "%URL%",
-            "algo": "olhash",
-            "template": "%WAL%",
-            "worker": "%WORKER_NAME%"
         }
     },
 
@@ -1574,13 +1667,6 @@
             "template": "%WAL%.%WORKER_NAME%"
         },
 
-        "bzminer": {
-            "tls": "0",
-            "url": "%URL%",
-            "algo": "karlsen",
-            "template": "%WAL%",
-            "worker": "%WORKER_NAME%"
-        },
 
         "teamredminer": {
             "url": "%URL%",
@@ -1706,6 +1792,7 @@
 
     "miners_hoohash": {
         "srbminer": {
+            "ver": "2.9.3",
             "url": "%URL%",
             "algo": "hoohash",
             "template": "%WAL%.%WORKER_NAME%",
@@ -1726,13 +1813,6 @@
             "template":"%WAL%.%WORKER_NAME%"
         },
 
-        "bzminer": {
-            "tls": "0",
-            "url": "%URL%",
-            "algo": "kaspa",
-            "template": "%WAL%",
-            "worker": "%WORKER_NAME%"
-        },
 
 	"lolminer": {
 	    "algo": "KASPA",
@@ -1771,6 +1851,13 @@
     },
 
     "miners_verushash": {
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "verus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
 	"ccminer": {
 	    "fork": "verus",
 	    "ccurl": "stratum+tcp://%URL%",
@@ -1861,6 +1948,10 @@
     },
 
     "miners_radiant": {
+        "asicminer": {
+            "url": "stratum+tcp://%URL%",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
         "lolminer": {
             "algo": "RADIANT",
             "pass": "x",
@@ -1892,12 +1983,6 @@
 	    "ccuser": "%WAL%.%WORKER_NAME%"
 	},
 
-	"bzminer": {
-	    "url": "%URL%",
-	    "algo": "radiant",
-	    "worker": "%WORKER_NAME%",
-	    "template": "%WAL%"
-	},
 
 	"gminer": {
             "server": "%URL_HOST%",
@@ -1940,12 +2025,6 @@
 	    "ccuser": "%WAL%"
 	},
 
-	"bzminer": {
-	    "url": "%URL%",
-	    "algo": "radiant",
-	    "worker": "%WORKER_NAME%",
-	    "template": "%WAL%"
-	},
 
 	"gminer": {
             "server": "%URL_HOST%",
@@ -1991,11 +2070,6 @@
 	    "template": "%WAL%.%WORKER_NAME%"
 	},
 
-	"bzminer": {
-	    "url": "%URL%",
-	    "algo": "ironfish",
-	    "template": "%WAL%.%WORKER_NAME%"
-	},
 
 	"rigel": {
 	    "url": "%URL%",
@@ -2080,12 +2154,6 @@
         "template": "%WAL%.%WORKER_NAME%"
       },
 
-      "bzminer": {
-        "url": "%URL%",
-        "algo": "kylacoin",
-        "pass": "x",
-        "template": "%WAL%.%WORKER_NAME%"
-      },
 
       "asicminer": {
          "url": "stratum+tcp://%URL%",
@@ -2113,12 +2181,6 @@
     },
 
     "miners_dynexsolve": {
-        "bzminer": {
-            "url": "%URL%",
-            "algo": "dynex",
-            "pass": "%WORKER_NAME%",
-            "template": "%WAL%"
-        },
         "onezerominer": {
             "url": "%URL%",
             "algo": "dynex",
@@ -2170,6 +2232,46 @@
 	}
     },
 
+    "miners_xelishashv3": {
+        "dankminer": {
+            "url": "stratum+tcp://%URL%",
+            "algo": "xelis",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "xelis",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "rigel": {
+            "url": "%URL%",
+            "algo": "xelishashv3",
+            "worker": "%WORKER_NAME%",
+            "template": "%WAL%"
+        },
+        "onezerominer": {
+            "url": "%URL%",
+            "algo": "xelis",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+	"srbminer": {
+	    "url": "%URL%",
+	    "algo": "xelishashv3",
+	    "template": "%WAL%",
+	    "worker": "%WORKER_NAME%"
+	},
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "xelis",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        }
+    },
+
    "miners_gram_stratum": {
         "lolminer": {
             "algo": "GRAM",
@@ -2201,6 +2303,199 @@
             "algo": "ton",
             "template": "%WAL%.%WORKER_NAME%",
             "ver": "2.99"
+        }
+    },
+
+    "miners_cryptixhash": {
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "cryptixhash",
+            "template": "%WAL%.%WORKER_NAME%",
+            "user_config": "--disable-cpu"
+        }
+    },
+
+    "miners_cryptix": {
+        "onezerominer": {
+            "url": "%URL%",
+            "algo": "cryptix",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "cryptix",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        }
+    },
+
+    "miners_qhash": {
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "qhash",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "user_config": "--disable-cpu"
+        },
+
+        "wildrig-multi": {
+            "url": "%URL%",
+            "algo": "qhash",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+
+        "onezerominer": {
+            "url": "%URL%",
+            "algo": "qhash",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "qhash",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "suprminer": {
+            "url": "%URL%",
+            "algo": "qhash",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        }
+    },
+
+    "miners_pearlhash": {
+        "onezerominer": {
+            "url": "%URL%",
+            "algo": "pearl",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "pearl",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "pearlhash",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "rgminer": {
+            "url": "%URL%",
+            "algo": "pearl",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "peakminer": {
+            "url": "%URL%",
+            "algo": "pearl",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "pearlhash",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "suprminer": {
+            "url": "%URL%",
+            "algo": "pearl",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        }
+    },
+
+    "miners_quantus": {
+        "dankminer": {
+            "url": "stratum+tcp://%URL%",
+            "algo": "quantus",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "bzminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "peakminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "suprminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
+        },
+        "rgminer": {
+            "url": "%URL%",
+            "algo": "quantus",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        }
+    },
+    "miners_keryxhash": {
+        "custom": {
+            "url": "stratum+tcp://%URL%",
+            "algo": "keryxhash",
+            "pass": "x",
+            "miner": "keryx-miner",
+            "template": "%WAL%.%WORKER_NAME%",
+            "install_url": "https://github.com/Keryx-Labs/keryx-miner/releases/download/v0.6.2-PoM/keryx-miner-v0.6.2_PoM_hiveos.tar.gz"
+        }
+    },
+    "miners_nebhash": {
+        "srbminer": {
+            "url": "%URL%",
+            "algo": "neb",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%"
+        },
+        "peakminer": {
+            "url": "%URL%",
+            "algo": "neb",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "forgeminer": {
+            "url": "%URL%",
+            "algo": "neb",
+            "template": "%WAL%",
+            "worker": "%WORKER_NAME%",
+            "pass": "x"
+        },
+        "suprminer": {
+            "url": "%URL%",
+            "algo": "neb",
+            "pass": "x",
+            "template": "%WAL%.%WORKER_NAME%"
         }
     }
 }

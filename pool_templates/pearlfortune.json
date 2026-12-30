@@ -1,0 +1,41 @@
+[
+    {
+        "pool": {
+            "name": "PearlFortune",
+            "url": "https://pearlfortune.org/",
+            "fee": 0,
+            "type": "PPLNS"
+        }
+    },
+
+    {
+        "coin": "PRL",
+        "servers": [
+            {
+                "geo": "Global",
+                "urls": [
+                    "global.pearlfortune.org:443"
+                ]
+            },
+            {
+                "geo": "Japan",
+                "urls": [
+                    "jp.pearlfortune.org:443"
+                ]
+            }
+        ],
+        "miners": {
+            "pearlfortune": {
+                "url": "%URL%",
+                "template": "%WAL%",
+                "worker": "%WORKER_NAME%"
+            },
+            "custom": {
+                "url": "%URL%",
+                "miner": "pearlfortune",
+                "template": "%WAL%",
+                "install_url": "https://github.com/pearlfortune/pearl-miner/releases/download/v2.2.4/pearlfortune-v2.2.4.tar.gz"
+            }
+        }
+    }
+]
